@@ -1,5 +1,457 @@
 [
   {
+    "newsKey": "tyron-woodley-retrait-ceinture-islam-makhachev",
+    "imageAlt": "Photographie publiée par ActuMMA avec son article source.",
+    "imageCaption": "Photographie publiée par ActuMMA avec son article. Crédit : ActuMMA.",
+    "imageCredit": "ActuMMA",
+    "imageSource": {
+      "url": "https://www.actumma.com/wp-content/uploads/2026/11/islam-makhachev-critique-tyron-woodley-ufc.jpg",
+      "ogImageUrl": "https://www.actumma.com/wp-content/uploads/2026/11/islam-makhachev-critique-tyron-woodley-ufc.jpg",
+      "pageUrl": "https://actumma.com/ancien-champion-lufc-reclame-retrait-ceinture-islam-makhachev/195286",
+      "publisher": "ActuMMA",
+      "credit": "ActuMMA",
+      "creditBasis": "source-publisher-only",
+      "sourceImageAlt": null,
+      "rightsStatus": "unverified",
+      "fetchedAt": "2026-11-24T20:57:34.144Z",
+      "originalWidth": 1200,
+      "originalHeight": 675
+    },
+    "imageWidth": 1200,
+    "imageHeight": 675,
+    "illustration": false,
+    "slug": "tyron-woodley-reclame-le-retrait-de-la-ceinture-d-islam-makhachev",
+    "title": "Tyron Woodley réclame le retrait de la ceinture d’Islam Makhachev",
+    "excerpt": "Tyron Woodley demande à l’UFC de retirer sa ceinture à Islam Makhachev, qu’il accuse de freiner la catégorie des welters.",
+    "category": "actualites",
+    "kicker": "UFC · Déclaration",
+    "date": "2026-11-24",
+    "publishedAt": "2026-11-24T20:59:48.363Z",
+    "verifiedAt": "2026-11-24T20:59:48.363Z",
+    "sourcePublishedAt": "2026-11-24T20:51:01.000Z",
+    "status": "published",
+    "author": "Rédaction PRISE MMA",
+    "readTime": "2 min",
+    "originalReporting": false,
+    "content": [
+      "<p class=\"lead\">Tyron Woodley critique le choix d’Islam Makhachev de ne pas défendre sa ceinture face à Carlos Prates. L’ancien champion des welters estime que l’UFC devrait retirer le titre au Daghestanais, qui retarderait la mise en place d’un combat pour la ceinture.</p>",
+      "<h2>Une ceinture intérimaire en jeu</h2>",
+      "<p>L’UFC a prévu un affrontement entre Carlos Prates et Michael Morales pour une ceinture intérimaire. Le vainqueur pourrait ensuite retrouver Makhachev pour unifier les titres. Le champion n’a plus combattu depuis sa défense victorieuse contre Ian Machado Garry, en août.</p>",
+      "<h2>Woodley invoque son expérience</h2>",
+      "<p>ActuMMA rapporte que, lors d’un entretien accordé à Ignition Poker, Woodley a reproché à Makhachev de faire attendre sa catégorie et a défendu l’idée qu’un champion doit accepter les adversaires disponibles. Il a aussi rappelé avoir disputé des combats pour le titre malgré des blessures. Selon lui, Makhachev aurait également changé de catégorie pour éviter Ilia Topuria.</p>",
+      "<h2>Un débat sur l’avenir du titre</h2>",
+      "<p>La ceinture intérimaire doit offrir une première occasion de titre à Prates et Morales. La perspective d’une unification dépendra ensuite de la suite donnée au règne de Makhachev, qui a récemment déclaré qu’il prendrait bientôt sa retraite du MMA.</p>"
+    ],
+    "sources": [
+      {
+        "name": "ActuMMA",
+        "title": "Un ancien champion de l’UFC réclame le retrait de la ceinture d’Islam Makhachev : « Pour qui tu te prends… »",
+        "url": "https://actumma.com/ancien-champion-lufc-reclame-retrait-ceinture-islam-makhachev/195286",
+        "publishedAt": "2026-11-24T20:51:01.000Z",
+        "retrievedAt": "2026-11-24T20:59:48.363Z",
+        "bodyHash": "f7dfd38ac07ce21e8d5ea789832fa9a9f1fac7db1fdb87793f6ed454a894e45e"
+      }
+    ],
+    "editorialReview": {
+      "method": "source-grounded-draft-and-independent-review",
+      "verifiedAt": "2026-11-24T20:57:21.976Z"
+    },
+    "image": "/assets/editorial/tyron-woodley-reclame-le-retrait-de-la-ceinture-d-islam-makhachev.webp",
+    "publicationBatchId": "2026-11-24T18:00:00.000Z",
+    "evidenceHashes": [
+      {
+        "sourceUrl": "https://actumma.com/ancien-champion-lufc-reclame-retrait-ceinture-islam-makhachev/195286",
+        "sha256": "eaa565d3e4931a905934c8e9e53d1b53b87a66152b015525edfa805f52b54e80"
+      },
+      {
+        "sourceUrl": "https://actumma.com/ancien-champion-lufc-reclame-retrait-ceinture-islam-makhachev/195286",
+        "sha256": "e6c50c948502e0f60933eaa6914d828240be04ec1db2d145e655aee6d13b8f2b"
+      },
+      {
+        "sourceUrl": "https://actumma.com/ancien-champion-lufc-reclame-retrait-ceinture-islam-makhachev/195286",
+        "sha256": "8d05df23c5fb66744dc33d5e94951ccc61c93df2ef90f6941e1ff0fe3c3b74bc"
+      }
+    ]
+  },
+  {
+    "newsKey": "daniel-cormier-pereira-combat-titre-mi-lourds-apres-defaite-lourds",
+    "imageAlt": "Alex Pereira",
+    "imageCaption": "Photographie publiée par MMA Fighting avec son article. Crédit : MMA Fighting.",
+    "imageCredit": "MMA Fighting",
+    "imageSource": {
+      "url": "https://platform.mmafighting.com/wp-content/uploads/sites/109/2026/11/gettyimages-2305008496.jpg?quality=90&strip=all&crop=0%2C9.6899992465524%2C100%2C78.534031413613&w=1200",
+      "ogImageUrl": "https://platform.mmafighting.com/wp-content/uploads/sites/109/2026/11/gettyimages-2305008496.jpg?quality=90&strip=all&crop=0%2C9.6899992465524%2C100%2C78.534031413613&w=1200",
+      "pageUrl": "https://mmafighting.com/ufc/523146/daniel-cormier-warns-navajo-stirling-if-hes-unwilling-to-fight-teammate-carlos-ulberg-then-alex-pereira-can-get-title-fight-right-away",
+      "publisher": "MMA Fighting",
+      "credit": "MMA Fighting",
+      "creditBasis": "source-publisher-only",
+      "sourceImageAlt": "Alex Pereira",
+      "rightsStatus": "unverified",
+      "fetchedAt": "2026-11-24T20:57:54.803Z",
+      "originalWidth": 1200,
+      "originalHeight": 623
+    },
+    "imageWidth": 1200,
+    "imageHeight": 675,
+    "illustration": false,
+    "slug": "daniel-cormier-estime-qu-alex-pereira-pourrait-obtenir-un-combat-pour-le-titre-apres-une-defaite-che",
+    "title": "Daniel Cormier estime qu’Alex Pereira pourrait obtenir un combat pour le titre après une défaite chez les lourds",
+    "excerpt": "Daniel Cormier juge qu’Alex Pereira pourrait disputer immédiatement le titre des mi-lourds s’il perd chez les poids lourds.",
+    "category": "actualites",
+    "kicker": "UFC · Déclaration",
+    "date": "2026-11-24",
+    "publishedAt": "2026-11-24T20:59:48.363Z",
+    "verifiedAt": "2026-11-24T20:59:48.363Z",
+    "sourcePublishedAt": "2026-11-24T19:00:00.000Z",
+    "status": "published",
+    "author": "Rédaction PRISE MMA",
+    "readTime": "2 min",
+    "originalReporting": false,
+    "content": [
+      "<p class=\"lead\">Daniel Cormier estime qu’Alex Pereira pourrait obtenir immédiatement un combat pour le titre des mi-lourds s’il perd contre Sergei Pavlovich à l’UFC 335. L’ancien champion a évoqué ce scénario sur sa chaîne YouTube, dans des propos rapportés par MMA Fighting. Pereira a quitté la catégorie pour tenter de décrocher la ceinture des poids lourds.</p>",
+      "<h2>Cormier place Stirling en tête des prétendants</h2>",
+      "<p>Cormier a également estimé que Navajo Stirling était actuellement le prétendant numéro un. Stirling a mis KO Jiri Prochazka dans le combat principal de l’UFC Qatar et reste invaincu. Il avait auparavant battu Jan Blachowicz, un autre ancien champion.</p>",
+      "<h2>Un affrontement délicat avec Ulberg</h2>",
+      "<p>Carlos Ulberg est le champion des mi-lourds, mais aussi l’ami et le coéquipier de Stirling. Les deux hommes se sont montrés réticents à envisager un combat l’un contre l’autre. Cormier considère que Stirling a déjà suffisamment fait pour mériter une chance au titre.</p>",
+      "<h2>Le précédent de Cain Velasquez</h2>",
+      "<p>Cormier dit comprendre les réserves de Stirling : il a rappelé avoir vécu une situation comparable avec Cain Velasquez à son arrivée à l’UFC. Si le projet de Pereira chez les lourds échoue, Cormier estime que personne ne devrait passer avant lui pour un combat de championnat.</p>"
+    ],
+    "sources": [
+      {
+        "name": "MMA Fighting",
+        "title": "Daniel Cormier warns Navajo Stirling if he’s unwilling to fight teammate Carlos Ulberg, then Alex Pereira can get ‘title fight right away’",
+        "url": "https://mmafighting.com/ufc/523146/daniel-cormier-warns-navajo-stirling-if-hes-unwilling-to-fight-teammate-carlos-ulberg-then-alex-pereira-can-get-title-fight-right-away",
+        "publishedAt": "2026-11-24T19:00:00.000Z",
+        "retrievedAt": "2026-11-24T20:59:48.363Z",
+        "bodyHash": "5a074b71977044b59302fca1c2faa07852577f435f87e9f6d47396c622a57432"
+      }
+    ],
+    "editorialReview": {
+      "method": "source-grounded-draft-and-independent-review",
+      "verifiedAt": "2026-11-24T20:57:21.976Z"
+    },
+    "image": "/assets/editorial/daniel-cormier-estime-qu-alex-pereira-pourrait-obtenir-un-combat-pour-le-titre-apres-une-defaite-che.webp",
+    "publicationBatchId": "2026-11-24T18:00:00.000Z",
+    "evidenceHashes": [
+      {
+        "sourceUrl": "https://mmafighting.com/ufc/523146/daniel-cormier-warns-navajo-stirling-if-hes-unwilling-to-fight-teammate-carlos-ulberg-then-alex-pereira-can-get-title-fight-right-away",
+        "sha256": "5f5cc23c58cc8c355715f4521d29b18c6bffa9319301eb2c9e6d7d3ef081b0b0"
+      },
+      {
+        "sourceUrl": "https://mmafighting.com/ufc/523146/daniel-cormier-warns-navajo-stirling-if-hes-unwilling-to-fight-teammate-carlos-ulberg-then-alex-pereira-can-get-title-fight-right-away",
+        "sha256": "5d142b749b6d50618bd084a56e59881f871292ebe60c805d4e6810dc54bb7460"
+      },
+      {
+        "sourceUrl": "https://mmafighting.com/ufc/523146/daniel-cormier-warns-navajo-stirling-if-hes-unwilling-to-fight-teammate-carlos-ulberg-then-alex-pereira-can-get-title-fight-right-away",
+        "sha256": "95800d7b6ffa29364201ff42e7de05d71d32d0461270726af2d7538976fffb39"
+      }
+    ]
+  },
+  {
+    "newsKey": "raoni-barcelos-veut-reprendre-carriere-apres-malaise",
+    "imageAlt": "Raoni Barcelos et Raul Rosas Jr.",
+    "imageCaption": "Photographie publiée par MMA Fighting avec son article. Crédit : MMA Fighting.",
+    "imageCredit": "MMA Fighting",
+    "imageSource": {
+      "url": "https://platform.mmafighting.com/wp-content/uploads/sites/109/2026/09/gettyimages-2297324628.jpg?quality=90&strip=all&crop=0%2C2.3434000809404%2C100%2C78.534031413613&w=1200",
+      "ogImageUrl": "https://platform.mmafighting.com/wp-content/uploads/sites/109/2026/09/gettyimages-2297324628.jpg?quality=90&strip=all&crop=0%2C2.3434000809404%2C100%2C78.534031413613&w=1200",
+      "pageUrl": "https://mmafighting.com/ufc/523149/raoni-barcelos-confident-he-will-fight-again-after-scary-collapse-i-really-want-to-come-back",
+      "publisher": "MMA Fighting",
+      "credit": "MMA Fighting",
+      "creditBasis": "source-publisher-only",
+      "sourceImageAlt": "Raoni Barcelos and Raul Rosas Jr.",
+      "rightsStatus": "unverified",
+      "fetchedAt": "2026-11-24T20:58:36.608Z",
+      "originalWidth": 1200,
+      "originalHeight": 623
+    },
+    "imageWidth": 1200,
+    "imageHeight": 675,
+    "illustration": false,
+    "slug": "raoni-barcelos-veut-reprendre-sa-carriere-apres-son-malaise-a-l-ufc",
+    "title": "Raoni Barcelos veut reprendre sa carrière après son malaise à l’UFC",
+    "excerpt": "Après son effondrement en septembre, Raoni Barcelos affirme vouloir reprendre le MMA et suivre les consignes médicales avant un éventuel retour.",
+    "category": "actualites",
+    "kicker": "UFC · Déclaration",
+    "date": "2026-11-24",
+    "publishedAt": "2026-11-24T20:59:48.363Z",
+    "verifiedAt": "2026-11-24T20:59:48.363Z",
+    "sourcePublishedAt": "2026-11-24T18:00:00.000Z",
+    "status": "published",
+    "author": "Rédaction PRISE MMA",
+    "readTime": "2 min",
+    "originalReporting": false,
+    "content": [
+      "<p class=\"lead\">Raoni Barcelos souhaite poursuivre sa carrière après s’être effondré et avoir perdu connaissance lors de son dernier combat à l’UFC, en septembre. Le Brésilien est toujours à Las Vegas et n’a pas reçu de diagnostic définitif sur la cause de cet épisode.</p>",
+      "<h2>Barcelos suit les consignes médicales</h2>",
+      "<p>Dans The Ariel Helwani Show, Barcelos a déclaré vouloir revenir dans la cage et ne pas souhaiter que sa carrière s’arrête ainsi. MMA Fighting rapporte qu’il suit les recommandations de l’UFC et des médecins, notamment en se reposant et en restant en contact chaque semaine avec l’UFC Performance Institute.</p>",
+      "<h2>Une suspension de six mois</h2>",
+      "<p>Le combattant indique avoir reçu une suspension de six mois. Pendant cette période, il ne peut pratiquer d’activité physique faisant dépasser à son rythme cardiaque 150 battements par minute. Il affirme respecter les consignes et les examens demandés pour préparer un éventuel retour.</p>",
+      "<h2>Le retour dépendra de son rétablissement</h2>",
+      "<p>Barcelos reconnaît qu’un problème de santé peut susciter des craintes, mais dit que son envie de revenir reste plus forte. Il estime que son aptitude à combattre sera évaluée en fonction de son rétablissement et de ses résultats médicaux. Six semaines auparavant, il avait indiqué à MMA Fighting que la retraite n’était pas exclue.</p>"
+    ],
+    "sources": [
+      {
+        "name": "MMA Fighting",
+        "title": "Raoni Barcelos confident he will fight again after scary collapse: ‘I really want to come back’",
+        "url": "https://mmafighting.com/ufc/523149/raoni-barcelos-confident-he-will-fight-again-after-scary-collapse-i-really-want-to-come-back",
+        "publishedAt": "2026-11-24T18:00:00.000Z",
+        "retrievedAt": "2026-11-24T20:59:48.363Z",
+        "bodyHash": "06e4aa7645b5e7311a5ad6aeff9e735a36c7df23267841df91e8f3e191fbefbe"
+      }
+    ],
+    "editorialReview": {
+      "method": "source-grounded-draft-and-independent-review",
+      "verifiedAt": "2026-11-24T20:57:21.976Z"
+    },
+    "image": "/assets/editorial/raoni-barcelos-veut-reprendre-sa-carriere-apres-son-malaise-a-l-ufc.webp",
+    "publicationBatchId": "2026-11-24T18:00:00.000Z",
+    "evidenceHashes": [
+      {
+        "sourceUrl": "https://mmafighting.com/ufc/523149/raoni-barcelos-confident-he-will-fight-again-after-scary-collapse-i-really-want-to-come-back",
+        "sha256": "ebff94cb873594b2fe7c0dbfe48c531b161e14506786a6debfa16d6a920c4742"
+      },
+      {
+        "sourceUrl": "https://mmafighting.com/ufc/523149/raoni-barcelos-confident-he-will-fight-again-after-scary-collapse-i-really-want-to-come-back",
+        "sha256": "4412ce49d2876a7a752e551de424c57f2377ff91256d85167b024b7fbf6e0dad"
+      },
+      {
+        "sourceUrl": "https://mmafighting.com/ufc/523149/raoni-barcelos-confident-he-will-fight-again-after-scary-collapse-i-really-want-to-come-back",
+        "sha256": "9c12d84c91adecfe2e336dd1de975b1cd31a9d331de7d52e923eb73e0fc39f6f"
+      },
+      {
+        "sourceUrl": "https://mmafighting.com/ufc/523149/raoni-barcelos-confident-he-will-fight-again-after-scary-collapse-i-really-want-to-come-back",
+        "sha256": "271cd9dde742e9d1a2e8a7af0c3c6fbaf7515c420d21a29310347203be1b0b8b"
+      }
+    ]
+  },
+  {
+    "newsKey": "josh-hokit-rencontre-ciryl-gane-hopital",
+    "imageAlt": "Photographie publiée par ActuMMA avec son article source.",
+    "imageCaption": "Photographie publiée par ActuMMA avec son article. Crédit : ActuMMA.",
+    "imageCredit": "ActuMMA",
+    "imageSource": {
+      "url": "https://www.actumma.com/wp-content/uploads/2026/11/josh-hokit-avis-ciryl-gane.jpg",
+      "ogImageUrl": "https://www.actumma.com/wp-content/uploads/2026/11/josh-hokit-avis-ciryl-gane.jpg",
+      "pageUrl": "https://actumma.com/josh-hokit-tombe-le-masque-et-revele-ce-quil-pense-vraiment-de-ciryl-gane-on-sest-croise-a-lhopital/195282",
+      "publisher": "ActuMMA",
+      "credit": "ActuMMA",
+      "creditBasis": "source-publisher-only",
+      "sourceImageAlt": null,
+      "rightsStatus": "unverified",
+      "fetchedAt": "2026-11-24T20:58:47.486Z",
+      "originalWidth": 1200,
+      "originalHeight": 675
+    },
+    "imageWidth": 1200,
+    "imageHeight": 675,
+    "illustration": false,
+    "slug": "josh-hokit-raconte-sa-rencontre-avec-ciryl-gane-a-l-hopital",
+    "title": "Josh Hokit raconte sa rencontre avec Ciryl Gane à l’hôpital",
+    "excerpt": "Josh Hokit a raconté à Believe You Me sa rencontre avec Ciryl Gane à l’hôpital après leur combat. Il dit toujours vouloir sa revanche.",
+    "category": "actualites",
+    "kicker": "UFC · Déclaration",
+    "date": "2026-11-24",
+    "publishedAt": "2026-11-24T20:59:48.363Z",
+    "verifiedAt": "2026-11-24T20:59:48.363Z",
+    "sourcePublishedAt": "2026-11-24T16:27:40.000Z",
+    "status": "published",
+    "author": "Rédaction PRISE MMA",
+    "readTime": "2 min",
+    "originalReporting": false,
+    "content": [
+      "<p class=\"lead\">Josh Hokit a évoqué son face-à-face avec Ciryl Gane à l’hôpital après leur combat. Invité de Michael Bisping dans le podcast Believe You Me, l’Américain a confié qu’il appréciait le Français malgré son désir de prendre sa revanche, rapporte ActuMMA.</p>",
+      "<h2>Une rencontre après leur combat</h2>",
+      "<p>Hokit a expliqué qu’ils étaient tous deux restés à l’hôpital jusqu’à 6 heures du matin. Selon son récit, Gane lui a dit qu’il deviendrait un jour champion. Hokit lui a répondu qu’il voulait la ceinture immédiatement et qu’il ne cherchait pas à devenir son ami.</p>",
+      "<h2>Hokit garde la revanche en tête</h2>",
+      "<p>L’Américain a décrit Gane comme quelqu’un de sympathique, tout en maintenant qu’il voulait le retrouver dans l’octogone. Hokit estime que les deux hommes pourraient se combattre de nouveau avant la retraite du Français. Il considère aussi que Gane est actuellement dans la force de l’âge.</p>",
+      "<h2>Alex Pereira comme autre option</h2>",
+      "<p>Si la revanche contre Gane n’est pas possible tout de suite, Hokit aimerait affronter Alex Pereira. Il l’a également expliqué à Ariel Helwani, selon ActuMMA. Le combattant a présenté ces deux adversaires comme ses options préférées, en soulignant la notoriété de Pereira.</p>"
+    ],
+    "sources": [
+      {
+        "name": "ActuMMA",
+        "title": "Josh Hokit tombe le masque et révèle ce qu’il pense vraiment de Ciryl Gane : « On s’est croisé à l’hopital… »",
+        "url": "https://actumma.com/josh-hokit-tombe-le-masque-et-revele-ce-quil-pense-vraiment-de-ciryl-gane-on-sest-croise-a-lhopital/195282",
+        "publishedAt": "2026-11-24T16:27:40.000Z",
+        "retrievedAt": "2026-11-24T20:59:48.363Z",
+        "bodyHash": "0d955eec3fd7ac8d7f1217841d5eb20e6bc06021f03fd77447e86f2d6962c02a"
+      }
+    ],
+    "editorialReview": {
+      "method": "source-grounded-draft-and-independent-review",
+      "verifiedAt": "2026-11-24T20:57:21.976Z"
+    },
+    "image": "/assets/editorial/josh-hokit-raconte-sa-rencontre-avec-ciryl-gane-a-l-hopital.webp",
+    "publicationBatchId": "2026-11-24T18:00:00.000Z",
+    "evidenceHashes": [
+      {
+        "sourceUrl": "https://actumma.com/josh-hokit-tombe-le-masque-et-revele-ce-quil-pense-vraiment-de-ciryl-gane-on-sest-croise-a-lhopital/195282",
+        "sha256": "ba1deda6f43eed2fae3d8089b94a42d78986c7d42feeb2159b216905af47f406"
+      },
+      {
+        "sourceUrl": "https://actumma.com/josh-hokit-tombe-le-masque-et-revele-ce-quil-pense-vraiment-de-ciryl-gane-on-sest-croise-a-lhopital/195282",
+        "sha256": "93dd517a37f67e65c8ee240693652c1acebb07f546dce6a9f33d810f3135b780"
+      },
+      {
+        "sourceUrl": "https://actumma.com/josh-hokit-tombe-le-masque-et-revele-ce-quil-pense-vraiment-de-ciryl-gane-on-sest-croise-a-lhopital/195282",
+        "sha256": "5bf6f01bf2f402632af9711b02b525bcf8146bb464657a0ae86fe37bc5506407"
+      }
+    ]
+  },
+  {
+    "newsKey": "nikolas-motta-degats-visage-defaite-ufc-qatar",
+    "imageAlt": "Nikolas Motta",
+    "imageCaption": "Photographie publiée par MMA Fighting avec son article. Crédit : MMA Fighting.",
+    "imageCredit": "MMA Fighting",
+    "imageSource": {
+      "url": "https://platform.mmafighting.com/wp-content/uploads/sites/109/2026/11/gettyimages-2306215554.jpg?quality=90&strip=all&crop=0%2C2.6398890885811%2C100%2C78.534031413613&w=1200",
+      "ogImageUrl": "https://platform.mmafighting.com/wp-content/uploads/sites/109/2026/11/gettyimages-2306215554.jpg?quality=90&strip=all&crop=0%2C2.6398890885811%2C100%2C78.534031413613&w=1200",
+      "pageUrl": "https://mmafighting.com/ufc/523170/nikolas-motta-shows-off-ghastly-facial-injuries-following-ufc-qatar-loss",
+      "publisher": "MMA Fighting",
+      "credit": "MMA Fighting",
+      "creditBasis": "source-publisher-only",
+      "sourceImageAlt": "Nikolas Motta",
+      "rightsStatus": "unverified",
+      "fetchedAt": "2026-11-24T20:59:17.443Z",
+      "originalWidth": 1200,
+      "originalHeight": 624
+    },
+    "imageWidth": 1200,
+    "imageHeight": 675,
+    "illustration": false,
+    "slug": "nikolas-motta-montre-les-degats-au-visage-apres-sa-defaite-a-l-ufc-qatar",
+    "title": "Nikolas Motta montre les dégâts au visage après sa défaite à l’UFC Qatar",
+    "excerpt": "Nikolas Motta a montré les dégâts au visage après sa défaite contre Dom Mar Fan et affirme vouloir reprendre le travail rapidement.",
+    "category": "actualites",
+    "kicker": "UFC · Réaction",
+    "date": "2026-11-24",
+    "publishedAt": "2026-11-24T20:59:48.363Z",
+    "verifiedAt": "2026-11-24T20:59:48.363Z",
+    "sourcePublishedAt": "2026-11-24T15:31:28.000Z",
+    "status": "published",
+    "author": "Rédaction PRISE MMA",
+    "readTime": "2 min",
+    "originalReporting": false,
+    "content": [
+      "<p class=\"lead\">Nikolas Motta a publié sur Instagram une photo de son visage marqué après sa défaite contre Dom Mar Fan à l’UFC Qatar. Selon MMA Fighting, le combattant a partagé l’image mardi, après avoir perdu par décision lors de leur affrontement.</p>",
+      "<h2>Motta revient sur sa prestation</h2>",
+      "<p>Dans les propos rapportés par MMA Fighting, Motta estime ne pas avoir montré son vrai niveau. Il reconnaît avoir mal commencé le combat et ne pas avoir utilisé son grappling comme il le souhaitait. Il dit aussi avoir manqué d’initiative et assume la responsabilité de sa performance.</p>",
+      "<h2>Il se dit prêt à revenir</h2>",
+      "<p>Malgré les marques visibles sur son visage, Motta affirme ne pas avoir de blessure. Il indique être en bonne santé, physiquement comme mentalement, et ne pas s’attendre à une longue interruption.</p>",
+      "<h2>Un retour rapide souhaité</h2>",
+      "<p>Le combattant explique vouloir reprendre le travail, rester actif et revenir dans la cage dès que possible. Il présente cette défaite comme une déception après sa préparation, mais dit vouloir en tirer des leçons et avancer.</p>"
+    ],
+    "sources": [
+      {
+        "name": "MMA Fighting",
+        "title": "Nikolas Motta shows off ghastly facial injuries following UFC Qatar loss",
+        "url": "https://mmafighting.com/ufc/523170/nikolas-motta-shows-off-ghastly-facial-injuries-following-ufc-qatar-loss",
+        "publishedAt": "2026-11-24T15:31:28.000Z",
+        "retrievedAt": "2026-11-24T20:59:48.363Z",
+        "bodyHash": "59cf494423a1fb02b8bd9e5dfe964a1f1339f25c0dc0d021bdb780027cb15dd6"
+      }
+    ],
+    "editorialReview": {
+      "method": "source-grounded-draft-and-independent-review",
+      "verifiedAt": "2026-11-24T20:57:21.976Z"
+    },
+    "image": "/assets/editorial/nikolas-motta-montre-les-degats-au-visage-apres-sa-defaite-a-l-ufc-qatar.webp",
+    "publicationBatchId": "2026-11-24T18:00:00.000Z",
+    "evidenceHashes": [
+      {
+        "sourceUrl": "https://mmafighting.com/ufc/523170/nikolas-motta-shows-off-ghastly-facial-injuries-following-ufc-qatar-loss",
+        "sha256": "7a90449057f6bbb89648a1cc6e6cd1b0d8743601cea241db1531db246da0135d"
+      },
+      {
+        "sourceUrl": "https://mmafighting.com/ufc/523170/nikolas-motta-shows-off-ghastly-facial-injuries-following-ufc-qatar-loss",
+        "sha256": "a1e231f8b19669fd103c0e5be802a4eac533945d7ae70a696297c89d8417cb72"
+      },
+      {
+        "sourceUrl": "https://mmafighting.com/ufc/523170/nikolas-motta-shows-off-ghastly-facial-injuries-following-ufc-qatar-loss",
+        "sha256": "85c1b92ca249d60062fcc0b2d7b8c938cb4b29b376af4c478d0ba3afcba94b78"
+      },
+      {
+        "sourceUrl": "https://mmafighting.com/ufc/523170/nikolas-motta-shows-off-ghastly-facial-injuries-following-ufc-qatar-loss",
+        "sha256": "645aacd24349c4dfee329679477ade64e8acc56d4d4068bd2677df073f9390d8"
+      }
+    ]
+  },
+  {
+    "newsKey": "matt-brown-deduction-point-josh-hokit-eye-poke",
+    "imageAlt": "Josh Hokit",
+    "imageCaption": "Photographie publiée par MMA Fighting avec son article. Crédit : MMA Fighting.",
+    "imageCredit": "MMA Fighting",
+    "imageSource": {
+      "url": "https://platform.mmafighting.com/wp-content/uploads/sites/109/2026/11/gettyimages-2305180305.jpg?quality=90&strip=all&crop=0%2C0%2C100%2C78.534031413613&w=1200",
+      "ogImageUrl": "https://platform.mmafighting.com/wp-content/uploads/sites/109/2026/11/gettyimages-2305180305.jpg?quality=90&strip=all&crop=0%2C0%2C100%2C78.534031413613&w=1200",
+      "pageUrl": "https://mmafighting.com/ufc/523076/matt-brown-defends-josh-hokits-complaints-about-eye-poke-in-ciryl-gane-fight-a-fcking-point-deduction-at-minimum",
+      "publisher": "MMA Fighting",
+      "credit": "MMA Fighting",
+      "creditBasis": "source-publisher-only",
+      "sourceImageAlt": "Josh Hokit",
+      "rightsStatus": "unverified",
+      "fetchedAt": "2026-11-24T20:59:28.276Z",
+      "originalWidth": 1200,
+      "originalHeight": 623
+    },
+    "imageWidth": 1200,
+    "imageHeight": 675,
+    "illustration": false,
+    "slug": "matt-brown-estime-que-josh-hokit-aurait-du-obtenir-une-deduction-de-point",
+    "title": "Matt Brown estime que Josh Hokit aurait dû obtenir une déduction de point",
+    "excerpt": "Matt Brown estime que Josh Hokit aurait dû obtenir une pénalité après le coup de doigt à l’œil reçu face à Ciryl Gane, sans arrêt de l’action.",
+    "category": "actualites",
+    "kicker": "UFC · Déclaration",
+    "date": "2026-11-24",
+    "publishedAt": "2026-11-24T20:59:48.363Z",
+    "verifiedAt": "2026-11-24T20:59:48.363Z",
+    "sourcePublishedAt": "2026-11-24T14:00:00.000Z",
+    "status": "published",
+    "author": "Rédaction PRISE MMA",
+    "readTime": "2 min",
+    "originalReporting": false,
+    "content": [
+      "<p class=\"lead\">Matt Brown a pris la défense de Josh Hokit après sa défaite face à Ciryl Gane à l’UFC 334. Selon MMA Fighting, l’ancien combattant estime que le coup de doigt à l’œil aurait dû entraîner une sanction, même si l’arbitre Marc Goddard n’a pas vu la faute. Hokit affirme qu’il souffre encore d’une vision floue.</p>",
+      "<h2>La sanction réclamée par Brown</h2>",
+      "<p>Dans le dernier épisode de The Fighter vs. The Writer, Brown a déclaré qu’une déduction de point aurait dû être appliquée. Il estime que les officiels pouvaient consulter les images et intervenir entre les rounds pour signaler la faute à Goddard. Pendant le combat, l’action n’a pas été interrompue et aucune pénalité n’a été donnée.</p>",
+      "<h2>L’intention ne change rien</h2>",
+      "<p>Brown soutient que le geste doit être sanctionné, qu’il soit volontaire ou non. Il a comparé cette approche au football, où les pénalités ont, selon lui, une influence sur le déroulement d’un match. Il estime que le MMA devrait également appliquer les conséquences dès qu’une faute est commise, sans chercher à établir l’intention du combattant.</p>",
+      "<h2>Les précédents impliquant Gane</h2>",
+      "<p>Brown a aussi évoqué les incidents impliquant Gane, notamment le no contest contre Tom Aspinall, interrompu après des coups de doigt dans les yeux. Il ne l’accuse pas d’agir intentionnellement, mais estime que l’absence de sanctions ne le dissuade pas. À ses yeux, une déduction de point est le minimum à appliquer à chaque fois.</p>"
+    ],
+    "sources": [
+      {
+        "name": "MMA Fighting",
+        "title": "Matt Brown defends Josh Hokit’s complaints about eye poke in Ciryl Gane fight: ‘A f*cking point deduction at minimum’",
+        "url": "https://mmafighting.com/ufc/523076/matt-brown-defends-josh-hokits-complaints-about-eye-poke-in-ciryl-gane-fight-a-fcking-point-deduction-at-minimum",
+        "publishedAt": "2026-11-24T14:00:00.000Z",
+        "retrievedAt": "2026-11-24T20:59:48.363Z",
+        "bodyHash": "e5d8912be7d93d91bd0f7c42e35191ba415af0204daf84945e6fdcf9e7138389"
+      }
+    ],
+    "editorialReview": {
+      "method": "source-grounded-draft-and-independent-review",
+      "verifiedAt": "2026-11-24T20:57:21.976Z"
+    },
+    "image": "/assets/editorial/matt-brown-estime-que-josh-hokit-aurait-du-obtenir-une-deduction-de-point.webp",
+    "publicationBatchId": "2026-11-24T18:00:00.000Z",
+    "evidenceHashes": [
+      {
+        "sourceUrl": "https://mmafighting.com/ufc/523076/matt-brown-defends-josh-hokits-complaints-about-eye-poke-in-ciryl-gane-fight-a-fcking-point-deduction-at-minimum",
+        "sha256": "33c4f699d114ae98b990203e659198fa54f4a17a32502b0b5011b3dd62aa5cbd"
+      },
+      {
+        "sourceUrl": "https://mmafighting.com/ufc/523076/matt-brown-defends-josh-hokits-complaints-about-eye-poke-in-ciryl-gane-fight-a-fcking-point-deduction-at-minimum",
+        "sha256": "e60482cd34ddab97044a2d37f6683a6aab728f8e2a6ab467d41cd97888514cab"
+      },
+      {
+        "sourceUrl": "https://mmafighting.com/ufc/523076/matt-brown-defends-josh-hokits-complaints-about-eye-poke-in-ciryl-gane-fight-a-fcking-point-deduction-at-minimum",
+        "sha256": "79ef4c5c8084f6bd6d0e91af31cc7bbdd58e53b1310f192dac068c09055ab040"
+      }
+    ]
+  },
+  {
     "newsKey": "terrance-mckinney-conseille-a-jiri-prochazka-de-descendre-chez-les-moyens",
     "imageAlt": "Jiri Prochazka",
     "imageCaption": "Photographie publiée par MMA Fighting avec son article. Crédit : MMA Fighting.",
