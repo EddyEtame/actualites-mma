@@ -1,5 +1,453 @@
 [
   {
+    "newsKey": "oceane-samson-prochain-combat-ceinture",
+    "imageAlt": "Photographie publiée par RMC Sport avec son article source.",
+    "imageCaption": "Photographie publiée par RMC Sport avec son article. Crédit : RMC Sport.",
+    "imageCredit": "RMC Sport",
+    "imageSource": {
+      "url": "https://io-fsly-bfmtv.cdn.nextradiotv.com/J7tTmmCFvrbpv27vfmftLlLX24I=/0x157:2048x1309/images/Theo-Ulrich-a-Hexagone-MMA-en-janvier-2026-2391919.jpg",
+      "ogImageUrl": "https://io-fsly-bfmtv.cdn.nextradiotv.com/J7tTmmCFvrbpv27vfmftLlLX24I=/0x157:2048x1309/images/Theo-Ulrich-a-Hexagone-MMA-en-janvier-2026-2391919.jpg",
+      "pageUrl": "https://rmcsport.bfmtv.com/sports-de-combat/mma/direct-hexagone-mma-49-suivez-en-live-la-finale-a-100-000-euros-entre-theo-ulrich-et-davy-gallon-et-tous-les-combats-du-soir_LN-202611270636.html",
+      "publisher": "RMC Sport",
+      "credit": "RMC Sport",
+      "creditBasis": "source-publisher-only",
+      "sourceImageAlt": null,
+      "rightsStatus": "unverified",
+      "fetchedAt": "2026-11-27T22:56:42.936Z",
+      "originalWidth": 2048,
+      "originalHeight": 1152
+    },
+    "imageWidth": 1200,
+    "imageHeight": 675,
+    "illustration": false,
+    "slug": "oceane-samson-veut-combattre-pour-la-ceinture-apres-son-succes",
+    "title": "Océane Samson veut combattre pour la ceinture après son succès",
+    "excerpt": "Océane Samson a battu Laetitia Gallardo par TKO au premier round à Hexagone MMA 49. Elle veut que son prochain combat soit pour la ceinture.",
+    "category": "actualites",
+    "kicker": "Hexagone MMA · Déclaration",
+    "date": "2026-11-27",
+    "publishedAt": "2026-11-27T22:59:14.585Z",
+    "verifiedAt": "2026-11-27T22:59:14.585Z",
+    "sourcePublishedAt": "2026-11-27T14:24:19.000Z",
+    "status": "published",
+    "author": "Rédaction PRISE MMA",
+    "readTime": "2 min",
+    "originalReporting": false,
+    "content": [
+      "<p class=\"lead\">Océane Samson a remporté son combat contre Laetitia Gallardo lors d’Hexagone MMA 49, avant d’afficher son ambition pour la suite : elle souhaite que son prochain rendez-vous soit pour la ceinture. La Française s’est exprimée après son succès dans le direct publié par RMC Sport.</p>",
+      "<h2>Une victoire au premier round</h2>",
+      "<p>Samson s’est imposée par TKO dès le premier round, après trois minutes de combat. Un coup de coude retourné a précédé une série de frappes au sol, qui ont mis fin à l’affrontement. Le duel opposait les deux Françaises chez les moins de 52 kg.</p>",
+      "<h2>La ceinture comme prochain objectif</h2>",
+      "<p>Après la victoire, la combattante a expliqué à RMC Sport qu’elle était prête à revenir très rapidement. Elle a aussi évoqué l’importance de l’état d’esprit et de la pression, après avoir rebondi d’un revers.</p>",
+      "<h2>Samson veut revenir rapidement</h2>",
+      "<p>Son souhait pour la suite est explicite : Océane Samson veut que son prochain combat soit pour la ceinture. Cette déclaration est intervenue après son affrontement avec Gallardo, sur la carte principale d’Hexagone MMA 49.</p>"
+    ],
+    "sources": [
+      {
+        "name": "RMC Sport",
+        "title": "DIRECT. Hexagone MMA 49: suivez en live la finale à 100.000 euros entre Théo Ulrich et Davy Gallon et tous...",
+        "url": "https://rmcsport.bfmtv.com/sports-de-combat/mma/direct-hexagone-mma-49-suivez-en-live-la-finale-a-100-000-euros-entre-theo-ulrich-et-davy-gallon-et-tous-les-combats-du-soir_LN-202611270636.html",
+        "publishedAt": "2026-11-27T14:24:19.000Z",
+        "retrievedAt": "2026-11-27T22:59:14.585Z",
+        "bodyHash": "9a87c1db50ac351611f44c1de975004853c8f6df8f8c40b55237e6f49786fee1"
+      }
+    ],
+    "editorialReview": {
+      "method": "source-grounded-draft-and-independent-review",
+      "verifiedAt": "2026-11-27T22:56:26.954Z"
+    },
+    "image": "/assets/editorial/oceane-samson-veut-combattre-pour-la-ceinture-apres-son-succes.webp",
+    "publicationBatchId": "2026-11-27T18:00:00.000Z",
+    "evidenceHashes": [
+      {
+        "sourceUrl": "https://rmcsport.bfmtv.com/sports-de-combat/mma/direct-hexagone-mma-49-suivez-en-live-la-finale-a-100-000-euros-entre-theo-ulrich-et-davy-gallon-et-tous-les-combats-du-soir_LN-202611270636.html",
+        "sha256": "7fbc1721617484e03dc5720ee9a236927326fb86c70c165ef5465be0e7ea3ff8"
+      },
+      {
+        "sourceUrl": "https://rmcsport.bfmtv.com/sports-de-combat/mma/direct-hexagone-mma-49-suivez-en-live-la-finale-a-100-000-euros-entre-theo-ulrich-et-davy-gallon-et-tous-les-combats-du-soir_LN-202611270636.html",
+        "sha256": "fe120f10a17f5451e67effdd2a15cf219a836b5032cd3703f012221df6438168"
+      },
+      {
+        "sourceUrl": "https://rmcsport.bfmtv.com/sports-de-combat/mma/direct-hexagone-mma-49-suivez-en-live-la-finale-a-100-000-euros-entre-theo-ulrich-et-davy-gallon-et-tous-les-combats-du-soir_LN-202611270636.html",
+        "sha256": "02ca20dd7fd3c7ab702639426fabd671ed1823152900de2d335bd4bd5b0afcbd"
+      }
+    ]
+  },
+  {
+    "newsKey": "jorge-climent-critique-entourage-motivation-ilia-topuria",
+    "imageAlt": "Photographie publiée par ActuMMA avec son article source.",
+    "imageCaption": "Photographie publiée par ActuMMA avec son article. Crédit : ActuMMA.",
+    "imageCredit": "ActuMMA",
+    "imageSource": {
+      "url": "https://www.actumma.com/wp-content/uploads/2026/11/ilia-topuria-ufc-ancien-entraineur-inquiet.jpg",
+      "ogImageUrl": "https://www.actumma.com/wp-content/uploads/2026/11/ilia-topuria-ufc-ancien-entraineur-inquiet.jpg",
+      "pageUrl": "https://actumma.com/lancien-entraineur-dilia-topuria-inquiet-pour-le-combattant-je-pense-quil-a-perdu/195366",
+      "publisher": "ActuMMA",
+      "credit": "ActuMMA",
+      "creditBasis": "source-publisher-only",
+      "sourceImageAlt": null,
+      "rightsStatus": "unverified",
+      "fetchedAt": "2026-11-27T22:57:17.605Z",
+      "originalWidth": 1200,
+      "originalHeight": 675
+    },
+    "imageWidth": 1200,
+    "imageHeight": 675,
+    "illustration": false,
+    "slug": "jorge-climent-s-inquiete-de-la-perte-de-motivation-d-ilia-topuria",
+    "title": "Jorge Climent s’inquiète de la perte de motivation d’Ilia Topuria",
+    "excerpt": "Jorge Climent estime qu’Ilia Topuria a perdu une part de sa motivation depuis son changement d’entourage, mais peut la retrouver.",
+    "category": "actualites",
+    "kicker": "UFC · Déclaration",
+    "date": "2026-11-27",
+    "publishedAt": "2026-11-27T22:59:14.585Z",
+    "verifiedAt": "2026-11-27T22:59:14.585Z",
+    "sourcePublishedAt": "2026-11-27T15:18:54.000Z",
+    "status": "published",
+    "author": "Rédaction PRISE MMA",
+    "readTime": "2 min",
+    "originalReporting": false,
+    "content": [
+      "<p class=\"lead\">Jorge Climent, l’ancien entraîneur d’Ilia Topuria, estime que le combattant a perdu une partie de sa motivation depuis qu’il a changé d’entourage. Dans des propos rapportés par ActuMMA, il fait part de ses réserves sur les personnes qui entourent désormais son ancien protégé.</p>",
+      "<h2>Une motivation mise en question</h2>",
+      "<p>Climent a expliqué au média espagnol BetBrothers que les nouveaux proches de Topuria ne le connaîtraient que depuis un an. Selon lui, ils l’auraient entraîné dans un environnement de confort et de célébrité qui servirait davantage leurs intérêts que ceux du combattant.</p>",
+      "<h2>Climent croit à un possible déclic</h2>",
+      "<p>L’ancien entraîneur estime que ce nouvel entourage a contribué à faire perdre à Topuria sa soif de victoire. Il considère toutefois que cette situation pourrait l’aider à la retrouver. Pour cela, le combattant devrait renouer avec l’état d’esprit qui l’accompagnait auparavant, une évolution qui dépendrait de lui.</p>",
+      "<h2>Un retour espéré face à Paddy Pimblett</h2>",
+      "<p>Topuria s’est séparé des frères Climent après avoir été accompagné par eux durant une grande partie de sa carrière. L’Espagnol a ensuite subi la première défaite de son parcours en MMA contre Justin Gaethje, en juin dernier. Selon ActuMMA, il espère revenir au début de 2027 contre Paddy Pimblett ; le texte ne présente pas cette rencontre comme confirmée.</p>"
+    ],
+    "sources": [
+      {
+        "name": "ActuMMA",
+        "title": "L’ancien entraîneur d’Ilia Topuria inquiet pour le combattant : « Je pense qu’il a perdu… »",
+        "url": "https://actumma.com/lancien-entraineur-dilia-topuria-inquiet-pour-le-combattant-je-pense-quil-a-perdu/195366",
+        "publishedAt": "2026-11-27T15:18:54.000Z",
+        "retrievedAt": "2026-11-27T22:59:14.585Z",
+        "bodyHash": "e84f982a900d1cd1c3f0078cb190bd73a5a724e485e29e152fe7fd441f9e88fc"
+      }
+    ],
+    "editorialReview": {
+      "method": "source-grounded-draft-and-independent-review",
+      "verifiedAt": "2026-11-27T22:56:26.954Z"
+    },
+    "image": "/assets/editorial/jorge-climent-s-inquiete-de-la-perte-de-motivation-d-ilia-topuria.webp",
+    "publicationBatchId": "2026-11-27T18:00:00.000Z",
+    "evidenceHashes": [
+      {
+        "sourceUrl": "https://actumma.com/lancien-entraineur-dilia-topuria-inquiet-pour-le-combattant-je-pense-quil-a-perdu/195366",
+        "sha256": "6deb1b494f5c65dcb36d8cb56c59f21b6d8b1129b29043cf04d30acc22fe2893"
+      },
+      {
+        "sourceUrl": "https://actumma.com/lancien-entraineur-dilia-topuria-inquiet-pour-le-combattant-je-pense-quil-a-perdu/195366",
+        "sha256": "a1abd718cf4103a34973c127e24356bf1b0b57e399a6adbf2ccff7bbb08b1e2a"
+      },
+      {
+        "sourceUrl": "https://actumma.com/lancien-entraineur-dilia-topuria-inquiet-pour-le-combattant-je-pense-quil-a-perdu/195366",
+        "sha256": "9b0abf376bae4ab11e920d6a8c3156847a6a67b11f20242900cd2ec495cb14a9"
+      },
+      {
+        "sourceUrl": "https://actumma.com/lancien-entraineur-dilia-topuria-inquiet-pour-le-combattant-je-pense-quil-a-perdu/195366",
+        "sha256": "7e9f1efceecce5aa6b286fe634791af858f92b34dee32ae80470561cafa7185a"
+      }
+    ]
+  },
+  {
+    "newsKey": "hexagone-mma-49-horaires-diffusion-ulrich-gallon",
+    "imageAlt": "Photographie publiée par RMC Sport avec son article source.",
+    "imageCaption": "Photographie publiée par RMC Sport avec son article. Crédit : RMC Sport.",
+    "imageCredit": "RMC Sport",
+    "imageSource": {
+      "url": "https://io-fsly-bfmtv.cdn.nextradiotv.com/RN-1C_WgvLLGkmLbaFGbR1T49A0=/0x212:2048x1364/images/L-espoir-francais-du-MMA-Theo-Ulrich-lors-d-une-soiree-d-Hexagone-MMA-2391951.jpg",
+      "ogImageUrl": "https://io-fsly-bfmtv.cdn.nextradiotv.com/RN-1C_WgvLLGkmLbaFGbR1T49A0=/0x212:2048x1364/images/L-espoir-francais-du-MMA-Theo-Ulrich-lors-d-une-soiree-d-Hexagone-MMA-2391951.jpg",
+      "pageUrl": "https://rmcsport.bfmtv.com/sports-de-combat/mma/theo-ulrich-davy-gallon-a-quelle-heure-et-sur-quelle-chaine-suivre-la-finale-du-tournoi-a-100-000-euros-a-l-hexagone-mma-49_AV-202611270660.html",
+      "publisher": "RMC Sport",
+      "credit": "RMC Sport",
+      "creditBasis": "source-publisher-only",
+      "sourceImageAlt": null,
+      "rightsStatus": "unverified",
+      "fetchedAt": "2026-11-27T22:57:38.882Z",
+      "originalWidth": 2048,
+      "originalHeight": 1152
+    },
+    "imageWidth": 1200,
+    "imageHeight": 675,
+    "illustration": false,
+    "slug": "hexagone-mma-49-rmc-sport-detaille-les-horaires-et-la-diffusion",
+    "title": "Hexagone MMA 49 : RMC Sport détaille les horaires et la diffusion",
+    "excerpt": "RMC Sport détaille les horaires et la diffusion d’Hexagone MMA 49, dont le combat principal opposera Théo Ulrich à Davy Gallon.",
+    "category": "actualites",
+    "kicker": "Hexagone MMA · Horaires et diffusion",
+    "date": "2026-11-27",
+    "publishedAt": "2026-11-27T22:59:14.585Z",
+    "verifiedAt": "2026-11-27T22:59:14.585Z",
+    "sourcePublishedAt": "2026-11-27T15:00:21.000Z",
+    "status": "published",
+    "author": "Rédaction PRISE MMA",
+    "readTime": "2 min",
+    "originalReporting": false,
+    "content": [
+      "<p class=\"lead\">Le combat principal d’Hexagone MMA 49 opposera Théo Ulrich à Davy Gallon chez les moins de 70 kg. RMC Sport présente cette affiche comme la finale du tournoi, disputé sur plusieurs mois. Le vainqueur recevra un chèque.</p>",
+      "<h2>Les enjeux de la finale</h2>",
+      "<p>Théo Ulrich tentera de signer une neuvième victoire en autant de combats professionnels. Son adversaire, Davy Gallon, est âgé de 37 ans et compte 24 victoires, 10 défaites et 2 égalités. Il cherchera à enchaîner un quatrième succès consécutif, selon les éléments rapportés par RMC Sport.</p>",
+      "<h2>La carte préliminaire sur Twitch et YouTube</h2>",
+      "<p>La carte préliminaire débutera à 19 h le vendredi 27 novembre 2026. Elle sera diffusée sur les chaînes Twitch et YouTube de RMC Sport Combat, indique RMC Sport. La carte principale commencera ensuite à 21 h sur RMC Sport 1.</p>",
+      "<h2>Un titre vacant en jeu chez les poids lourds</h2>",
+      "<p>Hexagone MMA 49 proposera au total 11 combats. Parmi les autres affiches de la carte principale, Anthony Morel et Tamerlan Albiekov s’affronteront pour le titre vacant des poids lourds. RMC Sport précise que le combat entre Ulrich et Gallon sera diffusé en exclusivité sur RMC Sport 1.</p>"
+    ],
+    "sources": [
+      {
+        "name": "RMC Sport",
+        "title": "Théo Ulrich - Davy Gallon: à quelle heure et sur quelle chaîne suivre la finale du tournoi à 100.000 euros...",
+        "url": "https://rmcsport.bfmtv.com/sports-de-combat/mma/theo-ulrich-davy-gallon-a-quelle-heure-et-sur-quelle-chaine-suivre-la-finale-du-tournoi-a-100-000-euros-a-l-hexagone-mma-49_AV-202611270660.html",
+        "publishedAt": "2026-11-27T15:00:21.000Z",
+        "retrievedAt": "2026-11-27T22:59:14.585Z",
+        "bodyHash": "782db3d8240f755da8e7436c0dd484d2d7258326ccb8520f886c52d109dfbd6e"
+      }
+    ],
+    "editorialReview": {
+      "method": "source-grounded-draft-and-independent-review",
+      "verifiedAt": "2026-11-27T22:56:26.954Z"
+    },
+    "image": "/assets/editorial/hexagone-mma-49-rmc-sport-detaille-les-horaires-et-la-diffusion.webp",
+    "publicationBatchId": "2026-11-27T18:00:00.000Z",
+    "evidenceHashes": [
+      {
+        "sourceUrl": "https://rmcsport.bfmtv.com/sports-de-combat/mma/theo-ulrich-davy-gallon-a-quelle-heure-et-sur-quelle-chaine-suivre-la-finale-du-tournoi-a-100-000-euros-a-l-hexagone-mma-49_AV-202611270660.html",
+        "sha256": "6a713720dac2c9159440292e1ab296af3eea8e8bec0d8a0e412622b211b5155b"
+      },
+      {
+        "sourceUrl": "https://rmcsport.bfmtv.com/sports-de-combat/mma/theo-ulrich-davy-gallon-a-quelle-heure-et-sur-quelle-chaine-suivre-la-finale-du-tournoi-a-100-000-euros-a-l-hexagone-mma-49_AV-202611270660.html",
+        "sha256": "2844b4a9a487be9ed4f36c592b80973d28746034892d2c169209984f43eb17ee"
+      }
+    ]
+  },
+  {
+    "newsKey": "dricus-du-plessis-accord-prochain-combat-refus-revanche-chimaev",
+    "imageAlt": "Photographie publiée par La Sueur avec son article source.",
+    "imageCaption": "Photographie publiée par La Sueur avec son article. Crédit : La Sueur.",
+    "imageCredit": "La Sueur",
+    "imageSource": {
+      "url": "https://lasueur.com/wp-content/uploads/2025/08/Khamzat-Chimaev-dricus-du-plessis.jpg",
+      "ogImageUrl": "https://lasueur.com/wp-content/uploads/2025/08/Khamzat-Chimaev-dricus-du-plessis.jpg",
+      "pageUrl": "https://lasueur.com/khamzat-chimaev-vs-dricus-du-plessis-2-lufc-donne-sa-reponse-27-11-2026",
+      "publisher": "La Sueur",
+      "credit": "La Sueur",
+      "creditBasis": "source-publisher-only",
+      "sourceImageAlt": null,
+      "rightsStatus": "unverified",
+      "fetchedAt": "2026-11-27T22:58:23.102Z",
+      "originalWidth": 1200,
+      "originalHeight": 675
+    },
+    "imageWidth": 1200,
+    "imageHeight": 675,
+    "illustration": false,
+    "slug": "dricus-du-plessis-revele-le-refus-de-l-ufc-pour-sa-revanche-contre-chimaev",
+    "title": "Dricus du Plessis révèle le refus de l’UFC pour sa revanche contre Chimaev",
+    "excerpt": "Dricus du Plessis affirme que l’UFC a refusé sa demande de revanche contre Khamzat Chimaev. Il annonce aussi un accord pour son prochain combat.",
+    "category": "actualites",
+    "kicker": "UFC · Déclaration",
+    "date": "2026-11-27",
+    "publishedAt": "2026-11-27T22:59:14.585Z",
+    "verifiedAt": "2026-11-27T22:59:14.585Z",
+    "sourcePublishedAt": "2026-11-27T08:54:11.000Z",
+    "status": "published",
+    "author": "Rédaction PRISE MMA",
+    "readTime": "2 min",
+    "originalReporting": false,
+    "content": [
+      "<p class=\"lead\">Dricus du Plessis affirme que l’UFC a refusé, pour le moment, sa demande de revanche contre Khamzat Chimaev. Le Sud-Africain indique aussi qu’un accord a été trouvé avec l’organisation pour son prochain combat, dont l’annonce serait imminente, sans en révéler l’adversaire.</p>",
+      "<h2>La revanche contre Chimaev écartée pour le moment</h2>",
+      "<p>Interrogé dans Fight Forecast, Du Plessis a raconté que l’UFC ne souhaitait pas organiser cette revanche à ce stade. La Sueur rapporte cette déclaration de l’ancien champion des poids moyens, qui dit avoir demandé à affronter Chimaev dès maintenant.</p>",
+      "<h2>Du Plessis reste partant pour un nouveau duel</h2>",
+      "<p>Le Sud-Africain reste néanmoins disposé à retrouver Chimaev si l’organisation choisit cette affiche pour la suite. Il a précisé qu’il accepterait ce combat, tout en estimant que son adversaire ne serait pas confronté au même rival que lors de leur précédent duel.</p>",
+      "<h2>Un accord conclu pour son prochain combat</h2>",
+      "<p>Concernant son prochain rendez-vous, Du Plessis affirme que les discussions avec l’UFC ont abouti à un accord. Il avait indiqué être prêt à combattre en février, mais aucun détail sur l’adversaire ou la date n’a été dévoilé. Le combattant promet une annonce prochaine, sans préciser quand elle interviendra.</p>"
+    ],
+    "sources": [
+      {
+        "name": "La Sueur",
+        "title": "Khamzat Chimaev vs Dricus Du Plessis 2 : l’UFC donne sa réponse",
+        "url": "https://lasueur.com/khamzat-chimaev-vs-dricus-du-plessis-2-lufc-donne-sa-reponse-27-11-2026",
+        "publishedAt": "2026-11-27T08:54:11.000Z",
+        "retrievedAt": "2026-11-27T22:59:14.585Z",
+        "bodyHash": "bf1936a289f5192b827948eef19274a1f1e7a5fbc33a83936ec22247589dee16"
+      }
+    ],
+    "editorialReview": {
+      "method": "source-grounded-draft-and-independent-review",
+      "verifiedAt": "2026-11-27T22:56:26.954Z"
+    },
+    "image": "/assets/editorial/dricus-du-plessis-revele-le-refus-de-l-ufc-pour-sa-revanche-contre-chimaev.webp",
+    "publicationBatchId": "2026-11-27T18:00:00.000Z",
+    "evidenceHashes": [
+      {
+        "sourceUrl": "https://lasueur.com/khamzat-chimaev-vs-dricus-du-plessis-2-lufc-donne-sa-reponse-27-11-2026",
+        "sha256": "2c919f9679e854ddbaea70fe503f5f284f7b4be7878f0de1952e30625d95c151"
+      },
+      {
+        "sourceUrl": "https://lasueur.com/khamzat-chimaev-vs-dricus-du-plessis-2-lufc-donne-sa-reponse-27-11-2026",
+        "sha256": "c02f77943fc5490f1f56b6b6e2b4b0a20e7b8089eabbc04539e3179b792527f0"
+      },
+      {
+        "sourceUrl": "https://lasueur.com/khamzat-chimaev-vs-dricus-du-plessis-2-lufc-donne-sa-reponse-27-11-2026",
+        "sha256": "bb2dcc1c31c50bada64ee709ed417b618430f03bd5e3546871e5a90cff067341"
+      },
+      {
+        "sourceUrl": "https://lasueur.com/khamzat-chimaev-vs-dricus-du-plessis-2-lufc-donne-sa-reponse-27-11-2026",
+        "sha256": "28b7ce5abbfa8e2f2714e04bd7a4d60dc2d6865e0fd03cd9488635765569ad8b"
+      }
+    ]
+  },
+  {
+    "newsKey": "georges-st-pierre-avis-jon-jones-meilleur-combattant",
+    "imageAlt": "Photographie publiée par ActuMMA avec son article source.",
+    "imageCaption": "Photographie publiée par ActuMMA avec son article. Crédit : ActuMMA.",
+    "imageCredit": "ActuMMA",
+    "imageSource": {
+      "url": "https://www.actumma.com/wp-content/uploads/2026/11/georges-st-pierre-goat-mma-ufc.jpg",
+      "ogImageUrl": "https://www.actumma.com/wp-content/uploads/2026/11/georges-st-pierre-goat-mma-ufc.jpg",
+      "pageUrl": "https://actumma.com/georges-st-pierre-revele-son-goat-en-mma-cest-difficile-de-trouver-quelquun-de-meilleur/195363",
+      "publisher": "ActuMMA",
+      "credit": "ActuMMA",
+      "creditBasis": "source-publisher-only",
+      "sourceImageAlt": null,
+      "rightsStatus": "unverified",
+      "fetchedAt": "2026-11-27T22:58:38.471Z",
+      "originalWidth": 1200,
+      "originalHeight": 675
+    },
+    "imageWidth": 1200,
+    "imageHeight": 675,
+    "illustration": false,
+    "slug": "georges-st-pierre-estime-qu-il-est-difficile-de-faire-mieux-que-jon-jones",
+    "title": "Georges St-Pierre estime qu’il est difficile de faire mieux que Jon Jones",
+    "excerpt": "Georges St-Pierre estime qu’il est difficile de trouver un combattant supérieur à Jon Jones, dont il souligne le talent et la résistance.",
+    "category": "actualites",
+    "kicker": "MMA · Déclaration",
+    "date": "2026-11-27",
+    "publishedAt": "2026-11-27T22:59:14.585Z",
+    "verifiedAt": "2026-11-27T22:59:14.585Z",
+    "sourcePublishedAt": "2026-11-27T08:47:21.000Z",
+    "status": "published",
+    "author": "Rédaction PRISE MMA",
+    "readTime": "2 min",
+    "originalReporting": false,
+    "content": [
+      "<p class=\"lead\">Georges St-Pierre a donné son avis sur la question du plus grand combattant de l’histoire du MMA. Dans un entretien au micro de Pound 4 Pound, rapporté par ActuMMA, l’ancien champion de l’UFC a mis en avant Jon Jones, avec qui il s’est entraîné au cours de sa carrière.</p>",
+      "<h2>Un combattant complet</h2>",
+      "<p>St-Pierre décrit l’Américain comme un athlète complet, capable d’exceller aussi bien en striking qu’en grappling. Il estime que ses qualités techniques rendent difficile la comparaison avec d’autres prétendants au statut de GOAT, parmi lesquels figurent Anderson Silva et Demetrious Johnson.</p>",
+      "<h2>La résistance de Jon Jones saluée</h2>",
+      "<p>Le Canadien souligne aussi la résistance de Jones et sa capacité à supporter des entraînements éprouvants. Selon lui, le talent ne s’accompagne pas toujours d’une telle dureté au mal. Son appréciation repose donc autant sur ce qu’il a observé à l’entraînement que sur les compétences du combattant.</p>",
+      "<h2>Son retour face à Ciryl Gane évoqué</h2>",
+      "<p>Pour étayer son avis, St-Pierre rappelle également le retour de Jones et sa victoire contre Ciryl Gane. Il juge difficile de trouver un argument allant à l’encontre de la candidature de l’Américain au titre de meilleur combattant. ActuMMA rapporte ainsi une déclaration fondée sur l’expérience personnelle du Canadien et son regard sur les qualités de Jones.</p>"
+    ],
+    "sources": [
+      {
+        "name": "ActuMMA",
+        "title": "Georges St-Pierre révèle son GOAT en MMA : « C’est difficile de trouver quelqu’un de meilleur… »",
+        "url": "https://actumma.com/georges-st-pierre-revele-son-goat-en-mma-cest-difficile-de-trouver-quelquun-de-meilleur/195363",
+        "publishedAt": "2026-11-27T08:47:21.000Z",
+        "retrievedAt": "2026-11-27T22:59:14.585Z",
+        "bodyHash": "e18317e4ac02f6b07b5cba2fb6fa8c1eeb394194f0e492ac29ef726a5b1d13fa"
+      }
+    ],
+    "editorialReview": {
+      "method": "source-grounded-draft-and-independent-review",
+      "verifiedAt": "2026-11-27T22:56:26.954Z"
+    },
+    "image": "/assets/editorial/georges-st-pierre-estime-qu-il-est-difficile-de-faire-mieux-que-jon-jones.webp",
+    "publicationBatchId": "2026-11-27T18:00:00.000Z",
+    "evidenceHashes": [
+      {
+        "sourceUrl": "https://actumma.com/georges-st-pierre-revele-son-goat-en-mma-cest-difficile-de-trouver-quelquun-de-meilleur/195363",
+        "sha256": "074a7779aab4d85a6ad7bd0c07887d4f4396c96a927d09dcfd31ff3b9439dabe"
+      },
+      {
+        "sourceUrl": "https://actumma.com/georges-st-pierre-revele-son-goat-en-mma-cest-difficile-de-trouver-quelquun-de-meilleur/195363",
+        "sha256": "4cce3d11c77de1434bcb42ad96af8a86f0db36f9e756a70c1bf9279654630586"
+      },
+      {
+        "sourceUrl": "https://actumma.com/georges-st-pierre-revele-son-goat-en-mma-cest-difficile-de-trouver-quelquun-de-meilleur/195363",
+        "sha256": "1fee70b40c7450a226dbe74cabf2e01a0f0e874c7ab0b5f1cd0744579acda958"
+      }
+    ]
+  },
+  {
+    "newsKey": "dricus-du-plessis-pronostic-adesanya-magomedov",
+    "imageAlt": "Photographie publiée par ActuMMA avec son article source.",
+    "imageCaption": "Photographie publiée par ActuMMA avec son article. Crédit : ActuMMA.",
+    "imageCredit": "ActuMMA",
+    "imageSource": {
+      "url": "https://www.actumma.com/wp-content/uploads/2026/11/pronostic-adesanya-magomedov-ufc-du-plessis.jpg",
+      "ogImageUrl": "https://www.actumma.com/wp-content/uploads/2026/11/pronostic-adesanya-magomedov-ufc-du-plessis.jpg",
+      "pageUrl": "https://actumma.com/dricus-du-plessis-livre-pronostic-combat-israel-adesanya-vs-shara-magomedov/195359",
+      "publisher": "ActuMMA",
+      "credit": "ActuMMA",
+      "creditBasis": "source-publisher-only",
+      "sourceImageAlt": null,
+      "rightsStatus": "unverified",
+      "fetchedAt": "2026-11-27T22:58:56.883Z",
+      "originalWidth": 1200,
+      "originalHeight": 675
+    },
+    "imageWidth": 1200,
+    "imageHeight": 675,
+    "illustration": false,
+    "slug": "dricus-du-plessis-mise-sur-israel-adesanya-face-a-shara-magomedov",
+    "title": "Dricus Du Plessis mise sur Israel Adesanya face à Shara Magomedov",
+    "excerpt": "Dricus Du Plessis mise sur Israel Adesanya face à Shara Magomedov. Il estime que le Nigérian peut encore s’imposer après son changement d’équipe.",
+    "category": "actualites",
+    "kicker": "UFC · Pronostic",
+    "date": "2026-11-27",
+    "publishedAt": "2026-11-27T22:59:14.585Z",
+    "verifiedAt": "2026-11-27T22:59:14.585Z",
+    "sourcePublishedAt": "2026-11-27T06:39:07.000Z",
+    "status": "published",
+    "author": "Rédaction PRISE MMA",
+    "readTime": "2 min",
+    "originalReporting": false,
+    "content": [
+      "<p class=\"lead\">Comme le rapporte ActuMMA, Dricus Du Plessis voit Israel Adesanya s’imposer contre Shara Magomedov. Le Nigérian doit affronter son adversaire à Riyad, le 5 décembre, en tête d’affiche de l’UFC Fight Night 295. Du Plessis a livré son pronostic au micro de Fight Forecast.</p>",
+      "<h2>Un pronostic favorable à Adesanya</h2>",
+      "<p>Adesanya reste sur quatre défaites consécutives à l’UFC. Il a quitté City Kickboxing pour rejoindre Unity MMA, où il s’entraîne notamment avec Alexander Volkanovski. Du Plessis, qui l’avait soumis à l’UFC 305 en août 2024, estime que ce changement d’équipe peut lui donner une motivation supplémentaire.</p>",
+      "<h2>La confiance de Du Plessis en Adesanya</h2>",
+      "<p>Le Sud-Africain a expliqué à Fight Forecast qu’il croyait toujours aux chances de son ancien rival. Selon lui, si Adesanya retrouve le niveau affiché lors de leur affrontement, il sera trop fort pour Magomedov. Du Plessis a aussi salué la décision de son ancien adversaire de continuer à affronter des combattants de haut niveau.</p>",
+      "<h2>Une possible retraite après une victoire</h2>",
+      "<p>Du Plessis estime que l’héritage d’Adesanya est déjà établi et que l’UFC n’a plus besoin de lui. Il pense toutefois que le Nigérian aime profondément ce sport et pourrait vouloir continuer pour lui-même. Une victoire importante contre Magomedov pourrait, selon lui, conduire Adesanya à envisager l’arrêt de sa carrière, mais Du Plessis considère qu’il doit d’ici là pouvoir poursuivre les combats.</p>"
+    ],
+    "sources": [
+      {
+        "name": "ActuMMA",
+        "title": "Dricus Du Plessis livre son pronostic sur le combat Israel Adesanya vs Shara Magomedov à l’UFC Riyad",
+        "url": "https://actumma.com/dricus-du-plessis-livre-pronostic-combat-israel-adesanya-vs-shara-magomedov/195359",
+        "publishedAt": "2026-11-27T06:39:07.000Z",
+        "retrievedAt": "2026-11-27T22:59:14.585Z",
+        "bodyHash": "0a962d310af7bbff13bd249a808831952f7c6930284cb3b163ab76ecc0b39287"
+      }
+    ],
+    "editorialReview": {
+      "method": "source-grounded-draft-and-independent-review",
+      "verifiedAt": "2026-11-27T22:56:26.954Z"
+    },
+    "image": "/assets/editorial/dricus-du-plessis-mise-sur-israel-adesanya-face-a-shara-magomedov.webp",
+    "publicationBatchId": "2026-11-27T18:00:00.000Z",
+    "evidenceHashes": [
+      {
+        "sourceUrl": "https://actumma.com/dricus-du-plessis-livre-pronostic-combat-israel-adesanya-vs-shara-magomedov/195359",
+        "sha256": "e595f6e168eab5f8b715833a34de28e8dd89629b7f001183205f5a4b8a0c1115"
+      },
+      {
+        "sourceUrl": "https://actumma.com/dricus-du-plessis-livre-pronostic-combat-israel-adesanya-vs-shara-magomedov/195359",
+        "sha256": "a725ef3e6b74999a9c970f38fa53aee27c308c48759662cf13a9591d5c3b6ee3"
+      },
+      {
+        "sourceUrl": "https://actumma.com/dricus-du-plessis-livre-pronostic-combat-israel-adesanya-vs-shara-magomedov/195359",
+        "sha256": "4f89ad55b0e5917e4bb21535e4a032a114b2c62b93aa38235ee0c730b08ae914"
+      }
+    ]
+  },
+  {
     "newsKey": "tyron-woodley-retrait-ceinture-islam-makhachev",
     "imageAlt": "Photographie publiée par ActuMMA avec son article source.",
     "imageCaption": "Photographie publiée par ActuMMA avec son article. Crédit : ActuMMA.",
