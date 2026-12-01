@@ -1,5 +1,457 @@
 [
   {
+    "newsKey": "israel-adesanya-etat-esprit-preparation-retour-ufc",
+    "imageAlt": "Photographie publiée par ActuMMA avec son article source.",
+    "imageCaption": "Photographie publiée par ActuMMA avec son article. Crédit : ActuMMA.",
+    "imageCredit": "ActuMMA",
+    "imageSource": {
+      "url": "https://www.actumma.com/wp-content/uploads/2026/12/israel-adesanya-se-livre-avant-ufc-riyad-shara-magomedov.jpg",
+      "ogImageUrl": "https://www.actumma.com/wp-content/uploads/2026/12/israel-adesanya-se-livre-avant-ufc-riyad-shara-magomedov.jpg",
+      "pageUrl": "https://actumma.com/apres-quatre-defaites-consecutives-israel-adesanya-se-confie-avant-son-retour-a-lufc/195457",
+      "publisher": "ActuMMA",
+      "credit": "ActuMMA",
+      "creditBasis": "source-publisher-only",
+      "sourceImageAlt": null,
+      "rightsStatus": "unverified",
+      "fetchedAt": "2026-12-01T09:43:40.344Z",
+      "originalWidth": 1200,
+      "originalHeight": 675
+    },
+    "imageWidth": 1200,
+    "imageHeight": 675,
+    "illustration": false,
+    "slug": "israel-adesanya-dit-avoir-retrouve-le-plaisir-de-s-entrainer-avant-son-retour",
+    "title": "Israel Adesanya dit avoir retrouvé le plaisir de s’entraîner avant son retour",
+    "excerpt": "Israel Adesanya affirme avoir retrouvé le plaisir de s’entraîner et ne pas ressentir de pression avant son retour face à Shara Magomedov.",
+    "category": "actualites",
+    "kicker": "UFC · Déclaration",
+    "date": "2026-12-01",
+    "publishedAt": "2026-12-01T09:43:28.698Z",
+    "verifiedAt": "2026-12-01T09:43:28.698Z",
+    "sourcePublishedAt": "2026-12-01T09:07:19.000Z",
+    "status": "published",
+    "author": "Rédaction PRISE MMA",
+    "readTime": "2 min",
+    "originalReporting": false,
+    "content": [
+      "<p class=\"lead\">Israel Adesanya dit avoir retrouvé le plaisir de s’entraîner avant son retour dans l’octogone face à Shara Magomedov. Dans un entretien accordé à MMA Fighting, dont ActuMMA rapporte les propos, le Néo-Zélandais explique ne pas ressentir de pression particulière à l’approche de cette rencontre.</p>",
+      "<h2>Une préparation centrée sur ses qualités</h2>",
+      "<p>Cette préparation intervient après un changement d’équipe, décidé à la suite de nombreuses années au City Kickboxing. ActuMMA rappelle qu’Adesanya arrive sur une série de quatre défaites consécutives. Le combattant explique que son camp a été centré sur ses points forts, tout en étudiant ce que Magomedov fait le mieux.</p>",
+      "<h2>Le plaisir de retrouver ses repères</h2>",
+      "<p>Adesanya dit avoir apprécié ce travail, qui lui a permis de se concentrer sur ses qualités et de les retrouver. Il explique aussi vouloir se rappeler pourquoi il pratique ce sport et évoque le plaisir de chercher comment neutraliser des adversaires redoutables.</p>",
+      "<h2>Les critiques comptent moins à ses yeux</h2>",
+      "<p>Le Néo-Zélandais ajoute que les commentaires sur les réseaux sociaux comptent moins à ses yeux que les paroles des personnes proches de lui. ActuMMA indique qu’il doit affronter Magomedov à l’UFC Riyad ce samedi 5 décembre.</p>"
+    ],
+    "sources": [
+      {
+        "name": "ActuMMA",
+        "title": "Après quatre défaites consécutives, Israel Adesanya se confie avant son retour à l’UFC",
+        "url": "https://actumma.com/apres-quatre-defaites-consecutives-israel-adesanya-se-confie-avant-son-retour-a-lufc/195457",
+        "publishedAt": "2026-12-01T09:07:19.000Z",
+        "retrievedAt": "2026-12-01T09:43:28.698Z",
+        "bodyHash": "c03c4f229479d0bf9c0d00012c88d4fe9cd7d956b76fbc97071c7ee071e48381"
+      }
+    ],
+    "editorialReview": {
+      "method": "source-grounded-draft-and-independent-review",
+      "verifiedAt": "2026-12-01T09:43:28.698Z"
+    },
+    "image": "/assets/editorial/israel-adesanya-dit-avoir-retrouve-le-plaisir-de-s-entrainer-avant-son-retour.webp",
+    "publicationBatchId": "2026-11-30T18:00:00.000Z",
+    "evidenceHashes": [
+      {
+        "sourceUrl": "https://actumma.com/apres-quatre-defaites-consecutives-israel-adesanya-se-confie-avant-son-retour-a-lufc/195457",
+        "sha256": "aa987f8ee4c22c3606fa9c8d0b2de6fb6fc65b9f8f24bbd07b90c5a84946e0d3"
+      },
+      {
+        "sourceUrl": "https://actumma.com/apres-quatre-defaites-consecutives-israel-adesanya-se-confie-avant-son-retour-a-lufc/195457",
+        "sha256": "324ecdc35683baabbff7356649ac91615f07ff15548440a2f695bb3fb3677980"
+      },
+      {
+        "sourceUrl": "https://actumma.com/apres-quatre-defaites-consecutives-israel-adesanya-se-confie-avant-son-retour-a-lufc/195457",
+        "sha256": "a9657e0479cab7c2f553879e54f812f090a8ea13188347113607389db9d7077c"
+      }
+    ]
+  },
+  {
+    "newsKey": "ufc-arabie-saoudite-diffusion-horaire",
+    "imageAlt": "Photographie publiée par La Sueur avec son article source.",
+    "imageCaption": "Photographie publiée par La Sueur avec son article. Crédit : La Sueur.",
+    "imageCredit": "La Sueur",
+    "imageSource": {
+      "url": "https://lasueur.com/wp-content/uploads/2026/12/ufc-arabie-saoudite-adesanya-shara-bullet-matthieu-letho-duclos-heure-chaine.webp",
+      "ogImageUrl": "https://lasueur.com/wp-content/uploads/2026/12/ufc-arabie-saoudite-adesanya-shara-bullet-matthieu-letho-duclos-heure-chaine.webp",
+      "pageUrl": "https://lasueur.com/ufc-arabie-saoudite-adesanya-vs-shara-magomedov-quelle-heure-quelle-chaine-1-12-2026",
+      "publisher": "La Sueur",
+      "credit": "La Sueur",
+      "creditBasis": "source-publisher-only",
+      "sourceImageAlt": null,
+      "rightsStatus": "unverified",
+      "fetchedAt": "2026-12-01T09:44:16.990Z",
+      "originalWidth": 1200,
+      "originalHeight": 675
+    },
+    "imageWidth": 1200,
+    "imageHeight": 675,
+    "illustration": false,
+    "slug": "ufc-arabie-saoudite-horaire-et-diffusion-annonces",
+    "title": "UFC Arabie saoudite : horaire et diffusion annoncés",
+    "excerpt": "La Sueur indique que l’UFC Arabie saoudite sera diffusé sur RMC Sport, avec un début de carte principale annoncé à 19h.",
+    "category": "actualites",
+    "kicker": "UFC · Diffusion",
+    "date": "2026-12-01",
+    "publishedAt": "2026-12-01T09:43:28.698Z",
+    "verifiedAt": "2026-12-01T09:43:28.698Z",
+    "sourcePublishedAt": "2026-12-01T09:00:00.000Z",
+    "status": "published",
+    "author": "Rédaction PRISE MMA",
+    "readTime": "2 min",
+    "originalReporting": false,
+    "content": [
+      "<p class=\"lead\">L’UFC Arabie saoudite se tiendra à Riyad le samedi 5 décembre 2026. Pour les téléspectateurs français, La Sueur indique que l’événement sera diffusé sur RMC Sport. Le début de la carte principale est annoncé à 19h, un horaire en début de soirée.</p>",
+      "<h2>Adesanya face à Magomedov</h2>",
+      "<p>La tête d’affiche opposera Israel Adesanya à Shara Magomedov chez les poids moyens. L’ancien champion fera son retour après quatre défaites consécutives, selon l’article. En co-événement principal, Ian Garry affrontera Yaroslav Amosov dans un duel en cinq rounds chez les welters.</p>",
+      "<h2>Matthieu Letho Duclos au programme</h2>",
+      "<p>La carte comprend également le combat du Français Matthieu Letho Duclos, qui disputera, d’après La Sueur, son deuxième duel à l’UFC. Il sera opposé à Modestino Rodrigues. Le programme mentionne aussi notamment Mateusz Rebecki contre Elves Brener et Bruno Silva face à Jafel Filho.</p>",
+      "<h2>Un Fight Night à Riyad</h2>",
+      "<p>Cette soirée est présentée comme le dernier Fight Night du calendrier annuel. La Sueur donne ainsi l’horaire de lancement de la carte principale et le diffuseur à retenir pour suivre l’événement.</p>"
+    ],
+    "sources": [
+      {
+        "name": "La Sueur",
+        "title": "UFC Arabie Saoudite – Adesanya vs Shara Magomedov : quelle heure, quelle chaîne ?",
+        "url": "https://lasueur.com/ufc-arabie-saoudite-adesanya-vs-shara-magomedov-quelle-heure-quelle-chaine-1-12-2026",
+        "publishedAt": "2026-12-01T09:00:00.000Z",
+        "retrievedAt": "2026-12-01T09:43:28.698Z",
+        "bodyHash": "64affe2eababce0ab5988be1c5b0fd4a7e3c31f93957fb48b46d464a7313502d"
+      }
+    ],
+    "editorialReview": {
+      "method": "source-grounded-draft-and-independent-review",
+      "verifiedAt": "2026-12-01T09:43:28.698Z"
+    },
+    "image": "/assets/editorial/ufc-arabie-saoudite-horaire-et-diffusion-annonces.webp",
+    "publicationBatchId": "2026-11-30T18:00:00.000Z",
+    "evidenceHashes": [
+      {
+        "sourceUrl": "https://lasueur.com/ufc-arabie-saoudite-adesanya-vs-shara-magomedov-quelle-heure-quelle-chaine-1-12-2026",
+        "sha256": "4ce4abcd50227ae9594185a345544fc8252e3c2d18d7cee163c73a11fb8fc383"
+      },
+      {
+        "sourceUrl": "https://lasueur.com/ufc-arabie-saoudite-adesanya-vs-shara-magomedov-quelle-heure-quelle-chaine-1-12-2026",
+        "sha256": "e975ebb72d76abdafb3c1aecf70ea58f08a36bf8aa927f102ca6a4e50ec2fc3b"
+      },
+      {
+        "sourceUrl": "https://lasueur.com/ufc-arabie-saoudite-adesanya-vs-shara-magomedov-quelle-heure-quelle-chaine-1-12-2026",
+        "sha256": "aa53856c557b2f1da4d8c167992afd2ffaf68590f401e63461a2fabb9f37151c"
+      }
+    ]
+  },
+  {
+    "newsKey": "samba-sima-titre-poids-mouches-batsukh-uuganbayar",
+    "imageAlt": "Photographie publiée par ActuMMA avec son article source.",
+    "imageCaption": "Photographie publiée par ActuMMA avec son article. Crédit : ActuMMA.",
+    "imageCredit": "ActuMMA",
+    "imageSource": {
+      "url": "https://www.actumma.com/wp-content/uploads/2026/12/samba-sima-retour-hexagone-mma.jpg",
+      "ogImageUrl": "https://www.actumma.com/wp-content/uploads/2026/12/samba-sima-retour-hexagone-mma.jpg",
+      "pageUrl": "https://actumma.com/samba-sima-va-faire-son-retour-a-lhexagone-mma-avec-une-ceinture-en-jeu/195452",
+      "publisher": "ActuMMA",
+      "credit": "ActuMMA",
+      "creditBasis": "source-publisher-only",
+      "sourceImageAlt": null,
+      "rightsStatus": "unverified",
+      "fetchedAt": "2026-12-01T09:44:31.595Z",
+      "originalWidth": 1200,
+      "originalHeight": 675
+    },
+    "imageWidth": 1200,
+    "imageHeight": 675,
+    "illustration": false,
+    "slug": "samba-sima-disputera-le-titre-des-poids-mouches-de-l-hexagone-mma",
+    "title": "Samba Sima disputera le titre des poids mouches de l’Hexagone MMA",
+    "excerpt": "Samba Sima retrouvera l’Hexagone MMA le 8 janvier 2027 à Paris, avec le titre des poids mouches en jeu face à Batsukh Uuganbayar.",
+    "category": "actualites",
+    "kicker": "Hexagone MMA · Combat pour le titre",
+    "date": "2026-12-01",
+    "publishedAt": "2026-12-01T09:43:28.698Z",
+    "verifiedAt": "2026-12-01T09:43:28.698Z",
+    "sourcePublishedAt": "2026-12-01T08:48:04.000Z",
+    "status": "published",
+    "author": "Rédaction PRISE MMA",
+    "readTime": "2 min",
+    "originalReporting": false,
+    "content": [
+      "<p class=\"lead\">ActuMMA rapporte que l’Hexagone MMA a annoncé le retour de Samba Sima dans la cage, avec une ceinture en jeu. Le Français affrontera Batsukh Uuganbayar pour le titre des poids mouches, lors d’un événement organisé à Paris.</p>",
+      "<h2>Un combat prévu à Paris</h2>",
+      "<p>Le duel est programmé le vendredi 8 janvier 2027 au Zénith de Paris La Villette. Sima, qui avait disputé son précédent combat pour la ceinture des poids coqs, descendra dans la catégorie inférieure pour cette nouvelle occasion de décrocher un titre professionnel.</p>",
+      "<h2>Un retour après une première défaite</h2>",
+      "<p>Cette annonce intervient après sa première défaite chez les professionnels, concédée face à Léopold Goi en octobre dernier. Avant ce revers, Sima avait remporté ses trois premiers combats professionnels avant la limite.</p>",
+      "<h2>Batsukh Uuganbayar, un adversaire expérimenté</h2>",
+      "<p>Âgé de 34 ans, Uuganbayar est notamment passé par l’ARES. Il s’y est imposé par T.K.-O. au deuxième round face à Jhonatan Oliveira en juin 2025, puis s’est incliné par soumission contre Temerlan Azizov en décembre de la même année.</p>"
+    ],
+    "sources": [
+      {
+        "name": "ActuMMA",
+        "title": "Samba Sima va faire son retour à l’Hexagone MMA avec une ceinture en jeu",
+        "url": "https://actumma.com/samba-sima-va-faire-son-retour-a-lhexagone-mma-avec-une-ceinture-en-jeu/195452",
+        "publishedAt": "2026-12-01T08:48:04.000Z",
+        "retrievedAt": "2026-12-01T09:43:28.698Z",
+        "bodyHash": "6ffc2c2a4d212f5662eed76c55d35259ca6cc96cdba4337aa85d4147f927d787"
+      }
+    ],
+    "editorialReview": {
+      "method": "source-grounded-draft-and-independent-review",
+      "verifiedAt": "2026-12-01T09:43:28.698Z"
+    },
+    "image": "/assets/editorial/samba-sima-disputera-le-titre-des-poids-mouches-de-l-hexagone-mma.webp",
+    "publicationBatchId": "2026-11-30T18:00:00.000Z",
+    "evidenceHashes": [
+      {
+        "sourceUrl": "https://actumma.com/samba-sima-va-faire-son-retour-a-lhexagone-mma-avec-une-ceinture-en-jeu/195452",
+        "sha256": "a2897d1d0d93d82ea2a9b2086e7a78c74156af15d866773cac4ac7d1691919a2"
+      },
+      {
+        "sourceUrl": "https://actumma.com/samba-sima-va-faire-son-retour-a-lhexagone-mma-avec-une-ceinture-en-jeu/195452",
+        "sha256": "ed3e0c1b431bc03816ecce51c12f1298ae72898a147c8eb60cb9262a47ea2b31"
+      },
+      {
+        "sourceUrl": "https://actumma.com/samba-sima-va-faire-son-retour-a-lhexagone-mma-avec-une-ceinture-en-jeu/195452",
+        "sha256": "e7080d0330ca11e54cd0dede5e71f920e8d39217fb699afb19fe020d46fa05b5"
+      },
+      {
+        "sourceUrl": "https://actumma.com/samba-sima-va-faire-son-retour-a-lhexagone-mma-avec-une-ceinture-en-jeu/195452",
+        "sha256": "ca8f5b7cb098a08a0f167e0e28770e1f2752ca3e5407c85551bd0c141ef4c50c"
+      }
+    ]
+  },
+  {
+    "newsKey": "conor-mcgregor-coups-genou-tete-sol-ufc",
+    "imageAlt": "Photographie publiée par La Sueur avec son article source.",
+    "imageCaption": "Photographie publiée par La Sueur avec son article. Crédit : La Sueur.",
+    "imageCredit": "La Sueur",
+    "imageSource": {
+      "url": "https://lasueur.com/wp-content/uploads/2026/05/conor-mcgregor-mystic-mac.jpeg",
+      "ogImageUrl": "https://lasueur.com/wp-content/uploads/2026/05/conor-mcgregor-mystic-mac.jpeg",
+      "pageUrl": "https://lasueur.com/conor-mcgregor-suggere-changement-regle-ufc-1-12-2026",
+      "publisher": "La Sueur",
+      "credit": "La Sueur",
+      "creditBasis": "source-publisher-only",
+      "sourceImageAlt": null,
+      "rightsStatus": "unverified",
+      "fetchedAt": "2026-12-01T09:44:46.456Z",
+      "originalWidth": 1920,
+      "originalHeight": 1080
+    },
+    "imageWidth": 1200,
+    "imageHeight": 675,
+    "illustration": false,
+    "slug": "conor-mcgregor-plaide-pour-autoriser-les-coups-de-genou-a-la-tete-au-sol-a-l-ufc",
+    "title": "Conor McGregor plaide pour autoriser les coups de genou à la tête au sol à l’UFC",
+    "excerpt": "Conor McGregor souhaite que l’UFC autorise les coups de genou à la tête d’un adversaire au sol, actuellement interdits dans l’organisation.",
+    "category": "actualites",
+    "kicker": "UFC · Évolution des règles",
+    "date": "2026-12-01",
+    "publishedAt": "2026-12-01T09:43:28.698Z",
+    "verifiedAt": "2026-12-01T09:43:28.698Z",
+    "sourcePublishedAt": "2026-12-01T06:45:00.000Z",
+    "status": "published",
+    "author": "Rédaction PRISE MMA",
+    "readTime": "2 min",
+    "originalReporting": false,
+    "content": [
+      "<p class=\"lead\">Conor McGregor plaide pour une évolution du règlement de l’UFC : il aimerait que l’organisation autorise les coups de genou à la tête d’un adversaire au sol, actuellement interdits. Au micro de 1xBet, l’Irlandais a fait part de cette préférence, rapporte La Sueur.</p>",
+      "<h2>Une règle qu’il voudrait modifier</h2>",
+      "<p>McGregor préférerait que l’UFC ajoute des frappes autorisées plutôt que d’en retirer. Il a notamment évoqué la possibilité de frapper avec le genou à la tête un adversaire au sol. Cette proposition concerne une interdiction qu’il avait lui-même enfreinte lors de son combat contre Khabib Nurmagomedov, en 2018, alors qu’il se trouvait sur le dos.</p>",
+      "<h2>Des règles qu’il juge déjà proches de la perfection</h2>",
+      "<p>La Sueur rapporte aussi que McGregor estime que le règlement de l’organisation est aujourd’hui aussi proche de la perfection que possible. Il s’est par ailleurs opposé à l’idée d’interdire les coups de pied obliques au genou, qu’il considère comme une technique importante pour le sport.</p>",
+      "<h2>Une pratique déjà autorisée ailleurs</h2>",
+      "<p>Les coups de genou à la tête d’un adversaire au sol sont permis dans d’autres organisations, notamment au ONE Championship et au RIZIN, selon La Sueur. La proposition de McGregor porte donc sur une différence de règlement entre ces organisations et l’UFC.</p>"
+    ],
+    "sources": [
+      {
+        "name": "La Sueur",
+        "title": "Conor McGregor suggère un changement de règle à l’UFC",
+        "url": "https://lasueur.com/conor-mcgregor-suggere-changement-regle-ufc-1-12-2026",
+        "publishedAt": "2026-12-01T06:45:00.000Z",
+        "retrievedAt": "2026-12-01T09:43:28.698Z",
+        "bodyHash": "7a233adadd4c4005545ac4d69fb400eaa0ddb43626b87988be97fc70e09cd154"
+      }
+    ],
+    "editorialReview": {
+      "method": "source-grounded-draft-and-independent-review",
+      "verifiedAt": "2026-12-01T09:43:28.698Z"
+    },
+    "image": "/assets/editorial/conor-mcgregor-plaide-pour-autoriser-les-coups-de-genou-a-la-tete-au-sol-a-l-ufc.webp",
+    "publicationBatchId": "2026-11-30T18:00:00.000Z",
+    "evidenceHashes": [
+      {
+        "sourceUrl": "https://lasueur.com/conor-mcgregor-suggere-changement-regle-ufc-1-12-2026",
+        "sha256": "07e447daa8648f8aebe2cfdfd01465aba4ba01fbf33c8232a44ee0b8b7bccaf6"
+      },
+      {
+        "sourceUrl": "https://lasueur.com/conor-mcgregor-suggere-changement-regle-ufc-1-12-2026",
+        "sha256": "ef11eb05ead24b593ab2d5eba5267401518d4d360c5484fba178022648c0a937"
+      },
+      {
+        "sourceUrl": "https://lasueur.com/conor-mcgregor-suggere-changement-regle-ufc-1-12-2026",
+        "sha256": "ac82a4d346dc42819f13ad9ce46c2c76ceab28b6938cf90be37ef0791366fc25"
+      },
+      {
+        "sourceUrl": "https://lasueur.com/conor-mcgregor-suggere-changement-regle-ufc-1-12-2026",
+        "sha256": "238cc573ac7d5dbe354897ccad01584f5899b251d8e71133fb1c1e36b98477cc"
+      }
+    ]
+  },
+  {
+    "newsKey": "daniel-cormier-conseille-gaethje-eviter-revanche-topuria",
+    "imageAlt": "Photographie publiée par La Sueur avec son article source.",
+    "imageCaption": "Photographie publiée par La Sueur avec son article. Crédit : La Sueur.",
+    "imageCredit": "La Sueur",
+    "imageSource": {
+      "url": "https://lasueur.com/wp-content/uploads/2026/05/ilia-topuria-emotif-justin-gaethje.jpeg",
+      "ogImageUrl": "https://lasueur.com/wp-content/uploads/2026/05/ilia-topuria-emotif-justin-gaethje.jpeg",
+      "pageUrl": "https://lasueur.com/legende-ufc-sugger-justin-gaethje-fuir-ilia-topuria-1-12-2026",
+      "publisher": "La Sueur",
+      "credit": "La Sueur",
+      "creditBasis": "source-publisher-only",
+      "sourceImageAlt": null,
+      "rightsStatus": "unverified",
+      "fetchedAt": "2026-12-01T09:45:01.514Z",
+      "originalWidth": 1920,
+      "originalHeight": 1080
+    },
+    "imageWidth": 1200,
+    "imageHeight": 675,
+    "illustration": false,
+    "slug": "daniel-cormier-conseille-a-justin-gaethje-d-eviter-une-revanche-contre-ilia-topuria",
+    "title": "Daniel Cormier conseille à Justin Gaethje d’éviter une revanche contre Ilia Topuria",
+    "excerpt": "Daniel Cormier juge une revanche entre Justin Gaethje et Ilia Topuria très risquée et conseille à l’Américain de l’éviter.",
+    "category": "actualites",
+    "kicker": "UFC · Déclaration",
+    "date": "2026-12-01",
+    "publishedAt": "2026-12-01T09:43:28.698Z",
+    "verifiedAt": "2026-12-01T09:43:28.698Z",
+    "sourcePublishedAt": "2026-12-01T05:50:00.000Z",
+    "status": "published",
+    "author": "Rédaction PRISE MMA",
+    "readTime": "2 min",
+    "originalReporting": false,
+    "content": [
+      "<p class=\"lead\">Daniel Cormier déconseille à Justin Gaethje d’affronter de nouveau Ilia Topuria. Dans un article publié par La Sueur, l’ancien champion présente cette revanche comme un combat particulièrement dangereux pour l’Américain.</p>",
+      "<h2>Cormier met en avant le risque</h2>",
+      "<p>Selon le média, Cormier estime que Topuria pourrait battre Gaethje lors des neuf affrontements suivants s’ils se retrouvaient face à face. Il précise toutefois qu’il ne prédit pas cette issue : il souligne seulement que Topuria en serait capable.</p>",
+      "<h2>Une victoire difficile pour Gaethje</h2>",
+      "<p>Gaethje a infligé à Topuria sa première défaite en carrière, mais sa victoire n’a pas été sans difficulté. La Sueur rapporte que l’Américain a été touché par un coup au foie avant de serrer les dents et de s’imposer.</p>",
+      "<h2>Gaethje privilégie d’autres options</h2>",
+      "<p>Le conseil de Cormier intervient alors que Gaethje ne compte pas accorder de revanche immédiate à Topuria. S’il remonte dans l’octogone, l’Américain préfère se tourner vers Arman Tsarukyan ou envisager un superfight contre Alexander Volkanovski. Il laisse aussi planer le doute sur une éventuelle retraite.</p>"
+    ],
+    "sources": [
+      {
+        "name": "La Sueur",
+        "title": "Une légende de l’UFC suggère à Justin Gaethje de fuir Ilia Topuria",
+        "url": "https://lasueur.com/legende-ufc-sugger-justin-gaethje-fuir-ilia-topuria-1-12-2026",
+        "publishedAt": "2026-12-01T05:50:00.000Z",
+        "retrievedAt": "2026-12-01T09:43:28.698Z",
+        "bodyHash": "c133862b7f6dba47270996a43434c55b87707e39a93fcdaa9310dd3aee9f1053"
+      }
+    ],
+    "editorialReview": {
+      "method": "source-grounded-draft-and-independent-review",
+      "verifiedAt": "2026-12-01T09:43:28.698Z"
+    },
+    "image": "/assets/editorial/daniel-cormier-conseille-a-justin-gaethje-d-eviter-une-revanche-contre-ilia-topuria.webp",
+    "publicationBatchId": "2026-11-30T18:00:00.000Z",
+    "evidenceHashes": [
+      {
+        "sourceUrl": "https://lasueur.com/legende-ufc-sugger-justin-gaethje-fuir-ilia-topuria-1-12-2026",
+        "sha256": "9908264b848256cdd38ef5cd6b980957ea32ae7a0d14cb821a81c5802fabeb5c"
+      },
+      {
+        "sourceUrl": "https://lasueur.com/legende-ufc-sugger-justin-gaethje-fuir-ilia-topuria-1-12-2026",
+        "sha256": "dbce88591538e75f40e7134fa18c30312bba45d397bff9a041dbe415e92aa626"
+      },
+      {
+        "sourceUrl": "https://lasueur.com/legende-ufc-sugger-justin-gaethje-fuir-ilia-topuria-1-12-2026",
+        "sha256": "777c2af7dee8e925ed6d47bc2b6683077983b5ea7145e0930552362397c37f9f"
+      }
+    ]
+  },
+  {
+    "newsKey": "abdul-el-sayed-salue-victoire-khabib-mcgregor",
+    "imageAlt": "UFC 229 : Khabib contre McGregor",
+    "imageCaption": "Photographie publiée par MMA Fighting avec son article. Crédit : MMA Fighting.",
+    "imageCredit": "MMA Fighting",
+    "imageSource": {
+      "url": "https://platform.mmafighting.com/wp-content/uploads/sites/109/2026/11/gettyimages-1046917650.jpg?quality=90&strip=all&crop=0%2C0%2C100%2C74.537216867307&w=1200",
+      "ogImageUrl": "https://platform.mmafighting.com/wp-content/uploads/sites/109/2026/11/gettyimages-1046917650.jpg?quality=90&strip=all&crop=0%2C0%2C100%2C74.537216867307&w=1200",
+      "pageUrl": "https://mmafighting.com/ufc/524007/senator-elect-abdul-el-sayed-praises-khabib-nurmagomedov-for-beating-truly-terrible-human-being-conor-mcgregor",
+      "publisher": "MMA Fighting",
+      "credit": "MMA Fighting",
+      "creditBasis": "source-publisher-only",
+      "sourceImageAlt": "UFC 229: Khabib v McGregor",
+      "rightsStatus": "unverified",
+      "fetchedAt": "2026-12-01T09:45:44.282Z",
+      "originalWidth": 1200,
+      "originalHeight": 623
+    },
+    "imageWidth": 1200,
+    "imageHeight": 675,
+    "illustration": false,
+    "slug": "abdul-el-sayed-salue-la-victoire-de-khabib-nurmagomedov-contre-conor-mcgregor",
+    "title": "Abdul El-Sayed salue la victoire de Khabib Nurmagomedov contre Conor McGregor",
+    "excerpt": "Abdul El-Sayed explique son admiration pour Khabib Nurmagomedov, qu’il salue pour sa victoire contre Conor McGregor à l’UFC 229.",
+    "category": "actualites",
+    "kicker": "UFC · Déclaration",
+    "date": "2026-12-01",
+    "publishedAt": "2026-12-01T09:43:28.698Z",
+    "verifiedAt": "2026-12-01T09:43:28.698Z",
+    "sourcePublishedAt": "2026-12-01T00:00:00.000Z",
+    "status": "published",
+    "author": "Rédaction PRISE MMA",
+    "readTime": "2 min",
+    "originalReporting": false,
+    "content": [
+      "<p class=\"lead\">Abdul El-Sayed, élu sénateur du Michigan, a expliqué pourquoi Khabib Nurmagomedov figure parmi ses combattants préférés. Lors d’une prise de parole auprès de Vic Mensa publiée sur YouTube, il a salué la victoire de l’ancien champion contre Conor McGregor à l’UFC 229, un combat dont il garde un souvenir marquant.</p>",
+      "<h2>Une victoire qui a marqué El-Sayed</h2>",
+      "<p>Comme le rapporte MMA Fighting, El-Sayed présente cette performance comme une raison majeure de son admiration pour le combattant russe retraité. Il l’a décrit comme un « O.G. » et a souligné qu’il avait pris le dessus sur McGregor lors de leur affrontement.</p>",
+      "<h2>Des réserves sur l’après-combat</h2>",
+      "<p>Son appréciation de la victoire n’efface toutefois pas ses réserves sur la suite de la soirée. El-Sayed a dit ne pas avoir aimé que Nurmagomedov saute par-dessus la cage après le combat, estimant qu’il aurait dû se contenter de la victoire. Il a aussi vivement critiqué McGregor, qu’il considère comme une très mauvaise personne.</p>",
+      "<h2>Le contexte de l’UFC 229</h2>",
+      "<p>Nurmagomedov avait soumis McGregor pour conserver son titre des poids légers, avant de franchir la cage et de s’en prendre à l’équipe de l’Irlandais. Élu en novembre, El-Sayed doit prendre ses fonctions en janvier.</p>"
+    ],
+    "sources": [
+      {
+        "name": "MMA Fighting",
+        "title": "Senator-elect Abdul El-Sayed praises Khabib Nurmagomedov for beating ‘truly terrible human being’ Conor McGregor",
+        "url": "https://mmafighting.com/ufc/524007/senator-elect-abdul-el-sayed-praises-khabib-nurmagomedov-for-beating-truly-terrible-human-being-conor-mcgregor",
+        "publishedAt": "2026-12-01T00:00:00.000Z",
+        "retrievedAt": "2026-12-01T09:43:28.698Z",
+        "bodyHash": "5a1cf98ad5854a9baa2695f7d8a872f4d5666cea40edda0627316bab89425c4d"
+      }
+    ],
+    "editorialReview": {
+      "method": "source-grounded-draft-and-independent-review",
+      "verifiedAt": "2026-12-01T09:43:28.698Z"
+    },
+    "image": "/assets/editorial/abdul-el-sayed-salue-la-victoire-de-khabib-nurmagomedov-contre-conor-mcgregor.webp",
+    "publicationBatchId": "2026-11-30T18:00:00.000Z",
+    "evidenceHashes": [
+      {
+        "sourceUrl": "https://mmafighting.com/ufc/524007/senator-elect-abdul-el-sayed-praises-khabib-nurmagomedov-for-beating-truly-terrible-human-being-conor-mcgregor",
+        "sha256": "4b96e1833969a80a4e64aef82f09e2e8d7694082771c7a4993d3d40eee9c5f58"
+      },
+      {
+        "sourceUrl": "https://mmafighting.com/ufc/524007/senator-elect-abdul-el-sayed-praises-khabib-nurmagomedov-for-beating-truly-terrible-human-being-conor-mcgregor",
+        "sha256": "3744cd616fafc16b6c6825d0106b6c41d9def978bc31c1f96aeca3b96e59fe08"
+      },
+      {
+        "sourceUrl": "https://mmafighting.com/ufc/524007/senator-elect-abdul-el-sayed-praises-khabib-nurmagomedov-for-beating-truly-terrible-human-being-conor-mcgregor",
+        "sha256": "64dba75d543cb6e82972d34c665ebae3593bc53383275a2a5f203a4e968490ed"
+      }
+    ]
+  },
+  {
     "newsKey": "oceane-samson-prochain-combat-ceinture",
     "imageAlt": "Photographie publiée par RMC Sport avec son article source.",
     "imageCaption": "Photographie publiée par RMC Sport avec son article. Crédit : RMC Sport.",
