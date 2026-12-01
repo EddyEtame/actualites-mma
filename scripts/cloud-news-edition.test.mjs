@@ -3,7 +3,7 @@ import assert from 'node:assert/strict';
 import fs from 'node:fs/promises';
 import os from 'node:os';
 import path from 'node:path';
-import { modelJson, draftArticle, verifyCloud, writerEnvironment, assertPublishedDataValid } from './cloud-news-edition.mjs';
+import { modelJson, draftArticle, verifyCloud, writerEnvironment, assertPublishedDataValid, pageProblems, runCloudEdition } from './cloud-news-edition.mjs';
 
 const now='2026-10-07T18:00:00Z';
 const passages=['The fighter confirmed he is interested in this MMA match.', 'The organization has not yet announced a confirmed date.'];
@@ -193,4 +193,48 @@ test('cloud smoke fails an unexpected provider response without changing article
   const fixture=await smokeFixture(t);const original=await fs.readFile(fixture.articlesPath,'utf8');
   await assert.rejects(verifyCloud({...fixture,model:async()=>({answer:'unexpected'})}),error=>error.code==='PROVIDER_SMOKE_FAILED');
   assert.equal(await fs.readFile(fixture.articlesPath,'utf8'),original);
+});
+
+test('a draft the final site audit would refuse is caught before the edition keeps it',()=>{
+  const good={title:'Ciryl Gane confirme son retour',excerpt:'Le poids lourd français annonce son retour dans l’octogone après plusieurs mois d’absence, selon son entourage.',kicker:'UFC · Annonce',image:'/assets/editorial/gane.webp',imageAlt:'Ciryl Gane à la pesée.',imageCaption:'Ciryl Gane à la pesée. Crédit : Source MMA.',author:'Rédaction PRISE MMA',content:['<p>Texte attribué.</p>'],sources:[{name:'Source MMA',title:'Gane confirms comeback'}],illustration:false,imageSource:{pageUrl:'https://mma.test/gane',url:'https://mma.test/gane.jpg'}};
+  const codes=(article,others=[])=>pageProblems(article,others).map(problem=>problem.code);
+  assert.deepEqual(codes(good),[]);
+  // 146 characters on the page become 166 once its straight quotes are written as entities; the audit allows 160.
+  assert.deepEqual(codes({...good,excerpt:'Le combattant a répondu "pas maintenant" puis "plus tard" à la question de son retour, sans fixer de date ni d’adversaire pour son combat suivant.'}),['DESCRIPTION_LENGTH']);
+  assert.deepEqual(codes({...good,excerpt:'Gane revient.'}),['DESCRIPTION_LENGTH']);
+  assert.deepEqual(codes(good,[{title:'Ciryl  Gane confirme son retour',image:'/assets/editorial/autre.webp'}]),['DUPLICATE_TITLE']);
+  assert.deepEqual(codes(good,[{title:'Un autre titre',image:'/assets/editorial/gane.webp'}]),['DUPLICATE_IMAGE']);
+  assert.deepEqual(codes({...good,imageCaption:'Ciryl Gane. Crédit : Archive · source : Source MMA.'}),['NEGATIVE_LABEL']);
+  assert.deepEqual(codes({...good,imageSource:{url:'https://mma.test/gane.jpg'}}),['PHOTO_PROVENANCE']);
+});
+
+test('a draft publication would refuse gives way to the next subject, and the edition still publishes six (run #243)',async t=>{
+  const directory=await fs.mkdtemp(path.join(os.tmpdir(),'actu-mma-edition-'));
+  t.after(()=>fs.rm(directory,{recursive:true,force:true}));
+  const articlesPath=path.join(directory,'articles.json');const publicRoot=path.join(directory,'public');const editorial=path.join(publicRoot,'assets/editorial');
+  const config={batchSize:6,cadenceHours:72,maxSourceAgeHours:72,scheduleAnchor:now,pendingGraceHours:24,requestTimeoutMs:1000,feeds:[{name:'Source MMA',host:'mma.test',url:'https://mma.test/feed'}],officialHosts:[],writerModel:'test-model'};
+  // Published on 9 November, as on the site; the fight later changed opponent.
+  const covered={slug:'damian-pinas-et-baisangur-susurkaev-devraient-s-affronter-a-l-ufc-335',newsKey:'damian-pinas-baisangur-susurkaev-ufc-335',title:'Damian Pinas et Baisangur Susurkaev devraient s’affronter à l’UFC 335',excerpt:'Les deux invaincus sont annoncés face à face.',category:'actualites',status:'published',content:['<p>Article publié.</p>'],publishedAt:'2026-10-05T18:00:00Z',date:'2026-10-05',sourcePublishedAt:'2026-10-05T08:00:00.000Z',image:'/assets/editorial/damian-pinas-et-baisangur-susurkaev-devraient-s-affronter-a-l-ufc-335.webp',sources:[{name:'Source MMA',title:'Pinas and Susurkaev expected at UFC 335',url:'https://mma.test/story/old',publishedAt:'2026-10-05T08:00:00Z',retrievedAt:'2026-10-05T18:00:00Z'}]};
+  await fs.writeFile(articlesPath,JSON.stringify([covered]));
+  const headlines=['Ciryl Gane confirme son retour dans l’octogone','Damian Pinas affrontera Christopher Ewert à l’UFC 335 après le forfait de Baisangur Susurkaev','Benoît Saint Denis vise une revanche rapide','Manon Fiorot attend toujours une date','Nassourdine Imavov prépare sa prochaine sortie','Morgan Charrière change de salle d’entraînement','Taylor Lapilus signe un nouveau contrat'];
+  // A photograph left by a renamed headline keeps its file: the new article takes another address.
+  await fs.mkdir(editorial,{recursive:true});await fs.writeFile(path.join(editorial,'ciryl-gane-confirme-son-retour-dans-l-octogone.webp'),'old');
+  const candidates=headlines.map((_,i)=>({title:i===1?'UFC 335 opponent change':`Fighter news ${['amber','bronze','copper','denim','emerald','fuchsia','golden'][i]}`,source:'Source MMA',url:`https://mma.test/story/${i}`,publishedAt:'2026-10-07T10:00:00Z',body:candidate.body,bodyHash:`hash-${i}`,image:`https://mma.test/photo-${i}.jpg`,imageAlt:null}));
+  const model=async request=>{
+    if (request.name==='actu_mma_fact_review') return approve;
+    const i=candidates.findIndex(item=>item.url===JSON.parse(request.input).url);
+    return {...draft,title:headlines[i],newsKey:`sujet-${i}`,excerpt:'Une prise de parole ouvre une piste sans fixer de combat, selon le média qui rapporte cette déclaration.'};
+  };
+  const photograph=async({sources})=>({webp:Buffer.from('webp'),fields:{imageAlt:'Le combattant à la pesée.',imageCaption:'Le combattant à la pesée. Crédit : Source MMA.',imageCredit:'Source MMA',imageSource:{pageUrl:sources[0].url,url:sources[0].image},imageWidth:1200,imageHeight:675,illustration:false}});
+  const result=await runCloudEdition({environment:{OPENAI_API_KEY:'test'},config,now,articlesPath,publicRoot,reportDirectory:path.join(directory,'.news'),discover:async()=>({feeds:[{name:'Source MMA',ok:true,discovered:7}],candidates,rejected:[]}),photograph,model});
+  assert.equal(result.published,6);
+  const saved=JSON.parse(await fs.readFile(articlesPath,'utf8'));
+  assert.equal(saved.length,7);assert.deepEqual(saved.at(-1),covered);
+  assert.ok(!saved.some(article=>article.title.includes('Christopher Ewert')));
+  assert.ok(saved.slice(0,6).every(article=>article.publishedAt===now&&article.sources[0].retrievedAt===now));
+  assert.equal(saved[0].slug,'ciryl-gane-confirme-son-retour-dans-l-octogone-2');
+  assert.equal(await fs.readFile(path.join(editorial,'ciryl-gane-confirme-son-retour-dans-l-octogone.webp'),'utf8'),'old');
+  const rejections=JSON.parse(await fs.readFile(path.join(directory,'.news/editorial-rejections.json'),'utf8'));
+  assert.deepEqual(rejections.map(item=>[item.url,item.code]),[['https://mma.test/story/1','DUPLICATE_BATCH']]);
+  assert.match(rejections[0].message,/repeats damian-pinas-et-baisangur-susurkaev-devraient-s-affronter-a-l-ufc-335/);
 });

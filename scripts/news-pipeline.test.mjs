@@ -3,7 +3,7 @@ import assert from 'node:assert/strict';
 import fs from 'node:fs/promises';
 import os from 'node:os';
 import path from 'node:path';
-import { isFresh, parseFeed, canonicalUrl, extractSource, discoverNews, publishBatch, validateArticles, scheduledSlot, batchDue, sameTopic, fetchSource, containsEvidence, wordCount, decodeEntities, plainText } from './news-pipeline.mjs';
+import { isFresh, parseFeed, canonicalUrl, extractSource, discoverNews, publishBatch, admitArticle, validateArticles, scheduledSlot, batchDue, sameTopic, fetchSource, containsEvidence, wordCount, decodeEntities, plainText } from './news-pipeline.mjs';
 
 const now = '2026-10-07T18:00:00.000Z';
 const sourceDate = '2026-10-07T10:00:00.000Z';
@@ -82,6 +82,13 @@ test('five articles and duplicate topics never modify publication data', async t
   const batch=Array.from({length:6},(_,i)=>article(i));batch[5].newsKey=batch[0].newsKey;
   await assert.rejects(publishBatch({batch,articlesPath,config,now,fetchImpl:mockFetch}),error=>error.code==='DUPLICATE_BATCH');
   assert.equal(await fs.readFile(articlesPath,'utf8'),original);
+});
+test('a follow-up whose headline repeats a covered fight is refused by the very check publication runs (run #243)', async () => {
+  const covered={...article(0),slug:'damian-pinas-et-baisangur-susurkaev-devraient-s-affronter-a-l-ufc-335',newsKey:'damian-pinas-baisangur-susurkaev-ufc-335',title:'Damian Pinas et Baisangur Susurkaev devraient s’affronter à l’UFC 335'};
+  const followUp={...article(1),slug:'damian-pinas-affrontera-christopher-ewert-a-l-ufc-335-apres-le-forfait-de-baisangur-susurkaev',newsKey:'damian-pinas-christopher-ewert-ufc-335',title:'Damian Pinas affrontera Christopher Ewert à l’UFC 335 après le forfait de Baisangur Susurkaev'};
+  await assert.rejects(admitArticle(followUp,[covered],{now,config,fetchImpl:mockFetch}),error=>error.code==='DUPLICATE_BATCH'&&error.message.includes(`repeats ${covered.slug}`));
+  const [source]=await admitArticle(article(1),[covered],{now,config,fetchImpl:mockFetch});
+  assert.equal(source.url,'https://mma.test/story/1');assert.equal(source.retrievedAt,now);
 });
 test('unsupported evidence in last article aborts entire batch', async t => {
   const articlesPath=await temporaryDatabase(t);const batch=Array.from({length:6},(_,i)=>article(i));batch[5].sourceEvidence[0].excerpt='A fabricated passage that never appeared in any report.';

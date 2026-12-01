@@ -308,8 +308,32 @@ export async function publishBatch(options = {}) {
   try { return await publishLocked({ ...options, articlesPath }); }
   finally { await lock.close(); await fs.rm(lockPath, { force: true }); }
 }
-// `prefetched` (canonical URL → source read at discovery, minutes earlier) is re-checked without downloading
-// the page again: a third request from a datacenter is exactly what bot protections refuse (lasueur.com, 13 Oct 2026).
+/**
+ * Every check publication makes on one article of an edition, and only those. The writer runs this same function on
+ * each draft before keeping it, so a draft publication would refuse gives way to the next subject instead of sinking
+ * the whole paid edition here (run #243, 30 Nov 2026: a follow-up on a fight covered on 9 November). `seen` holds the
+ * published articles, then the edition's earlier ones. `prefetched` (canonical URL → source read at discovery) is
+ * re-checked without downloading the page again: a third request from a datacenter is exactly what bot protections
+ * refuse (lasueur.com, 13 Oct 2026). Returns the verified sources as publication records them.
+ */
+export async function admitArticle(article, seen, { now, config, fetchImpl = fetch, prefetched = new Map(), sourceCache = new Map() }) {
+  const validation = validateArticles([article], { now, batch: true, config });
+  if (!validation.ok) throw new NewsError('INVALID_BATCH', validation.errors.join('\n'));
+  const covered = duplicateOf(article, seen);
+  if (covered) throw new NewsError('DUPLICATE_BATCH', `Source, topic, newsKey or slug already published: ${article.slug} repeats ${covered.slug ?? covered.url}.`);
+  for (const source of article.sources) {
+    const key = trustedUrl(source.url, config);
+    if (!sourceCache.has(key)) sourceCache.set(key, prefetched.get(canonicalUrl(source.url)) ?? await fetchSource(key, config, fetchImpl));
+    const fetched = sourceCache.get(key);
+    if (!isFresh(fetched.publishedAt, now, config.maxSourceAgeHours)) throw new NewsError('STALE_OR_FUTURE_SOURCE', `Original source outside the last ${config.maxSourceAgeHours} hours: ${source.url}`);
+    if (Date.parse(fetched.publishedAt) !== Date.parse(source.publishedAt)) throw new NewsError('SOURCE_DATE_MISMATCH', `Original timestamp differs from supplied metadata: ${source.url}`);
+    for (const evidence of article.sourceEvidence.filter(item => canonicalUrl(item.sourceUrl) === canonicalUrl(source.url))) {
+      if (!containsEvidence(fetched.body, evidence.excerpt)) throw new NewsError('UNSUPPORTED_EVIDENCE', `Supporting passage absent from fetched source: ${article.slug}`);
+    }
+  }
+  if (article.sourceEvidence.some(item => !sourceUrls(article).includes(canonicalUrl(item.sourceUrl)))) throw new NewsError('UNATTRIBUTED_EVIDENCE', `Evidence references an unlisted source: ${article.slug}`);
+  return article.sources.map(source => ({ ...source, url: canonicalUrl(source.url), retrievedAt: now, bodyHash: sourceCache.get(trustedUrl(source.url, config)).bodyHash }));
+}
 async function publishLocked({ batch, articlesPath, config, now = new Date().toISOString(), fetchImpl = fetch, dryRun = false, prefetched = new Map() }) {
   config ??= await loadConfig();
   if (!Array.isArray(batch) || batch.length !== config.batchSize) throw new NewsError('WRONG_BATCH_SIZE', `Exactly ${config.batchSize} articles required. Nothing was published.`);
@@ -320,19 +344,7 @@ async function publishLocked({ batch, articlesPath, config, now = new Date().toI
   if (!validation.ok) throw new NewsError('INVALID_BATCH', validation.errors.join('\n'));
   const seen = [...existing]; const prepared = []; const sourceCache = new Map();
   for (const article of batch) {
-    if (duplicateOf(article, seen)) throw new NewsError('DUPLICATE_BATCH', `Source, topic, newsKey or slug already published: ${article.slug}. Nothing was published.`);
-    for (const source of article.sources) {
-      const key = trustedUrl(source.url, config);
-      if (!sourceCache.has(key)) sourceCache.set(key, prefetched.get(canonicalUrl(source.url)) ?? await fetchSource(key, config, fetchImpl));
-      const fetched = sourceCache.get(key);
-      if (!isFresh(fetched.publishedAt, now, config.maxSourceAgeHours)) throw new NewsError('STALE_OR_FUTURE_SOURCE', `Original source outside the last 72 hours: ${source.url}`);
-      if (Date.parse(fetched.publishedAt) !== Date.parse(source.publishedAt)) throw new NewsError('SOURCE_DATE_MISMATCH', `Original timestamp differs from supplied metadata: ${source.url}`);
-      for (const evidence of article.sourceEvidence.filter(item => canonicalUrl(item.sourceUrl) === canonicalUrl(source.url))) {
-        if (!containsEvidence(fetched.body, evidence.excerpt)) throw new NewsError('UNSUPPORTED_EVIDENCE', `Supporting passage absent from fetched source: ${article.slug}`);
-      }
-    }
-    if (article.sourceEvidence.some(item => !sourceUrls(article).includes(canonicalUrl(item.sourceUrl)))) throw new NewsError('UNATTRIBUTED_EVIDENCE', `Evidence references an unlisted source: ${article.slug}`);
-    const sourceFacts = article.sources.map(source => ({ ...source, url: canonicalUrl(source.url), retrievedAt: now, bodyHash: sourceCache.get(trustedUrl(source.url, config)).bodyHash }));
+    const sourceFacts = await admitArticle(article, seen, { now, config, fetchImpl, prefetched, sourceCache });
     // Evidence fingerprints retain auditability without publishing copied source passages.
     const { sourceEvidence, updatedAt, ...publicArticle } = article;
     const published = { ...publicArticle, status: 'published', verifiedAt: now, sources: sourceFacts, publishedAt: now, date: now.slice(0, 10), sourcePublishedAt: new Date(Math.min(...sourceFacts.map(source => Date.parse(source.publishedAt)))).toISOString(), publicationBatchId: due.slot, evidenceHashes: sourceEvidence.map(item => ({ sourceUrl: canonicalUrl(item.sourceUrl), sha256: createHash('sha256').update(plainText(item.excerpt)).digest('hex') })) };

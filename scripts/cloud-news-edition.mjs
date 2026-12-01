@@ -2,8 +2,8 @@
 import fs from 'node:fs/promises';
 import path from 'node:path';
 import { fileURLToPath } from 'node:url';
-import { loadConfig, discoverNews, batchDue, publishBatch, canonicalUrl, validateArticles, fetchSource, containsEvidence, evidenceText, wordCount, NewsError } from './news-pipeline.mjs';
-import { SITE_NAME } from '../src/lib/editorial.mjs';
+import { loadConfig, discoverNews, batchDue, publishBatch, admitArticle, canonicalUrl, validateArticles, fetchSource, containsEvidence, evidenceText, wordCount, NewsError } from './news-pipeline.mjs';
+import { SITE_NAME, metaDescription, asAttribute, DESCRIPTION_CHARS, NEGATIVE_LABEL } from '../src/lib/editorial.mjs';
 
 const ROOT = path.resolve(path.dirname(fileURLToPath(import.meta.url)), '..');
 const HOUR = 3_600_000;
@@ -176,7 +176,23 @@ function reviewDraft(source, draft, { model, existingCoverage }) {
   return model({schema:reviewSchema,name:'actu_mma_fact_review',instructions:REVIEWER,maxOutputTokens:8000,input:JSON.stringify({source,draft,existingCoverage:existingCoverage.slice(0,120).map(article=>({title:article.title,excerpt:article.excerpt,newsKey:article.newsKey,sourceTitles:article.sources?.map(source=>source.title)}))})});
 }
 
-export async function draftArticle(candidate, { now, model = modelJson, existingCoverage = [], sourceImageAlt = null } = {}) {
+/**
+ * What the build audit checks on an article page, applied to a draft before the edition keeps it: a published
+ * edition that fails the audit is thrown away whole. `others` holds the edition's kept articles and the published ones.
+ */
+export function pageProblems(article, others) {
+  const problems = [];
+  const description = asAttribute(metaDescription(article.excerpt ?? '')).length;
+  if (description < DESCRIPTION_CHARS.min || description > DESCRIPTION_CHARS.max) problems.push({code:'DESCRIPTION_LENGTH',message:`The page description would hold ${description} characters; the audit requires ${DESCRIPTION_CHARS.min} to ${DESCRIPTION_CHARS.max}.`});
+  if (others.some(other => plainTitle(other.title) === plainTitle(article.title))) problems.push({code:'DUPLICATE_TITLE',message:'Headline already used by a published article.'});
+  if (others.some(other => other.image && other.image === article.image)) problems.push({code:'DUPLICATE_IMAGE',message:`Photograph file already used: ${article.image}`});
+  const shown = [article.title, article.excerpt, article.kicker, article.imageAlt, article.imageCaption, article.author, ...(article.content ?? []), ...(article.sources ?? []).flatMap(source => [source.name, source.title])];
+  if (NEGATIVE_LABEL.test(shown.join(' '))) problems.push({code:'NEGATIVE_LABEL',message:'The article shows a label the audit refuses on every page.'});
+  if (article.illustration !== false || !article.imageSource?.pageUrl || !article.imageSource?.url) problems.push({code:'PHOTO_PROVENANCE',message:'The audit requires the source photograph and the page it comes from.'});
+  return problems;
+}
+
+export async function draftArticle(candidate, { now, model = modelJson, existingCoverage = [], takenSlugs = [], sourceImageAlt = null } = {}) {
   const source = {sourceName:candidate.source,title:candidate.title,publishedAt:candidate.publishedAt,url:candidate.url,body:candidate.body,sourceImageAlt};
   let draft = await model({schema:draftSchema,name:'actu_mma_article',instructions:WRITER,input:JSON.stringify(source),maxOutputTokens:12000});
   let problems = draftProblems(draft, candidate);
@@ -193,7 +209,7 @@ export async function draftArticle(candidate, { now, model = modelJson, existing
     const review = await reviewDraft(source, draft, { model, existingCoverage });
     if (!review.supported || !review.newInformation || !review.isMma) throw new NewsError('EDITORIAL_REJECTED',`Independent review rejected the revised draft: ${review.reasons.join('; ')}`);
   }
-  const slug=uniqueSlug(slugify(draft.title), existingCoverage.map(article=>article.slug));
+  const slug=uniqueSlug(slugify(draft.title), [...existingCoverage.map(article=>article.slug), ...takenSlugs]);
   const content=draft.paragraphs.flatMap((paragraph,i)=>[...(paragraph.heading ? [`<h2>${escapeHtml(paragraph.heading)}</h2>`] : []),`<p${i===0?' class="lead"':''}>${escapeHtml(paragraph.text)}</p>`]);
   return {slug,title:draft.title,excerpt:draft.excerpt,newsKey:slugify(draft.newsKey),category:'actualites',kicker:draft.kicker,...(draft.imageAlt?.trim() ? {imageAlt:draft.imageAlt.trim()} : {}),date:now.slice(0,10),publishedAt:now,verifiedAt:now,sourcePublishedAt:candidate.publishedAt,status:'published',author:`Rédaction ${SITE_NAME}`,readTime:`${Math.max(2,Math.ceil(wordCount(content.join(' '))/200))} min`,originalReporting:false,content,sources:[{name:candidate.source,title:candidate.title,url:candidate.url,publishedAt:candidate.publishedAt,retrievedAt:now}],sourceEvidence:draft.evidence.map(excerpt=>({sourceUrl:candidate.url,excerpt})),editorialReview:{method:'source-grounded-draft-and-independent-review',verifiedAt:now}};
 }
@@ -211,49 +227,60 @@ async function pendingOrFail(error, { due, now, config, environment }) {
   return { published:0, pending:true, reason:error.code };
 }
 
-export async function runCloudEdition({ environment = process.env, photograph = defaultPhotograph } = {}) {
-  const config=await loadConfig();const now=new Date().toISOString();
-  const articlesPath=path.join(ROOT,'src/data/articles.json');const articles=JSON.parse(await fs.readFile(articlesPath,'utf8'));
+export async function runCloudEdition({ environment = process.env, photograph = defaultPhotograph, config, now = new Date().toISOString(), articlesPath = path.join(ROOT,'src/data/articles.json'), publicRoot = path.join(ROOT,'public'), reportDirectory = path.join(ROOT,'.news'), discover = discoverNews, model } = {}) {
+  config ??= await loadConfig();
+  const articles=JSON.parse(await fs.readFile(articlesPath,'utf8'));
   const due=batchDue(articles,now,config);
   if (!due.due) {console.log(JSON.stringify({status:'not-due',...due}));return {published:0};}
   environment = writerEnvironment(environment, config);
   if (!environment.OPENAI_API_KEY) throw new NewsError('WRITER_NOT_CONFIGURED','GitHub Actions secret OPENAI_API_KEY is required for autonomous French editorial writing. Nothing was published.');
   if (!environment.MMA_WRITER_MODEL) throw new NewsError('WRITER_MODEL_NOT_CONFIGURED','Set writerModel in scripts/news-sources.json or the repository variable MMA_WRITER_MODEL. Nothing was published.');
+  model ??= options => modelJson({...options,environment});
   assertPublishedDataValid(articles, now, config);
-  await fs.mkdir(path.join(ROOT,'.news'),{recursive:true});
+  await fs.mkdir(reportDirectory,{recursive:true});
   let report;
-  try { report=await discoverNews({articles,config,now}); }
+  try { report=await discover({articles,config,now}); }
   catch (error) { if (error.code === 'ALL_FEEDS_FAILED') return pendingOrFail(error,{due,now,config,environment}); throw error; }
   // Source bodies stay in the runner; the retained diagnostics hold URLs and reasons only.
-  await fs.writeFile(path.join(ROOT,'.news/discovery.json'),JSON.stringify(report,null,2)+'\n');
+  await fs.writeFile(path.join(reportDirectory,'discovery.json'),JSON.stringify(report,null,2)+'\n');
   if (report.candidates.length < config.batchSize) return pendingOrFail(new NewsError('INSUFFICIENT_FRESH_NEWS',`Only ${report.candidates.length}/${config.batchSize} verified new MMA subjects. Nothing was published.`),{due,now,config,environment});
+  const prefetched=new Map(report.candidates.map(candidate=>[canonicalUrl(candidate.url),candidate]));
+  const directory=path.join(publicRoot,'assets/editorial');
+  // A photograph can outlive its article's address (a renamed headline keeps its image): no new file takes its name.
+  const takenSlugs=(await fs.readdir(directory).catch(()=>[])).filter(name=>name.endsWith('.webp')).map(name=>name.slice(0,-'.webp'.length));
   const batch=[];const rejections=[];
   for (const candidate of report.candidates) {
     let photo;
     try { photo=await photograph({sources:[sourceForPhoto(candidate)]}); }
-    catch(error) { rejections.push({url:candidate.url,code:'IMAGE_UNUSABLE',message:error.message});console.warn('[EDITORIAL] Rejected candidate: IMAGE_UNUSABLE');continue; }
+    catch(error) { rejections.push({url:candidate.url,code:'IMAGE_UNUSABLE',message:error.message});console.warn(`[EDITORIAL] Rejected candidate: IMAGE_UNUSABLE ${candidate.url}`);continue; }
     try {
-      const article=await draftArticle(candidate,{now,sourceImageAlt:photo.fields.imageSource?.sourceImageAlt,existingCoverage:[...batch.map(item=>item.article),...articles],model:options=>modelJson({...options,environment})});
-      // Every page needs its own title: a repeated headline would fail the final audit after the whole edition was paid for.
-      if ([...batch.map(item=>item.article),...articles].some(other=>plainTitle(other.title)===plainTitle(article.title))) throw new NewsError('DUPLICATE_TITLE','Headline already used by a published article.');
+      const kept=batch.map(item=>item.article);
+      const draft=await draftArticle(candidate,{now,sourceImageAlt:photo.fields.imageSource?.sourceImageAlt,existingCoverage:[...kept,...articles],takenSlugs,model});
+      const article={...photo.fields,...draft,image:`/assets/editorial/${draft.slug}.webp`};
+      // Publication and the final site audit judge this article again. Judged here by the same code, a refused draft
+      // gives way to the next subject instead of sinking the paid edition (run #243, 30 November 2026).
+      await admitArticle(article,[...articles,...kept],{now,config,prefetched});
+      const problem=pageProblems(article,[...kept,...articles])[0];
+      if (problem) throw new NewsError(problem.code,problem.message);
       batch.push({article,photo});
     }
     catch(error) {
       if (error.details?.fatal) throw error;
-      rejections.push({url:candidate.url,code:error.code,message:error.message});console.warn(`[EDITORIAL] Rejected candidate: ${error.code ?? 'MODEL_ERROR'}`);
+      rejections.push({url:candidate.url,code:error.code,message:error.message});console.warn(`[EDITORIAL] Rejected candidate: ${error.code ?? 'MODEL_ERROR'} ${candidate.url}`);
     }
     if (batch.length === config.batchSize) break;
   }
-  await fs.writeFile(path.join(ROOT,'.news/editorial-rejections.json'),JSON.stringify(rejections,null,2)+'\n');
+  await fs.writeFile(path.join(reportDirectory,'editorial-rejections.json'),JSON.stringify(rejections,null,2)+'\n');
   const refused = Object.entries(blockedHosts(report)).map(([host, count]) => `${host} : ${count} page(s) refusée(s) à ce serveur`);
   await summarise(environment,[`### Édition ${due.slot}`,'',`${batch.length}/${config.batchSize} articles retenus sur ${report.candidates.length} sujets frais.`,'',`Flux : ${report.feeds.map(feed => feed.ok ? `${feed.name} ${feed.discovered}` : `${feed.name} injoignable (${feed.error})`).join(' · ')}`,...(refused.length ? ['',`Accès refusé : ${refused.join(' · ')}`] : []),'','| Résultat | Source |','|---|---|',...batch.map(item=>`| Retenu : ${item.article.title.replace(/\|/g,'/')} | ${item.article.sources[0].url} |`),...rejections.map(item=>`| ${item.code} | ${item.url} |`)]);
   if (batch.length !== config.batchSize) return pendingOrFail(new NewsError('INSUFFICIENT_REVIEWED_NEWS',`Only ${batch.length}/${config.batchSize} factual, new French articles passed independent review. Nothing was published.`),{due,now,config,environment});
-  const directory=path.join(ROOT,'public/assets/editorial');await fs.mkdir(directory,{recursive:true});
-  const illustrated=batch.map(({article,photo})=>({...photo.fields,...article,image:`/assets/editorial/${article.slug}.webp`}));
+  await fs.mkdir(directory,{recursive:true});
   const written=[];
   try {
     for (const {article,photo} of batch) { const file=path.join(directory,`${article.slug}.webp`); await fs.writeFile(file,photo.webp,{flag:'wx'}); written.push(file); }
-    const result=await publishBatch({batch:illustrated,articlesPath,config,now:new Date().toISOString(),prefetched:new Map(report.candidates.map(candidate=>[canonicalUrl(candidate.url),candidate]))});
+    // The edition has one instant, the one its sources were chosen at: a source fresh then stays fresh at publication,
+    // however long drafting took.
+    const result=await publishBatch({batch:batch.map(item=>item.article),articlesPath,config,now,prefetched});
     if (environment.GITHUB_OUTPUT) await fs.appendFile(environment.GITHUB_OUTPUT,`published=${result.published}\n`);
     console.log(JSON.stringify(result,null,2));return result;
   } catch (error) {

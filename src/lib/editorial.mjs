@@ -21,6 +21,13 @@ export function metaDescription(text = '', max = 158) {
   if (kept.trim().length >= 50) return kept.trim();
   return clean.slice(0, clean.lastIndexOf(' ', max - 1)).replace(/[\s,;:–—-]+$/, '') + '…';
 }
+
+// What the build audit demands of every page. The automatic edition holds each draft to the same rules before keeping
+// it: an article that fails the audit once published throws away the whole paid edition.
+export const DESCRIPTION_CHARS = { min: 50, max: 160 };
+export const NEGATIVE_LABEL = /nouvelles en attente|Archive ·/;
+// Astro writes the & and " of an attribute value as entities, and the audit measures the page as written.
+export const asAttribute = value => String(value).replace(/&/g, '&amp;').replace(/"/g, '&quot;');
 export const FRESH_WINDOW_MS = 72 * 60 * 60 * 1000;
 
 export function sourceTime(article) {

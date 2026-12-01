@@ -2,7 +2,7 @@ import fs from 'node:fs';
 import path from 'node:path';
 import assert from 'node:assert/strict';
 import sharp from 'sharp';
-import { publishedArticles, SITE_URL } from '../src/lib/editorial.mjs';
+import { publishedArticles, SITE_URL, DESCRIPTION_CHARS, NEGATIVE_LABEL } from '../src/lib/editorial.mjs';
 const root = path.resolve(import.meta.dirname, '..');
 const dist = path.join(root, 'dist');
 const files = fs.readdirSync(dist, { recursive: true }).filter(file => file.endsWith('.html'));
@@ -24,9 +24,9 @@ for (const file of files) {
   assert.equal(canonical, SITE_URL + route, `${route}: canonical mismatch`);
   assert.equal(html.match(/<meta property="og:url" content="([^"]+)"/)?.[1], canonical, `${route}: og:url differs from canonical`);
   const description = html.match(/<meta name="description" content="([^"]*)"/)?.[1] ?? '';
-  assert(description.length >= 50 && description.length <= 160, `${route}: description must hold 50–160 characters (${description.length})`);
+  assert(description.length >= DESCRIPTION_CHARS.min && description.length <= DESCRIPTION_CHARS.max, `${route}: description must hold ${DESCRIPTION_CHARS.min}–${DESCRIPTION_CHARS.max} characters (${description.length})`);
   // Never announce an absence to the visitor: an edition is dated, not "pending" or "archived".
-  assert(!/nouvelles en attente|Archive ·/.test(html), `${route}: negative edition label`);
+  assert(!NEGATIVE_LABEL.test(html), `${route}: negative edition label`);
   // A shared link shows what this page alone says: its own photograph or its own card (npm run og).
   const shareImage = html.match(/<meta property="og:image" content="([^"]+)"/)?.[1] ?? '';
   assert(shareImage.startsWith(SITE_URL + '/') && fs.existsSync(path.join(dist, decodeURIComponent(shareImage.slice(SITE_URL.length)))), `${route}: share image missing (${shareImage})`);
