@@ -1,5 +1,453 @@
 [
   {
+    "newsKey": "roman-kopylov-accepte-combat-israel-adesanya",
+    "imageAlt": "Photographie publiée par ActuMMA avec son article source.",
+    "imageCaption": "Photographie publiée par ActuMMA avec son article. Crédit : ActuMMA.",
+    "imageCredit": "ActuMMA",
+    "imageSource": {
+      "url": "https://www.actumma.com/wp-content/uploads/2026/12/roman-kopylov-combat-israel-adesanya-ufc.jpg",
+      "ogImageUrl": "https://www.actumma.com/wp-content/uploads/2026/12/roman-kopylov-combat-israel-adesanya-ufc.jpg",
+      "pageUrl": "https://actumma.com/roman-kopylov-raconte-comment-il-sest-retrouve-a-affronter-israel-adesanya-a-lufc-riyad/195533",
+      "publisher": "ActuMMA",
+      "credit": "ActuMMA",
+      "creditBasis": "source-publisher-only",
+      "sourceImageAlt": null,
+      "rightsStatus": "unverified",
+      "fetchedAt": "2026-12-04T07:17:53.598Z",
+      "originalWidth": 1200,
+      "originalHeight": 675
+    },
+    "imageWidth": 1200,
+    "imageHeight": 675,
+    "illustration": false,
+    "slug": "roman-kopylov-explique-comment-il-a-accepte-d-affronter-israel-adesanya",
+    "title": "Roman Kopylov explique comment il a accepté d’affronter Israel Adesanya",
+    "excerpt": "Roman Kopylov a expliqué à l’UFC qu’il se trouvait au Kirghizistan lorsqu’il a reçu la proposition d’affronter Israel Adesanya à Riyad.",
+    "category": "actualites",
+    "kicker": "UFC · Déclaration",
+    "date": "2026-12-04",
+    "publishedAt": "2026-12-04T07:17:42.750Z",
+    "verifiedAt": "2026-12-04T07:17:42.750Z",
+    "sourcePublishedAt": "2026-12-04T06:20:59.000Z",
+    "status": "published",
+    "author": "Rédaction PRISE MMA",
+    "readTime": "2 min",
+    "originalReporting": false,
+    "content": [
+      "<p class=\"lead\">Roman Kopylov a raconté comment il s’est retrouvé opposé à Israel Adesanya à l’UFC Riyad. Dans un entretien avec l’UFC à son arrivée sur place, le Russe a expliqué qu’il était au Kirghizistan quand l’organisation lui a proposé le combat. ActuMMA rapporte ses déclarations.</p>",
+      "<h2>Une proposition reçue au Kirghizistan</h2>",
+      "<p>Kopylov se trouvait à Bichkek pour soutenir un ami qui devait lui aussi combattre en MMA. À l’annonce de la proposition, il a quitté les lieux pour rejoindre Riyad. Il devait initialement être dans le coin de son ami ; les deux hommes devraient finalement combattre à peu près au même moment.</p>",
+      "<h2>Un retour prévu plus tard</h2>",
+      "<p>Le Russe a expliqué que son équipe espérait reprendre la compétition vers février ou mars. Mais l’occasion d’affronter Adesanya s’est présentée et, selon Kopylov, il ne fallait pas la laisser passer.</p>",
+      "<h2>Du respect pour son adversaire</h2>",
+      "<p>Kopylov a également salué les qualités de l’ancien champion et affirmé respecter son parcours. Il a précisé que les défaites récentes d’Adesanya ne changeaient pas son regard sur ce qu’il a accompli. Le Russe voit dans ce combat une occasion enthousiasmante de conclure l’année par une victoire.</p>"
+    ],
+    "sources": [
+      {
+        "name": "ActuMMA",
+        "title": "Roman Kopylov raconte comment il s’est retrouvé à affronter Israel Adesanya à l’UFC Riyad",
+        "url": "https://actumma.com/roman-kopylov-raconte-comment-il-sest-retrouve-a-affronter-israel-adesanya-a-lufc-riyad/195533",
+        "publishedAt": "2026-12-04T06:20:59.000Z",
+        "retrievedAt": "2026-12-04T07:17:42.750Z",
+        "bodyHash": "b1071473c66d0e7ecaab198b01b9eda6a49e314c77807b15322ba9e9937f9fca"
+      }
+    ],
+    "editorialReview": {
+      "method": "source-grounded-draft-and-independent-review",
+      "verifiedAt": "2026-12-04T07:17:42.750Z"
+    },
+    "image": "/assets/editorial/roman-kopylov-explique-comment-il-a-accepte-d-affronter-israel-adesanya.webp",
+    "publicationBatchId": "2026-12-03T18:00:00.000Z",
+    "evidenceHashes": [
+      {
+        "sourceUrl": "https://actumma.com/roman-kopylov-raconte-comment-il-sest-retrouve-a-affronter-israel-adesanya-a-lufc-riyad/195533",
+        "sha256": "ac4ab5dc671481bf565e9f5c66ac0025cd8e6a1a9cc42dc08634b51d66770f14"
+      },
+      {
+        "sourceUrl": "https://actumma.com/roman-kopylov-raconte-comment-il-sest-retrouve-a-affronter-israel-adesanya-a-lufc-riyad/195533",
+        "sha256": "8af96eeb96954f5e46adbcfeb174d96ae0bbbb927a588c9cb850fcaf0a38a3ed"
+      },
+      {
+        "sourceUrl": "https://actumma.com/roman-kopylov-raconte-comment-il-sest-retrouve-a-affronter-israel-adesanya-a-lufc-riyad/195533",
+        "sha256": "bf800c01ee340ee1f51f0360c046b6be1375544028fd404d9766dba2e67c6cb8"
+      }
+    ]
+  },
+  {
+    "newsKey": "sean-brady-pronostic-amosov-soumission-garry",
+    "imageAlt": "Photographie publiée par ActuMMA avec son article source.",
+    "imageCaption": "Photographie publiée par ActuMMA avec son article. Crédit : ActuMMA.",
+    "imageCredit": "ActuMMA",
+    "imageSource": {
+      "url": "https://www.actumma.com/wp-content/uploads/2026/12/pronostic-ian-garry-yaroslav-amosov-ufc.jpg",
+      "ogImageUrl": "https://www.actumma.com/wp-content/uploads/2026/12/pronostic-ian-garry-yaroslav-amosov-ufc.jpg",
+      "pageUrl": "https://actumma.com/sean-brady-livre-son-pronostic-tranche-pour-ian-machado-garry-vs-yaroslav-amosov-a-lufc-riyad-il-va-surprendre/195528",
+      "publisher": "ActuMMA",
+      "credit": "ActuMMA",
+      "creditBasis": "source-publisher-only",
+      "sourceImageAlt": null,
+      "rightsStatus": "unverified",
+      "fetchedAt": "2026-12-04T07:18:08.069Z",
+      "originalWidth": 1200,
+      "originalHeight": 675
+    },
+    "imageWidth": 1200,
+    "imageHeight": 675,
+    "illustration": false,
+    "slug": "sean-brady-predit-une-soumission-de-yaroslav-amosov-contre-ian-machado-garry",
+    "title": "Sean Brady prédit une soumission de Yaroslav Amosov contre Ian Machado Garry",
+    "excerpt": "Sean Brady voit Yaroslav Amosov s’imposer contre Ian Machado Garry à l’UFC Riyad et prédit une victoire par soumission.",
+    "category": "actualites",
+    "kicker": "UFC · Pronostic",
+    "date": "2026-12-04",
+    "publishedAt": "2026-12-04T07:17:42.750Z",
+    "verifiedAt": "2026-12-04T07:17:42.750Z",
+    "sourcePublishedAt": "2026-12-04T06:07:05.000Z",
+    "status": "published",
+    "author": "Rédaction PRISE MMA",
+    "readTime": "2 min",
+    "originalReporting": false,
+    "content": [
+      "<p class=\"lead\">Sean Brady s’attend à une victoire de Yaroslav Amosov face à Ian Machado Garry, et pense que l’Ukrainien pourrait l’emporter par soumission. Invité dans l’émission d’Ariel Helwani, l’Américain a livré ce pronostic, rapporté par ActuMMA. Brady est le partenaire d’entraînement d’Amosov.</p>",
+      "<h2>Un pronostic pour le combat de l’UFC Riyad</h2>",
+      "<p>Garry et Amosov doivent s’affronter ce samedi à l’UFC Riyad. Pour l’Irlandais, ce combat représente une occasion de rebondir après sa défaite contre Islam Makhachev lors de l’UFC 330. Mais Brady estime que son partenaire peut surprendre et s’imposer face à lui.</p>",
+      "<h2>Brady mise sur les soumissions d’Amosov</h2>",
+      "<p>Pour expliquer son pronostic, Brady a souligné la diversité des soumissions dont Amosov pourrait se servir. Il a cité le D’Arce choke, la guillotine et l’anaconda choke. Selon lui, Garry pourrait laisser des ouvertures dans les échanges au grappling, qu’Amosov serait alors en mesure d’exploiter pour conclure le combat.</p>",
+      "<h2>Garry reste favori des bookmakers</h2>",
+      "<p>Le pronostic de Brady va à l’encontre de celui des bookmakers, qui donnent Garry légèrement favori. Michael Bisping s’est également inquiété du choix d’Amosov comme adversaire pour l’Irlandais, estimant que ce combat pourrait conduire à une deuxième défaite consécutive.</p>"
+    ],
+    "sources": [
+      {
+        "name": "ActuMMA",
+        "title": "Sean Brady livre son pronostic tranché pour Ian Machado Garry vs Yaroslav Amosov à l’UFC Riyad : « Il va surprendre… »",
+        "url": "https://actumma.com/sean-brady-livre-son-pronostic-tranche-pour-ian-machado-garry-vs-yaroslav-amosov-a-lufc-riyad-il-va-surprendre/195528",
+        "publishedAt": "2026-12-04T06:07:05.000Z",
+        "retrievedAt": "2026-12-04T07:17:42.750Z",
+        "bodyHash": "121ffc3dda29e70f59fd4b564febb5f5cef8284b33a18845c4c7720b94dcbf38"
+      }
+    ],
+    "editorialReview": {
+      "method": "source-grounded-draft-and-independent-review",
+      "verifiedAt": "2026-12-04T07:17:42.750Z"
+    },
+    "image": "/assets/editorial/sean-brady-predit-une-soumission-de-yaroslav-amosov-contre-ian-machado-garry.webp",
+    "publicationBatchId": "2026-12-03T18:00:00.000Z",
+    "evidenceHashes": [
+      {
+        "sourceUrl": "https://actumma.com/sean-brady-livre-son-pronostic-tranche-pour-ian-machado-garry-vs-yaroslav-amosov-a-lufc-riyad-il-va-surprendre/195528",
+        "sha256": "65c0ea8b53dcfd1e5cbcd3ad3dda7a285adea2e49a20d4daeab5ebdbee8cd3a2"
+      },
+      {
+        "sourceUrl": "https://actumma.com/sean-brady-livre-son-pronostic-tranche-pour-ian-machado-garry-vs-yaroslav-amosov-a-lufc-riyad-il-va-surprendre/195528",
+        "sha256": "1a471f97f6b76dbf9ebe19ad2a949e7861efb8c0e4fef3df0b74e71065cc8e62"
+      },
+      {
+        "sourceUrl": "https://actumma.com/sean-brady-livre-son-pronostic-tranche-pour-ian-machado-garry-vs-yaroslav-amosov-a-lufc-riyad-il-va-surprendre/195528",
+        "sha256": "21602d6123b32da8d8c42a0e05620644aa1ac6c0c343695e3bb2b9fac88a76eb"
+      }
+    ]
+  },
+  {
+    "newsKey": "navajo-stirling-veut-rester-city-kickboxing-ulberg",
+    "imageAlt": "Navajo Stirling",
+    "imageCaption": "Photographie publiée par MMA Fighting avec son article. Crédit : MMA Fighting.",
+    "imageCredit": "MMA Fighting",
+    "imageSource": {
+      "url": "https://platform.mmafighting.com/wp-content/uploads/sites/109/2026/12/gettyimages-2306072955.jpg?quality=90&strip=all&crop=0%2C4.212569911719%2C100%2C78.534031413613&w=1200",
+      "ogImageUrl": "https://platform.mmafighting.com/wp-content/uploads/sites/109/2026/12/gettyimages-2306072955.jpg?quality=90&strip=all&crop=0%2C4.212569911719%2C100%2C78.534031413613&w=1200",
+      "pageUrl": "https://mmafighting.com/ufc/524257/navajo-stirling-wont-leave-gym-to-chase-potential-ufc-title-fight-with-teammate-carlos-ulberg",
+      "publisher": "MMA Fighting",
+      "credit": "MMA Fighting",
+      "creditBasis": "source-publisher-only",
+      "sourceImageAlt": "Navajo Stirling",
+      "rightsStatus": "unverified",
+      "fetchedAt": "2026-12-04T07:19:49.310Z",
+      "originalWidth": 1200,
+      "originalHeight": 624
+    },
+    "imageWidth": 1200,
+    "imageHeight": 675,
+    "illustration": false,
+    "slug": "navajo-stirling-veut-rester-a-city-kickboxing-avec-carlos-ulberg",
+    "title": "Navajo Stirling veut rester à City Kickboxing avec Carlos Ulberg",
+    "excerpt": "Navajo Stirling affirme vouloir rester à City Kickboxing, alors que son coéquipier Carlos Ulberg détient la ceinture des mi-lourds de l’UFC.",
+    "category": "actualites",
+    "kicker": "UFC · Déclaration",
+    "date": "2026-12-04",
+    "publishedAt": "2026-12-04T07:17:42.750Z",
+    "verifiedAt": "2026-12-04T07:17:42.750Z",
+    "sourcePublishedAt": "2026-12-03T18:00:00.000Z",
+    "status": "published",
+    "author": "Rédaction PRISE MMA",
+    "readTime": "2 min",
+    "originalReporting": false,
+    "content": [
+      "<p class=\"lead\">Navajo Stirling ne veut pas quitter City Kickboxing pour s’éloigner de son coéquipier Carlos Ulberg. Ulberg est champion des mi-lourds de l’UFC, tandis que des fans se demandent si Stirling pourrait être le prochain à disputer le titre après sa victoire contre Jiri Prochazka à UFC Qatar.</p>",
+      "<h2>Une position assumée sur MightyCast</h2>",
+      "<p>Dans des propos tenus sur MightyCast et rapportés par MMA Fighting, Stirling explique avoir parlé de la situation avec ses coéquipiers. Il affirme que l’entente est bonne et veut continuer à s’entraîner dans la salle qui l’a accompagné jusqu’ici. Pour préparer une éventuelle conquête du titre, il estime avoir besoin de l’équipe qui l’a déjà aidé à progresser.</p>",
+      "<h2>Des messages l’incitent à partir</h2>",
+      "<p>Le combattant dit recevoir des messages lui conseillant de quitter l’équipe et de saisir une occasion financière. Il rejette cette idée : partir le laisserait, selon lui, sans entourage pour l’accompagner. Stirling ajoute qu’il préfère ne pas se laisser détourner par les réactions sur les réseaux sociaux.</p>",
+      "<h2>Ulberg, une inspiration de longue date</h2>",
+      "<p>Le coach de City Kickboxing, Eugene Bareman, avait aussi écarté lors d’une conférence de presse la possibilité d’un combat entre les deux coéquipiers. Stirling rappelle enfin qu’Ulberg l’a inspiré à se lancer dans le MMA, avant qu’ils ne deviennent amis et partenaires d’entraînement.</p>"
+    ],
+    "sources": [
+      {
+        "name": "MMA Fighting",
+        "title": "Navajo Stirling won’t leave gym to chase potential UFC title fight with teammate Carlos Ulberg",
+        "url": "https://mmafighting.com/ufc/524257/navajo-stirling-wont-leave-gym-to-chase-potential-ufc-title-fight-with-teammate-carlos-ulberg",
+        "publishedAt": "2026-12-03T18:00:00.000Z",
+        "retrievedAt": "2026-12-04T07:17:42.750Z",
+        "bodyHash": "31ababd2e6a5487bc2cadb9fa4396eb4796b8b477ade1ae680f828b9cf930408"
+      }
+    ],
+    "editorialReview": {
+      "method": "source-grounded-draft-and-independent-review",
+      "verifiedAt": "2026-12-04T07:17:42.750Z"
+    },
+    "image": "/assets/editorial/navajo-stirling-veut-rester-a-city-kickboxing-avec-carlos-ulberg.webp",
+    "publicationBatchId": "2026-12-03T18:00:00.000Z",
+    "evidenceHashes": [
+      {
+        "sourceUrl": "https://mmafighting.com/ufc/524257/navajo-stirling-wont-leave-gym-to-chase-potential-ufc-title-fight-with-teammate-carlos-ulberg",
+        "sha256": "ed51ca4fd590beda9a65b2ad97787cf2013cfeea53318831e8d33b5ad0235c15"
+      },
+      {
+        "sourceUrl": "https://mmafighting.com/ufc/524257/navajo-stirling-wont-leave-gym-to-chase-potential-ufc-title-fight-with-teammate-carlos-ulberg",
+        "sha256": "206a97b4d53e5b62b78b38a8b62caf714e5c8415a9fb787b6c35ae1f1e087ce9"
+      },
+      {
+        "sourceUrl": "https://mmafighting.com/ufc/524257/navajo-stirling-wont-leave-gym-to-chase-potential-ufc-title-fight-with-teammate-carlos-ulberg",
+        "sha256": "37341c59f714f5d223d72a84515b69bec438343fda937f76bc9e9c62c5768bcc"
+      },
+      {
+        "sourceUrl": "https://mmafighting.com/ufc/524257/navajo-stirling-wont-leave-gym-to-chase-potential-ufc-title-fight-with-teammate-carlos-ulberg",
+        "sha256": "9fd9d79f52a5c5c15f2347879b0579277ee3a487ce2ba64911e39dca6fc5952f"
+      }
+    ]
+  },
+  {
+    "newsKey": "israel-adesanya-reaction-remplacement-magomedov-kopylov",
+    "imageAlt": "Photographie publiée par ActuMMA avec son article source.",
+    "imageCaption": "Photographie publiée par ActuMMA avec son article. Crédit : ActuMMA.",
+    "imageCredit": "ActuMMA",
+    "imageSource": {
+      "url": "https://www.actumma.com/wp-content/uploads/2026/12/israel-adesanya-reaction-nouvel-adversaire-ufc.jpg",
+      "ogImageUrl": "https://www.actumma.com/wp-content/uploads/2026/12/israel-adesanya-reaction-nouvel-adversaire-ufc.jpg",
+      "pageUrl": "https://actumma.com/israel-adesanya-reagit-a-lannonce-de-son-nouvel-adversaire-a-deux-jours-de-lufc-riyad/195523",
+      "publisher": "ActuMMA",
+      "credit": "ActuMMA",
+      "creditBasis": "source-publisher-only",
+      "sourceImageAlt": null,
+      "rightsStatus": "unverified",
+      "fetchedAt": "2026-12-04T07:20:32.161Z",
+      "originalWidth": 1200,
+      "originalHeight": 675
+    },
+    "imageWidth": 1200,
+    "imageHeight": 675,
+    "illustration": false,
+    "slug": "israel-adesanya-reagit-au-remplacement-de-shara-magomedov-par-roman-kopylov",
+    "title": "Israel Adesanya réagit au remplacement de Shara Magomedov par Roman Kopylov",
+    "excerpt": "Israel Adesanya réagit au remplacement de Shara Magomedov par Roman Kopylov à l’UFC Riyad et juge le changement limité pour sa préparation.",
+    "category": "actualites",
+    "kicker": "UFC · Réaction",
+    "date": "2026-12-04",
+    "publishedAt": "2026-12-04T07:17:42.750Z",
+    "verifiedAt": "2026-12-04T07:17:42.750Z",
+    "sourcePublishedAt": "2026-12-03T16:28:42.000Z",
+    "status": "published",
+    "author": "Rédaction PRISE MMA",
+    "readTime": "2 min",
+    "originalReporting": false,
+    "content": [
+      "<p class=\"lead\">Israel Adesanya affrontera finalement Roman Kopylov à l’UFC Riyad, après le forfait de Shara Magomedov pour des raisons de santé. Initialement prévu contre Magomedov dans le main event, le Néo-Zélandais change d’adversaire à deux jours de l’événement.</p>",
+      "<h2>Une préparation peu affectée</h2>",
+      "<p>Dans une vidéo publiée sur son compte Instagram, Adesanya a réagi à ce remplacement. Selon ActuMMA, il estime que le changement aura peu d’incidence sur sa préparation : son camp s’est concentré sur ses qualités et sur la manière de les faire ressortir.</p>",
+      "<h2>Un adversaire gaucher</h2>",
+      "<p>Adesanya souligne que Kopylov est un spécialiste du striking, mais qu’il est gaucher. Il évoque également son dernier sparring avec Christian Lapham et Tom Nolan, indiquant avoir pu analyser un gaucher au fil des rounds. Il décrit ces échanges comme de bonnes séances.</p>",
+      "<h2>Le contexte avant le combat</h2>",
+      "<p>Adesanya reste sur quatre défaites consécutives, dont ses trois dernières avant la limite. Sa réaction porte ainsi sur un changement d’adversaire tardif et sur les effets qu’il pourrait avoir sur son travail préparatoire.</p>"
+    ],
+    "sources": [
+      {
+        "name": "ActuMMA",
+        "title": "Israel Adesanya réagit à l’annonce de son nouvel adversaire à deux jours de l’UFC Riyad",
+        "url": "https://actumma.com/israel-adesanya-reagit-a-lannonce-de-son-nouvel-adversaire-a-deux-jours-de-lufc-riyad/195523",
+        "publishedAt": "2026-12-03T16:28:42.000Z",
+        "retrievedAt": "2026-12-04T07:17:42.750Z",
+        "bodyHash": "f42858d16bf9e939af844988471a9a51d6eaa821cfc45298fcc55c41cd07d5d5"
+      }
+    ],
+    "editorialReview": {
+      "method": "source-grounded-draft-and-independent-review",
+      "verifiedAt": "2026-12-04T07:17:42.750Z"
+    },
+    "image": "/assets/editorial/israel-adesanya-reagit-au-remplacement-de-shara-magomedov-par-roman-kopylov.webp",
+    "publicationBatchId": "2026-12-03T18:00:00.000Z",
+    "evidenceHashes": [
+      {
+        "sourceUrl": "https://actumma.com/israel-adesanya-reagit-a-lannonce-de-son-nouvel-adversaire-a-deux-jours-de-lufc-riyad/195523",
+        "sha256": "c847cb5dc7756b21e5c9fa144013e8ab8c37fe3706e1a9fceb2881f3c0cfe37e"
+      },
+      {
+        "sourceUrl": "https://actumma.com/israel-adesanya-reagit-a-lannonce-de-son-nouvel-adversaire-a-deux-jours-de-lufc-riyad/195523",
+        "sha256": "7d9df897edb473ad3ff3158c9b5dacd2b1f8d5db1fe416b3ba6d53f93bec2d01"
+      },
+      {
+        "sourceUrl": "https://actumma.com/israel-adesanya-reagit-a-lannonce-de-son-nouvel-adversaire-a-deux-jours-de-lufc-riyad/195523",
+        "sha256": "0e3a88373239ac1c73a5d0cadc8c47e65e3c7458d9055e9df15532baef7e1edd"
+      }
+    ]
+  },
+  {
+    "newsKey": "paddy-pimblett-nomination-soumission-annee-2026",
+    "imageAlt": "Photographie publiée par La Sueur avec son article source.",
+    "imageCaption": "Photographie publiée par La Sueur avec son article. Crédit : La Sueur.",
+    "imageCredit": "La Sueur",
+    "imageSource": {
+      "url": "https://lasueur.com/wp-content/uploads/2026/12/Paddy-Pimblett.webp",
+      "ogImageUrl": "https://lasueur.com/wp-content/uploads/2026/12/Paddy-Pimblett.webp",
+      "pageUrl": "https://lasueur.com/paddy-pimblett-nomine-pour-un-prestigieux-titre-a-lufc-03-12-2026",
+      "publisher": "La Sueur",
+      "credit": "La Sueur",
+      "creditBasis": "source-publisher-only",
+      "sourceImageAlt": null,
+      "rightsStatus": "unverified",
+      "fetchedAt": "2026-12-04T07:22:53.551Z",
+      "originalWidth": 1200,
+      "originalHeight": 675
+    },
+    "imageWidth": 1200,
+    "imageHeight": 675,
+    "illustration": false,
+    "slug": "paddy-pimblett-nomme-pour-la-soumission-de-l-annee-2026-a-l-ufc",
+    "title": "Paddy Pimblett nommé pour la Soumission de l’année 2026 à l’UFC",
+    "excerpt": "La soumission de Paddy Pimblett contre Benoit St-Denis est nominée pour la « Soumission de l’année 2026 » à l’UFC. Les votes débuteront le 27 décembre.",
+    "category": "actualites",
+    "kicker": "UFC · Nomination",
+    "date": "2026-12-04",
+    "publishedAt": "2026-12-04T07:17:42.750Z",
+    "verifiedAt": "2026-12-04T07:17:42.750Z",
+    "sourcePublishedAt": "2026-12-03T12:24:46.000Z",
+    "status": "published",
+    "author": "Rédaction PRISE MMA",
+    "readTime": "2 min",
+    "originalReporting": false,
+    "content": [
+      "<p class=\"lead\">La Sueur rapporte que la soumission de Paddy Pimblett contre Benoit St-Denis est nominée dans la catégorie « Soumission de l’année 2026 » à l’UFC. Les votes commenceront le 27 décembre.</p>",
+      "<h2>Le parcours de Pimblett avant ce combat</h2>",
+      "<p>L’Anglais s’est imposé comme l’une des nouvelles figures de l’organisation après son arrivée à l’UFC. Ses performances lui ont permis d’obtenir une chance pour le titre intérimaire. Il s’est alors incliné face à Justin Gaethje, concédant sa première défaite dans la grande ligue.</p>",
+      "<h2>Une guillotine au premier round</h2>",
+      "<p>Déterminé à se relancer, Pimblett a affronté Benoit St-Denis quelques mois plus tard. Les deux combattants se sont rencontrés en co-main event de l’UFC 329. Lorsque le Français a tenté de l’amener au sol, l’Anglais a placé une guillotine et s’est imposé par soumission au premier round.</p>",
+      "<h2>Les votes débutent le 27 décembre</h2>",
+      "<p>Cette soumission est donc en lice pour la récompense annuelle de l’UFC. Chaque année, l’organisation met à l’honneur des performances réalisées dans la cage et remet des prix aux athlètes qui s’y sont le plus illustrés. Les votes pour cette édition commenceront le 27 décembre.</p>"
+    ],
+    "sources": [
+      {
+        "name": "La Sueur",
+        "title": "Paddy Pimblett nominé pour un prestigieux titre à l’UFC",
+        "url": "https://lasueur.com/paddy-pimblett-nomine-pour-un-prestigieux-titre-a-lufc-03-12-2026",
+        "publishedAt": "2026-12-03T12:24:46.000Z",
+        "retrievedAt": "2026-12-04T07:17:42.750Z",
+        "bodyHash": "221e7c1e5e5c16100cb9b97c5368bf3872f65f93c36fb6396bd04688781429be"
+      }
+    ],
+    "editorialReview": {
+      "method": "source-grounded-draft-and-independent-review",
+      "verifiedAt": "2026-12-04T07:17:42.750Z"
+    },
+    "image": "/assets/editorial/paddy-pimblett-nomme-pour-la-soumission-de-l-annee-2026-a-l-ufc.webp",
+    "publicationBatchId": "2026-12-03T18:00:00.000Z",
+    "evidenceHashes": [
+      {
+        "sourceUrl": "https://lasueur.com/paddy-pimblett-nomine-pour-un-prestigieux-titre-a-lufc-03-12-2026",
+        "sha256": "24d4b8c3acbac4adacf3938a66574562b5afbae56ad9f7e02de943e396b53569"
+      },
+      {
+        "sourceUrl": "https://lasueur.com/paddy-pimblett-nomine-pour-un-prestigieux-titre-a-lufc-03-12-2026",
+        "sha256": "11ad8609a9398e473af1ac464f05d3786485fb884e9d70753f240a0a3c0767b1"
+      },
+      {
+        "sourceUrl": "https://lasueur.com/paddy-pimblett-nomine-pour-un-prestigieux-titre-a-lufc-03-12-2026",
+        "sha256": "c3e93a3406ca22b458944b1789b3c445b4d11dd06a91ba19354c85c96dcf0db1"
+      }
+    ]
+  },
+  {
+    "newsKey": "curtis-blaydes-analyse-pereira-pavlovich",
+    "imageAlt": "Photographie publiée par ActuMMA avec son article source.",
+    "imageCaption": "Photographie publiée par ActuMMA avec son article. Crédit : ActuMMA.",
+    "imageCredit": "ActuMMA",
+    "imageSource": {
+      "url": "https://www.actumma.com/wp-content/uploads/2026/12/comment-pereira-peut-battre-pavlovich-ufc.jpg",
+      "ogImageUrl": "https://www.actumma.com/wp-content/uploads/2026/12/comment-pereira-peut-battre-pavlovich-ufc.jpg",
+      "pageUrl": "https://actumma.com/curtis-blaydes-explique-comment-alex-pereira-pourrait-venir-a-bout-de-sergei-pavlovich-a-lufc-335/195513",
+      "publisher": "ActuMMA",
+      "credit": "ActuMMA",
+      "creditBasis": "source-publisher-only",
+      "sourceImageAlt": null,
+      "rightsStatus": "unverified",
+      "fetchedAt": "2026-12-04T07:23:08.976Z",
+      "originalWidth": 1200,
+      "originalHeight": 675
+    },
+    "imageWidth": 1200,
+    "imageHeight": 675,
+    "illustration": false,
+    "slug": "curtis-blaydes-detaille-comment-alex-pereira-pourrait-battre-sergei-pavlovich",
+    "title": "Curtis Blaydes détaille comment Alex Pereira pourrait battre Sergei Pavlovich",
+    "excerpt": "Curtis Blaydes estime qu’Alex Pereira devra bouger et viser les mollets de Sergei Pavlovich pour créer une occasion de placer son crochet du gauche.",
+    "category": "actualites",
+    "kicker": "UFC · Analyse",
+    "date": "2026-12-04",
+    "publishedAt": "2026-12-04T07:17:42.750Z",
+    "verifiedAt": "2026-12-04T07:17:42.750Z",
+    "sourcePublishedAt": "2026-12-03T09:51:34.000Z",
+    "status": "published",
+    "author": "Rédaction PRISE MMA",
+    "readTime": "2 min",
+    "originalReporting": false,
+    "content": [
+      "<p class=\"lead\">Alex Pereira disputera son deuxième combat chez les poids lourds face à Sergei Pavlovich le 12 décembre, à l’UFC 335. Battu par Ciryl Gane lors de ses débuts dans la catégorie, le Brésilien tentera de renouer avec la victoire. Curtis Blaydes suivra l’affrontement de près, car il pense pouvoir affronter le vainqueur.</p>",
+      "<h2>Blaydes insiste sur le mouvement</h2>",
+      "<p>Dans un extrait d’un live publié sur Instagram, Curtis Blaydes a expliqué comment Pereira pourrait prendre le dessus sur Pavlovich. ActuMMA rapporte que l’Américain estime que le Brésilien ne peut pas rester sur place à attendre de placer son crochet du gauche : il devra bouger.</p>",
+      "<h2>Des coups de pied dans les mollets</h2>",
+      "<p>Blaydes conseille aussi à Pereira de s’inspirer de la stratégie de Johnny Walker face à Waldo Cortes-Acosta, en alternant déplacements et coups de pied dans les mollets. Selon son analyse rapportée par ActuMMA, ces attaques pourraient frustrer Pavlovich et le pousser à se précipiter. Pereira pourrait alors tenter de placer son crochet.</p>",
+      "<h2>Un éventuel combat contre le vainqueur</h2>",
+      "<p>Blaydes a également affirmé être convaincu de pouvoir battre Pereira en l’amenant au sol. ActuMMA précise qu’il reste à voir si l’UFC lui proposera d’affronter le vainqueur. Une revanche contre Pavlovich est une possibilité évoquée par la source : le Russe avait battu Blaydes avant la limite lors de leur première confrontation.</p>"
+    ],
+    "sources": [
+      {
+        "name": "ActuMMA",
+        "title": "Curtis Blaydes explique comment Alex Pereira pourrait venir à bout de Sergei Pavlovich à l’UFC 335",
+        "url": "https://actumma.com/curtis-blaydes-explique-comment-alex-pereira-pourrait-venir-a-bout-de-sergei-pavlovich-a-lufc-335/195513",
+        "publishedAt": "2026-12-03T09:51:34.000Z",
+        "retrievedAt": "2026-12-04T07:17:42.750Z",
+        "bodyHash": "900ccf430e42bd630e1c8ce9b9ada441057e3d646fd3561a5b1c1da8e3c78a1f"
+      }
+    ],
+    "editorialReview": {
+      "method": "source-grounded-draft-and-independent-review",
+      "verifiedAt": "2026-12-04T07:17:42.750Z"
+    },
+    "image": "/assets/editorial/curtis-blaydes-detaille-comment-alex-pereira-pourrait-battre-sergei-pavlovich.webp",
+    "publicationBatchId": "2026-12-03T18:00:00.000Z",
+    "evidenceHashes": [
+      {
+        "sourceUrl": "https://actumma.com/curtis-blaydes-explique-comment-alex-pereira-pourrait-venir-a-bout-de-sergei-pavlovich-a-lufc-335/195513",
+        "sha256": "ff0cfa58c7b1cfc92cd21968bcd81421f1b3595e54d210b20c153863387b07fd"
+      },
+      {
+        "sourceUrl": "https://actumma.com/curtis-blaydes-explique-comment-alex-pereira-pourrait-venir-a-bout-de-sergei-pavlovich-a-lufc-335/195513",
+        "sha256": "a85758fc51f28f9db5a641371a523114aefee4b7d70137a996131335cdb14e4a"
+      },
+      {
+        "sourceUrl": "https://actumma.com/curtis-blaydes-explique-comment-alex-pereira-pourrait-venir-a-bout-de-sergei-pavlovich-a-lufc-335/195513",
+        "sha256": "f37113103fb764041f18de169a2c8fb49ab8f69a87f8ac8f1cbd79017775ed68"
+      }
+    ]
+  },
+  {
     "newsKey": "israel-adesanya-etat-esprit-preparation-retour-ufc",
     "imageAlt": "Photographie publiée par ActuMMA avec son article source.",
     "imageCaption": "Photographie publiée par ActuMMA avec son article. Crédit : ActuMMA.",
