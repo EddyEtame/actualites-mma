@@ -1,5 +1,453 @@
 [
   {
+    "newsKey": "ian-machado-garry-demande-recrutement-jason-jackson-ufc",
+    "imageAlt": "Photographie publiée par La Sueur avec son article source.",
+    "imageCaption": "Photographie publiée par La Sueur avec son article. Crédit : La Sueur.",
+    "imageCredit": "La Sueur",
+    "imageSource": {
+      "url": "https://lasueur.com/wp-content/uploads/2026/12/ian-garry-battre-islam-makhachev-8-fois-sur-10.webp",
+      "ogImageUrl": "https://lasueur.com/wp-content/uploads/2026/12/ian-garry-battre-islam-makhachev-8-fois-sur-10.webp",
+      "pageUrl": "https://lasueur.com/ian-garry-supplie-lufc-de-recruter-le-seul-autre-vainqueur-de-yaroslav-amosov-06-12-2026",
+      "publisher": "La Sueur",
+      "credit": "La Sueur",
+      "creditBasis": "source-publisher-only",
+      "sourceImageAlt": null,
+      "rightsStatus": "unverified",
+      "fetchedAt": "2026-12-06T18:59:33.329Z",
+      "originalWidth": 1200,
+      "originalHeight": 675
+    },
+    "imageWidth": 1200,
+    "imageHeight": 675,
+    "illustration": false,
+    "slug": "ian-machado-garry-demande-a-l-ufc-de-recruter-jason-jackson",
+    "title": "Ian Machado Garry demande à l’UFC de recruter Jason Jackson",
+    "excerpt": "Après sa victoire sur Yaroslav Amosov à Riyad, Ian Machado Garry a demandé à l’UFC de recruter Jason Jackson, seul autre vainqueur de l’Ukrainien.",
+    "category": "actualites",
+    "kicker": "UFC · Recrutement souhaité",
+    "date": "2026-12-06",
+    "publishedAt": "2026-12-06T18:59:13.942Z",
+    "verifiedAt": "2026-12-06T18:59:13.942Z",
+    "sourcePublishedAt": "2026-12-06T18:32:00.000Z",
+    "status": "published",
+    "author": "Rédaction PRISE MMA",
+    "readTime": "2 min",
+    "originalReporting": false,
+    "content": [
+      "<p class=\"lead\">Après avoir battu Yaroslav Amosov à Riyad, Ian Machado Garry a demandé à l’UFC de recruter Jason Jackson, seul autre combattant à avoir vaincu l’Ukrainien. La demande a été formulée en conférence de presse, après l’arrêt d’Amosov au quatrième round. La Sueur rapporte que l’Irlandais a ainsi mis en avant le nom de l’ancien champion du Bellator.</p>",
+      "<h2>Garry défend le profil de Jackson</h2>",
+      "<p>Selon La Sueur, Garry a également rappelé que les deux hommes s’étaient entraînés ensemble au Kill Cliff FC. Il a présenté Jackson comme l’un des meilleurs combattants avec lesquels il avait travaillé et a estimé qu’il méritait d’être considéré au même niveau qu’Amosov.</p>",
+      "<h2>La défaite d’Amosov au cœur de sa demande</h2>",
+      "<p>Garry a aussi évoqué les ambitions prêtées à Amosov avant leur affrontement, notamment l’idée qu’il pourrait battre Islam Makhachev. Il a fait valoir que l’UFC devrait alors recruter Jackson, celui qui avait mis Amosov KO. La Sueur rapporte ces propos tenus par l’Irlandais après sa victoire.</p>",
+      "<h2>Jackson attend une nouvelle occasion</h2>",
+      "<p>En novembre 2023, Jackson avait arrêté Amosov au troisième round lors du Bellator 301 et lui avait pris la ceinture des poids mi-moyens. Depuis, le Jamaïcain a gagné trois de ses cinq combats, avec notamment des défaites aux points contre Ramazan Kuramagomedov et Thad Jean. À 36 ans, il reste sur un KO de Jefferson Creighton en 22 secondes, obtenu en mai. Depuis ce succès, l’ancien champion attend une nouvelle occasion de combattre.</p>"
+    ],
+    "sources": [
+      {
+        "name": "La Sueur",
+        "title": "Ian Garry supplie l’UFC de recruter le seul autre vainqueur de Yaroslav Amosov",
+        "url": "https://lasueur.com/ian-garry-supplie-lufc-de-recruter-le-seul-autre-vainqueur-de-yaroslav-amosov-06-12-2026",
+        "publishedAt": "2026-12-06T18:32:00.000Z",
+        "retrievedAt": "2026-12-06T18:59:13.942Z",
+        "bodyHash": "62a3eccd373a60984f0c664aed4cd18ba0787ce2c0a7ed79815f425b90dc4861"
+      }
+    ],
+    "editorialReview": {
+      "method": "source-grounded-draft-and-independent-review",
+      "verifiedAt": "2026-12-06T18:59:13.942Z"
+    },
+    "image": "/assets/editorial/ian-machado-garry-demande-a-l-ufc-de-recruter-jason-jackson.webp",
+    "publicationBatchId": "2026-12-06T18:00:00.000Z",
+    "evidenceHashes": [
+      {
+        "sourceUrl": "https://lasueur.com/ian-garry-supplie-lufc-de-recruter-le-seul-autre-vainqueur-de-yaroslav-amosov-06-12-2026",
+        "sha256": "53bbff6e388bb66390aa8a5f6f9457189d4eec149a06ebcea1be410c88912173"
+      },
+      {
+        "sourceUrl": "https://lasueur.com/ian-garry-supplie-lufc-de-recruter-le-seul-autre-vainqueur-de-yaroslav-amosov-06-12-2026",
+        "sha256": "c82f825e8c3a20e3bf9ba9bb142aca7ee2c605bc3f1382d82df4d4b9e3aee68d"
+      },
+      {
+        "sourceUrl": "https://lasueur.com/ian-garry-supplie-lufc-de-recruter-le-seul-autre-vainqueur-de-yaroslav-amosov-06-12-2026",
+        "sha256": "3b252f4402fa2d628ddf49e58c514ff57b8020d3e687470407e371b4ad3406b3"
+      }
+    ]
+  },
+  {
+    "newsKey": "mma-fighting-outsiders-pretendants-titres-2027",
+    "imageAlt": "MMA, UFC et Émirats arabes unis",
+    "imageCaption": "Photographie publiée par MMA Fighting avec son article. Crédit : MMA Fighting.",
+    "imageCredit": "MMA Fighting",
+    "imageSource": {
+      "url": "https://platform.mmafighting.com/wp-content/uploads/sites/109/2026/11/gettyimages-2301348483.jpg?quality=90&strip=all&crop=0%2C10.732984293194%2C100%2C78.534031413613&w=1200",
+      "ogImageUrl": "https://platform.mmafighting.com/wp-content/uploads/sites/109/2026/11/gettyimages-2301348483.jpg?quality=90&strip=all&crop=0%2C10.732984293194%2C100%2C78.534031413613&w=1200",
+      "pageUrl": "https://mmafighting.com/ufc/524404/mailbag-2027-dark-horse-contenders-in-each-weight-class",
+      "publisher": "MMA Fighting",
+      "credit": "MMA Fighting",
+      "creditBasis": "source-publisher-only",
+      "sourceImageAlt": "MMA-UFC-UAE",
+      "rightsStatus": "unverified",
+      "fetchedAt": "2026-12-06T19:00:09.605Z",
+      "originalWidth": 1200,
+      "originalHeight": 624
+    },
+    "imageWidth": 1200,
+    "imageHeight": 675,
+    "illustration": false,
+    "slug": "mma-fighting-dresse-sa-liste-d-outsiders-pour-2027",
+    "title": "MMA Fighting dresse sa liste d’outsiders pour 2027",
+    "excerpt": "Dans une chronique publiée par MMA Fighting, son auteur propose ses outsiders pour 2027 et présente ces noms comme des scénarios possibles, non comme des annonces.",
+    "category": "actualites",
+    "kicker": "UFC · Pronostics",
+    "date": "2026-12-06",
+    "publishedAt": "2026-12-06T18:59:13.942Z",
+    "verifiedAt": "2026-12-06T18:59:13.942Z",
+    "sourcePublishedAt": "2026-12-06T17:00:00.000Z",
+    "status": "published",
+    "author": "Rédaction PRISE MMA",
+    "readTime": "2 min",
+    "originalReporting": false,
+    "content": [
+      "<p class=\"lead\">Dans une chronique publiée par MMA Fighting, l’auteur répond à une question de lecteur en proposant, division par division, des combattants susceptibles de se rapprocher d’un combat pour le titre en 2027. Il précise qu’il entend par outsider un combattant situé hors du top 10 de sa catégorie. Cette sélection présente ses pronostics, et non des combats annoncés.</p>",
+      "<h2>Des pistes chez les hommes</h2>",
+      "<p>Chez les poids lourds, l’auteur ne retient personne, estimant que la course au titre est déjà encombrée. À 205 livres, il avance Abdul Rakhman Yakyaev, tout en jugeant qu’il est peut-être trop tôt pour lui. Chez les moyens, Bo Nickal pourrait se rapprocher du top 5 s’il bat Joe Pyfer. Pour les welters, l’auteur mise sur Shavkat Rakhmonov : bientôt de retour selon lui, le combattant pourrait viser le titre après une victoire.</p>",
+      "<h2>Aaron Pico, son choix chez les poids plumes</h2>",
+      "<p>L’auteur s’attend à ce qu’Usman Nurmagomedov signe bientôt à l’UFC et estime qu’une victoire après ses débuts pourrait le mener vers un combat pour le titre. Chez les poids plumes, il désigne Aaron Pico comme l’option la plus probable, à condition d’enchaîner quelques victoires importantes. Il cite aussi Rei Tsuruya chez les mouches et Alexandre Pantoja, si celui-ci changeait de catégorie.</p>",
+      "<h2>Des options plus incertaines chez les femmes</h2>",
+      "<p>Chez les poids coqs, l’auteur s’interroge sur le statut d’outsider de Valentina Shevchenko et avance Nina Milosevic comme autre possibilité. Carli Judice est son choix chez les mouches. À 115 livres, il ne voit pas d’outsider évident, mais évoque Rose Namajunas si elle revenait dans cette catégorie. Ces noms restent des projections pour 2027.</p>"
+    ],
+    "sources": [
+      {
+        "name": "MMA Fighting",
+        "title": "Mailbag: 2027 dark horse contenders in each weight class",
+        "url": "https://mmafighting.com/ufc/524404/mailbag-2027-dark-horse-contenders-in-each-weight-class",
+        "publishedAt": "2026-12-06T17:00:00.000Z",
+        "retrievedAt": "2026-12-06T18:59:13.942Z",
+        "bodyHash": "1d241f5e77fe82530812f646381d414473c8699abf1e80fe944eb1214cf43dc1"
+      }
+    ],
+    "editorialReview": {
+      "method": "source-grounded-draft-and-independent-review",
+      "verifiedAt": "2026-12-06T18:59:13.942Z"
+    },
+    "image": "/assets/editorial/mma-fighting-dresse-sa-liste-d-outsiders-pour-2027.webp",
+    "publicationBatchId": "2026-12-06T18:00:00.000Z",
+    "evidenceHashes": [
+      {
+        "sourceUrl": "https://mmafighting.com/ufc/524404/mailbag-2027-dark-horse-contenders-in-each-weight-class",
+        "sha256": "1946c5852238783093692f589d1fc8ace9d0631412a029f3d76c8a5c02ed8bdd"
+      },
+      {
+        "sourceUrl": "https://mmafighting.com/ufc/524404/mailbag-2027-dark-horse-contenders-in-each-weight-class",
+        "sha256": "4e921c9e3d7e3d58daa289c440d194716064efbae6e78422b43543c460977ac2"
+      },
+      {
+        "sourceUrl": "https://mmafighting.com/ufc/524404/mailbag-2027-dark-horse-contenders-in-each-weight-class",
+        "sha256": "c013c1a355aa7b7cad83221f2eec922e86b4b03b7ac8f4dc09823478df79fa39"
+      }
+    ]
+  },
+  {
+    "newsKey": "roman-kopylov-objectif-titre-2027",
+    "imageAlt": "UFC Fight Night : Adesanya contre Kopylov",
+    "imageCaption": "Photographie publiée par MMA Fighting avec son article. Crédit : MMA Fighting.",
+    "imageCredit": "MMA Fighting",
+    "imageSource": {
+      "url": "https://platform.mmafighting.com/wp-content/uploads/sites/109/2026/12/gettyimages-2308447265.jpg?quality=90&strip=all&crop=0%2C10.732984293194%2C100%2C78.534031413613&w=1200",
+      "ogImageUrl": "https://platform.mmafighting.com/wp-content/uploads/sites/109/2026/12/gettyimages-2308447265.jpg?quality=90&strip=all&crop=0%2C10.732984293194%2C100%2C78.534031413613&w=1200",
+      "pageUrl": "https://mmafighting.com/ufc/524806/roman-kopylov-wants-to-duplicate-2026-success-in-2027-potentially-fight-for-title-soon-after-beating-israel-adesanya",
+      "publisher": "MMA Fighting",
+      "credit": "MMA Fighting",
+      "creditBasis": "source-publisher-only",
+      "sourceImageAlt": "UFC Fight Night: Adesanya v Kopylov",
+      "rightsStatus": "unverified",
+      "fetchedAt": "2026-12-06T19:01:26.238Z",
+      "originalWidth": 1200,
+      "originalHeight": 624
+    },
+    "imageWidth": 1200,
+    "imageHeight": 675,
+    "illustration": false,
+    "slug": "roman-kopylov-veut-se-rapprocher-du-titre-en-2027-apres-sa-victoire-sur-israel-adesanya",
+    "title": "Roman Kopylov veut se rapprocher du titre en 2027 après sa victoire sur Israel Adesanya",
+    "excerpt": "Après sa victoire sur Israel Adesanya, Roman Kopylov veut prolonger sa réussite en 2027 et espère se rapprocher du titre des poids moyens.",
+    "category": "actualites",
+    "kicker": "UFC · Ambition",
+    "date": "2026-12-06",
+    "publishedAt": "2026-12-06T18:59:13.942Z",
+    "verifiedAt": "2026-12-06T18:59:13.942Z",
+    "sourcePublishedAt": "2026-12-06T15:00:00.000Z",
+    "status": "published",
+    "author": "Rédaction PRISE MMA",
+    "readTime": "2 min",
+    "originalReporting": false,
+    "content": [
+      "<p class=\"lead\">Roman Kopylov veut prolonger en 2027 la réussite de son année et se rapprocher du titre des poids moyens. Après avoir battu Israel Adesanya, le combattant envisage la suite de sa progression, sans présenter une éventuelle chance pour la ceinture comme acquise.</p>",
+      "<h2>Une victoire marquante sur Adesanya</h2>",
+      "<p>Kopylov a signé trois victoires en 2026, dont un KO contre Ateba Gautier, avant d’affronter Adesanya avec seulement trois jours de préavis. Il a remporté ce combat sur décision unanime après cinq rounds. Cette victoire contre l’ancien champion des poids moyens a marqué la fin d’une année particulièrement réussie pour lui.</p>",
+      "<h2>L’objectif annoncé pour 2027</h2>",
+      "<p>Lors de la conférence de presse d’après-combat de l’UFC en Arabie saoudite, Roman Kopylov a déclaré à MMA Fighting qu’il aimerait connaître une année 2027 aussi fructueuse que la précédente. Il a expliqué vouloir se rapprocher de son rêve et du titre, en évoquant la possibilité de combattre pour la ceinture au cours de cette année.</p>",
+      "<h2>Aucun prochain adversaire désigné</h2>",
+      "<p>Kopylov n’a toutefois appelé aucun adversaire à le rencontrer chez les poids moyens. Il n’a pas non plus annoncé de combat pour le titre : il a simplement présenté cette échéance comme une possibilité. Son ambition est de construire sur le succès obtenu face à Adesanya et de se rapprocher progressivement de la ceinture.</p>"
+    ],
+    "sources": [
+      {
+        "name": "MMA Fighting",
+        "title": "Roman Kopylov wants to duplicate 2026 success in 2027, ‘potentially’ fight for title soon after beating Israel Adesanya",
+        "url": "https://mmafighting.com/ufc/524806/roman-kopylov-wants-to-duplicate-2026-success-in-2027-potentially-fight-for-title-soon-after-beating-israel-adesanya",
+        "publishedAt": "2026-12-06T15:00:00.000Z",
+        "retrievedAt": "2026-12-06T18:59:13.942Z",
+        "bodyHash": "3d6c7c3313f28a2e286eaf086b15a1bb27884e3064a11dddd9c43a22d5971e6d"
+      }
+    ],
+    "editorialReview": {
+      "method": "source-grounded-draft-and-independent-review",
+      "verifiedAt": "2026-12-06T18:59:13.942Z"
+    },
+    "image": "/assets/editorial/roman-kopylov-veut-se-rapprocher-du-titre-en-2027-apres-sa-victoire-sur-israel-adesanya.webp",
+    "publicationBatchId": "2026-12-06T18:00:00.000Z",
+    "evidenceHashes": [
+      {
+        "sourceUrl": "https://mmafighting.com/ufc/524806/roman-kopylov-wants-to-duplicate-2026-success-in-2027-potentially-fight-for-title-soon-after-beating-israel-adesanya",
+        "sha256": "c1a774d0b933709c5216e7bbd7c71362c035649e1f5ff3a2c15e0a59cf3ed7e3"
+      },
+      {
+        "sourceUrl": "https://mmafighting.com/ufc/524806/roman-kopylov-wants-to-duplicate-2026-success-in-2027-potentially-fight-for-title-soon-after-beating-israel-adesanya",
+        "sha256": "85c23773746d3650584d71355cbc76e3778a5cd9ad1ac9b4e3dc92c6c7228c17"
+      },
+      {
+        "sourceUrl": "https://mmafighting.com/ufc/524806/roman-kopylov-wants-to-duplicate-2026-success-in-2027-potentially-fight-for-title-soon-after-beating-israel-adesanya",
+        "sha256": "1e45e1587978ecae47fcad7a276941866dc290c10ac70daa0be23d516a5d3ae7"
+      }
+    ]
+  },
+  {
+    "newsKey": "paul-dena-ambitions-financieres-mma",
+    "imageAlt": "Photographie publiée par La Sueur avec son article source.",
+    "imageCaption": "Photographie publiée par La Sueur avec son article. Crédit : La Sueur.",
+    "imageCredit": "La Sueur",
+    "imageSource": {
+      "url": "https://lasueur.com/wp-content/uploads/2026/06/paul-dena-prend-la-parole-defaite-anzor.jpeg",
+      "ogImageUrl": "https://lasueur.com/wp-content/uploads/2026/06/paul-dena-prend-la-parole-defaite-anzor.jpeg",
+      "pageUrl": "https://lasueur.com/paul-dena-se-confie-sur-ses-ambitions-financieres-dans-le-mma-06-12-2026",
+      "publisher": "La Sueur",
+      "credit": "La Sueur",
+      "creditBasis": "source-publisher-only",
+      "sourceImageAlt": null,
+      "rightsStatus": "unverified",
+      "fetchedAt": "2026-12-06T19:01:40.720Z",
+      "originalWidth": 1200,
+      "originalHeight": 675
+    },
+    "imageWidth": 1200,
+    "imageHeight": 675,
+    "illustration": false,
+    "slug": "paul-dena-expose-ses-ambitions-financieres-dans-le-mma",
+    "title": "Paul Dena expose ses ambitions financières dans le MMA",
+    "excerpt": "Paul Dena veut poursuivre sa progression tout en améliorant ses revenus. Sur Fun Radio, il a expliqué ce que cet argent pourrait lui apporter.",
+    "category": "actualites",
+    "kicker": "MMA · Déclaration",
+    "date": "2026-12-06",
+    "publishedAt": "2026-12-06T18:59:13.942Z",
+    "verifiedAt": "2026-12-06T18:59:13.942Z",
+    "sourcePublishedAt": "2026-12-06T14:12:32.000Z",
+    "status": "published",
+    "author": "Rédaction PRISE MMA",
+    "readTime": "2 min",
+    "originalReporting": false,
+    "content": [
+      "<p class=\"lead\">Paul Dena veut continuer à progresser dans la cage et mieux gagner sa vie grâce au MMA. Interrogé sur ses objectifs à venir sur Fun Radio, le Français a exposé ses ambitions sportives et financières. Il a notamment défendu l’idée que vouloir gagner davantage n’était pas incompatible avec sa carrière de combattant, rapporte La Sueur.</p>",
+      "<h2>Des revenus au service de la progression</h2>",
+      "<p>Pour Dena, de meilleurs revenus lui donneraient plus de moyens pour évoluer et performer. Il souhaite aussi pouvoir protéger ses proches, créer des projets et expérimenter d’autres activités. Le combattant associe ainsi l’argent à une plus grande liberté, au-delà de ce qui se passe dans la cage.</p>",
+      "<h2>Un modèle qui dépasse les bourses</h2>",
+      "<p>En mars, Dena avait déjà détaillé les différentes sources de revenus de son activité, entre le MMA, les sponsors et la création de contenu. Il expliquait vivre correctement grâce, notamment, au soutien de ses partenaires. Il avait également évoqué les frais liés aux combats, dont certains coûts supplémentaires restent à sa charge.</p>",
+      "<h2>Un succès récent dans la cage</h2>",
+      "<p>Dena a fait ses débuts professionnels en 2025 à l’Hexagone MMA. Après un premier revers, il a battu Bilal Labid par décision unanime, le 24 octobre au Zénith de Paris. Cette victoire a porté son bilan à quatre succès en cinq combats professionnels.</p>"
+    ],
+    "sources": [
+      {
+        "name": "La Sueur",
+        "title": "Paul Dena se confie sur ses ambitions financières dans le MMA",
+        "url": "https://lasueur.com/paul-dena-se-confie-sur-ses-ambitions-financieres-dans-le-mma-06-12-2026",
+        "publishedAt": "2026-12-06T14:12:32.000Z",
+        "retrievedAt": "2026-12-06T18:59:13.942Z",
+        "bodyHash": "169d3d38f3b0e5b6883fda2f4f7d02d8e6095b462372d359463b64084055b54c"
+      }
+    ],
+    "editorialReview": {
+      "method": "source-grounded-draft-and-independent-review",
+      "verifiedAt": "2026-12-06T18:59:13.942Z"
+    },
+    "image": "/assets/editorial/paul-dena-expose-ses-ambitions-financieres-dans-le-mma.webp",
+    "publicationBatchId": "2026-12-06T18:00:00.000Z",
+    "evidenceHashes": [
+      {
+        "sourceUrl": "https://lasueur.com/paul-dena-se-confie-sur-ses-ambitions-financieres-dans-le-mma-06-12-2026",
+        "sha256": "32e51d47fe5c97b8b175baabdf3cd4f098ccf890b4d41728459a53e839bee6b6"
+      },
+      {
+        "sourceUrl": "https://lasueur.com/paul-dena-se-confie-sur-ses-ambitions-financieres-dans-le-mma-06-12-2026",
+        "sha256": "375a06842a120a1627554fc071f3b6058462e27f96d2f5e4e16995727ac98786"
+      },
+      {
+        "sourceUrl": "https://lasueur.com/paul-dena-se-confie-sur-ses-ambitions-financieres-dans-le-mma-06-12-2026",
+        "sha256": "b53201f0d3cc4b87cbd4a25fc933a41fac1b9bef997a019f490de736d7c3b77d"
+      },
+      {
+        "sourceUrl": "https://lasueur.com/paul-dena-se-confie-sur-ses-ambitions-financieres-dans-le-mma-06-12-2026",
+        "sha256": "316b6c0cde2e0c79dc1a18461cdad8e9ce5f2cbe360248b187b68415421b6a44"
+      }
+    ]
+  },
+  {
+    "newsKey": "israel-adesanya-blessure-pied-defaite-roman-kopylov",
+    "imageAlt": "UFC Fight Night : Adesanya contre Kopylov",
+    "imageCaption": "Photographie publiée par MMA Fighting avec son article. Crédit : MMA Fighting.",
+    "imageCredit": "MMA Fighting",
+    "imageSource": {
+      "url": "https://platform.mmafighting.com/wp-content/uploads/sites/109/2026/12/gettyimages-2308445295.jpg?quality=90&strip=all&crop=0%2C10.732984293194%2C100%2C78.534031413613&w=1200",
+      "ogImageUrl": "https://platform.mmafighting.com/wp-content/uploads/sites/109/2026/12/gettyimages-2308445295.jpg?quality=90&strip=all&crop=0%2C10.732984293194%2C100%2C78.534031413613&w=1200",
+      "pageUrl": "https://mmafighting.com/ufc/524828/i-broke-my-foot-israel-adesanya-releases-first-statement-after-losing-fifth-straight-fight-at-ufc-saudi-arabia",
+      "publisher": "MMA Fighting",
+      "credit": "MMA Fighting",
+      "creditBasis": "source-publisher-only",
+      "sourceImageAlt": "UFC Fight Night: Adesanya v Kopylov",
+      "rightsStatus": "unverified",
+      "fetchedAt": "2026-12-06T19:02:07.148Z",
+      "originalWidth": 1200,
+      "originalHeight": 623
+    },
+    "imageWidth": 1200,
+    "imageHeight": 675,
+    "illustration": false,
+    "slug": "israel-adesanya-evoque-un-pied-casse-apres-sa-defaite-contre-roman-kopylov",
+    "title": "Israel Adesanya évoque un pied cassé après sa défaite contre Roman Kopylov",
+    "excerpt": "Israel Adesanya dit s’être blessé au pied lors de sa défaite contre Roman Kopylov et pense l’avoir cassé ou fissuré pendant le combat.",
+    "category": "actualites",
+    "kicker": "UFC · Déclaration",
+    "date": "2026-12-06",
+    "publishedAt": "2026-12-06T18:59:13.942Z",
+    "verifiedAt": "2026-12-06T18:59:13.942Z",
+    "sourcePublishedAt": "2026-12-06T14:00:00.000Z",
+    "status": "published",
+    "author": "Rédaction PRISE MMA",
+    "readTime": "2 min",
+    "originalReporting": false,
+    "content": [
+      "<p class=\"lead\">Israel Adesanya a pris la parole dans ses stories Instagram quelques heures après le combat. Selon MMA Fighting, il y a annoncé une blessure au pied, tout en restant incertain sur sa nature exacte.</p>",
+      "<h2>Adesanya évoque une fracture possible</h2>",
+      "<p>Le combattant a expliqué penser s’être cassé ou fissuré le pied au cours du premier ou du deuxième round, sans pouvoir préciser lequel. Malgré la douleur, il a continué à donner des coups de pied. Adesanya a également indiqué que son coin l’avait encouragé à ne pas renoncer lorsqu’il s’était senti découragé par la douleur.</p>",
+      "<h2>Une défaite aux points contre Kopylov</h2>",
+      "<p>Face à Roman Kopylov, Adesanya a perdu à la décision des trois juges lors du combat principal à Riyad. Il avait remporté le premier round, puis Kopylov a pris l’ascendant à partir du deuxième. Ce revers prolonge à cinq combats la série de défaites consécutives d’Adesanya.</p>",
+      "<h2>Un revers après son dernier succès en 2023</h2>",
+      "<p>MMA Fighting rappelle qu’Adesanya n’a plus gagné dans l’octogone depuis son KO contre Alex Pereira, en avril 2023, qui lui avait permis de reprendre le titre des poids moyens à l’UFC 287. Il a ensuite perdu la ceinture contre Sean Strickland, puis a été arrêté lors de ses trois combats suivants, face à Dricus du Plessis, Nassourdine Imavov et Joe Pyfer.</p>"
+    ],
+    "sources": [
+      {
+        "name": "MMA Fighting",
+        "title": "‘I broke my foot’: Israel Adesanya releases first statement after losing fifth straight fight at UFC Saudi Arabia",
+        "url": "https://mmafighting.com/ufc/524828/i-broke-my-foot-israel-adesanya-releases-first-statement-after-losing-fifth-straight-fight-at-ufc-saudi-arabia",
+        "publishedAt": "2026-12-06T14:00:00.000Z",
+        "retrievedAt": "2026-12-06T18:59:13.942Z",
+        "bodyHash": "0c5655a002598c4f025fb4ca38a91eca9525bb4e7b8a66d546b24dc5e49a99e9"
+      }
+    ],
+    "editorialReview": {
+      "method": "source-grounded-draft-and-independent-review",
+      "verifiedAt": "2026-12-06T18:59:13.942Z"
+    },
+    "image": "/assets/editorial/israel-adesanya-evoque-un-pied-casse-apres-sa-defaite-contre-roman-kopylov.webp",
+    "publicationBatchId": "2026-12-06T18:00:00.000Z",
+    "evidenceHashes": [
+      {
+        "sourceUrl": "https://mmafighting.com/ufc/524828/i-broke-my-foot-israel-adesanya-releases-first-statement-after-losing-fifth-straight-fight-at-ufc-saudi-arabia",
+        "sha256": "f95806694ee75bc507dc55ca3f205f2ea9d55c874454d2a541144ff9e3f0026e"
+      },
+      {
+        "sourceUrl": "https://mmafighting.com/ufc/524828/i-broke-my-foot-israel-adesanya-releases-first-statement-after-losing-fifth-straight-fight-at-ufc-saudi-arabia",
+        "sha256": "cb0514e94b436901ca5dbae1a71e4f3b3665b3631226d1d44547b768c421f596"
+      },
+      {
+        "sourceUrl": "https://mmafighting.com/ufc/524828/i-broke-my-foot-israel-adesanya-releases-first-statement-after-losing-fifth-straight-fight-at-ufc-saudi-arabia",
+        "sha256": "a439ed0c0e6ddccacad5146c4472ebf1cfd7facc4447409eaaccb7f024720f97"
+      }
+    ]
+  },
+  {
+    "newsKey": "ian-machado-garry-reaction-victoire-amosov",
+    "imageAlt": "Photographie publiée par ActuMMA avec son article source.",
+    "imageCaption": "Photographie publiée par ActuMMA avec son article. Crédit : ActuMMA.",
+    "imageCredit": "ActuMMA",
+    "imageSource": {
+      "url": "https://www.actumma.com/wp-content/uploads/2026/12/ian-garry-reaction-victoire-amosov-ufc.jpg",
+      "ogImageUrl": "https://www.actumma.com/wp-content/uploads/2026/12/ian-garry-reaction-victoire-amosov-ufc.jpg",
+      "pageUrl": "https://actumma.com/ian-machado-garry-reagit-a-sa-victoire-face-a-yaroslav-amosov-a-lufc-riyad-et-repond-a-ses-detracteurs/195636",
+      "publisher": "ActuMMA",
+      "credit": "ActuMMA",
+      "creditBasis": "source-publisher-only",
+      "sourceImageAlt": null,
+      "rightsStatus": "unverified",
+      "fetchedAt": "2026-12-06T19:02:25.899Z",
+      "originalWidth": 1200,
+      "originalHeight": 675
+    },
+    "imageWidth": 1200,
+    "imageHeight": 675,
+    "illustration": false,
+    "slug": "ian-machado-garry-repond-a-ses-detracteurs-apres-sa-victoire-contre-yaroslav-amosov",
+    "title": "Ian Machado Garry répond à ses détracteurs après sa victoire contre Yaroslav Amosov",
+    "excerpt": "Après son T.K.-O. contre Yaroslav Amosov à l’UFC Riyad, Ian Machado Garry a répondu aux critiques et contesté l’intérêt de la ceinture intérimaire.",
+    "category": "actualites",
+    "kicker": "UFC · Déclaration",
+    "date": "2026-12-06",
+    "publishedAt": "2026-12-06T18:59:13.942Z",
+    "verifiedAt": "2026-12-06T18:59:13.942Z",
+    "sourcePublishedAt": "2026-12-06T13:41:30.000Z",
+    "status": "published",
+    "author": "Rédaction PRISE MMA",
+    "readTime": "2 min",
+    "originalReporting": false,
+    "content": [
+      "<p class=\"lead\">Ian Machado Garry a renoué avec la victoire en battant Yaroslav Amosov par T.K.-O. à l’UFC Riyad. Après le combat, l’Irlandais a répondu aux critiques sur sa capacité à finir ses adversaires, lors de la conférence de presse d’après-combat, rapporte ActuMMA.</p>",
+      "<h2>Garry assume son plan de combat</h2>",
+      "<p>Selon ActuMMA, Garry a expliqué qu’il avait anticipé le déroulement de l’affrontement : il comptait fatiguer Amosov et lui infliger des dégâts avant de chercher l’arrêt. Il a aussi répliqué aux remarques sur son manque d’instinct de tueur, en soulignant que son adversaire avait lui aussi subi de lourds dégâts.</p>",
+      "<h2>Un travail poursuivi après sa défaite</h2>",
+      "<p>Toujours d’après ActuMMA, Garry a évoqué le travail de son équipe depuis sa défaite face à Islam Makhachev. Il a indiqué qu’ils avaient choisi de poursuivre leur approche plutôt que de tout bouleverser, tout en cherchant à développer davantage d’options et de liberté dans son jeu.</p>",
+      "<h2>Il conteste l’intérêt de la ceinture intérimaire</h2>",
+      "<p>L’Irlandais a également critiqué l’enjeu du combat entre Carlos Prates et Michael Morales pour la ceinture intérimaire des welterweights, rapporte ActuMMA. Il estime que les deux combattants devraient plutôt se disputer le statut de prétendant numéro un. Garry considère toutefois que Prates mérite une chance pour le titre mondial et s’est dit disponible pour remplacer un combattant si l’UFC en avait besoin.</p>"
+    ],
+    "sources": [
+      {
+        "name": "ActuMMA",
+        "title": "Ian Machado Garry réagit à sa victoire face à Yaroslav Amosov à l’UFC Riyad et répond à ses détracteurs",
+        "url": "https://actumma.com/ian-machado-garry-reagit-a-sa-victoire-face-a-yaroslav-amosov-a-lufc-riyad-et-repond-a-ses-detracteurs/195636",
+        "publishedAt": "2026-12-06T13:41:30.000Z",
+        "retrievedAt": "2026-12-06T18:59:13.942Z",
+        "bodyHash": "894d45b1bc487f964bda5c96adea28139c4138daf01d09e56bb294e674099fab"
+      }
+    ],
+    "editorialReview": {
+      "method": "source-grounded-draft-and-independent-review",
+      "verifiedAt": "2026-12-06T18:59:13.942Z"
+    },
+    "image": "/assets/editorial/ian-machado-garry-repond-a-ses-detracteurs-apres-sa-victoire-contre-yaroslav-amosov.webp",
+    "publicationBatchId": "2026-12-06T18:00:00.000Z",
+    "evidenceHashes": [
+      {
+        "sourceUrl": "https://actumma.com/ian-machado-garry-reagit-a-sa-victoire-face-a-yaroslav-amosov-a-lufc-riyad-et-repond-a-ses-detracteurs/195636",
+        "sha256": "5baf551651a08e50840a8f0cda6e49a1d2ec0cb72b8c8ea71a118b0ded122497"
+      },
+      {
+        "sourceUrl": "https://actumma.com/ian-machado-garry-reagit-a-sa-victoire-face-a-yaroslav-amosov-a-lufc-riyad-et-repond-a-ses-detracteurs/195636",
+        "sha256": "2db0f77b87be06f02a927b1d5c5d7f7e0cea85f5785947e0b45064c5c6d19f22"
+      },
+      {
+        "sourceUrl": "https://actumma.com/ian-machado-garry-reagit-a-sa-victoire-face-a-yaroslav-amosov-a-lufc-riyad-et-repond-a-ses-detracteurs/195636",
+        "sha256": "4d0542ba7658b2f7692aea83b493c01e044ef1833f401c19f1a2ca5e60b29829"
+      }
+    ]
+  },
+  {
     "newsKey": "roman-kopylov-accepte-combat-israel-adesanya",
     "imageAlt": "Photographie publiée par ActuMMA avec son article source.",
     "imageCaption": "Photographie publiée par ActuMMA avec son article. Crédit : ActuMMA.",
