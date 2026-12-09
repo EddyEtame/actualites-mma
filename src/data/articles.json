@@ -1,5 +1,461 @@
 [
   {
+    "newsKey": "ethyn-ewing-adversaires-ont-refuse-combat-kyler-phillips",
+    "imageAlt": "UFC 322 : Della Maddalena contre Makhachev",
+    "imageCaption": "Photographie publiée par MMA Fighting avec son article. Crédit : MMA Fighting.",
+    "imageCredit": "MMA Fighting",
+    "imageSource": {
+      "url": "https://platform.mmafighting.com/wp-content/uploads/sites/109/2026/12/gettyimages-2246892497.jpg?quality=90&strip=all&crop=0%2C10.727885342966%2C100%2C78.544229314069&w=1200",
+      "ogImageUrl": "https://platform.mmafighting.com/wp-content/uploads/sites/109/2026/12/gettyimages-2246892497.jpg?quality=90&strip=all&crop=0%2C10.727885342966%2C100%2C78.544229314069&w=1200",
+      "pageUrl": "https://mmafighting.com/ufc/525091/ethyn-ewing-reveals-names-who-turned-him-down-before-kyler-phillips-finally-said-yes",
+      "publisher": "MMA Fighting",
+      "credit": "MMA Fighting",
+      "creditBasis": "source-publisher-only",
+      "sourceImageAlt": "UFC 322: Della Maddalena v Makhachev",
+      "rightsStatus": "unverified",
+      "fetchedAt": "2026-12-09T18:37:08.533Z",
+      "originalWidth": 1200,
+      "originalHeight": 623
+    },
+    "imageWidth": 1200,
+    "imageHeight": 675,
+    "illustration": false,
+    "slug": "ethyn-ewing-revele-que-bryce-mitchell-et-david-martinez-ont-decline-les-combats-proposes",
+    "title": "Ethyn Ewing révèle que Bryce Mitchell et David Martinez ont décliné les combats proposés",
+    "excerpt": "Ethyn Ewing affirme que Bryce Mitchell et David Martinez ont décliné les combats proposés avant qu’il n’accepte d’affronter Kyler Phillips à l’UFC 335.",
+    "category": "actualites",
+    "kicker": "UFC · Déclaration",
+    "date": "2026-12-09",
+    "publishedAt": "2026-12-09T18:36:57.283Z",
+    "verifiedAt": "2026-12-09T18:36:57.283Z",
+    "sourcePublishedAt": "2026-12-09T18:00:00.000Z",
+    "status": "published",
+    "author": "Rédaction PRISE MMA",
+    "readTime": "2 min",
+    "originalReporting": false,
+    "content": [
+      "<p class=\"lead\">Ethyn Ewing a finalement accepté d’affronter Kyler Phillips après que deux autres adversaires proposés ont décliné le combat, selon le récit du poids coq. Les deux hommes doivent désormais faire la tête d’affiche des préliminaires de l’UFC 335.</p>",
+      "<h2>Deux refus avant l’accord avec Phillips</h2>",
+      "<p>Dans un entretien accordé à MMA Fighting, Ewing a expliqué que Bryce Mitchell avait été le premier adversaire envisagé, puis que le nom de David Martinez lui avait été proposé. Il affirme que les deux combattants ont décliné. Après ces refus, il a accepté le combat contre Kyler Phillips.</p>",
+      "<h2>Ewing voulait surtout retrouver l’octogone</h2>",
+      "<p>Le prospect a indiqué avoir été surpris par ces refus et inquiet de ne pas parvenir à obtenir un combat. Il souhaitait particulièrement affronter un adversaire classé, mais a expliqué que sa priorité était de combattre avant la fin de l’année.</p>",
+      "<h2>Un retour après une blessure à la main</h2>",
+      "<p>Ewing avait dû repousser son retour à la compétition en raison d’une blessure à la main. Il espérait combattre à l’UFC 334, à New York, avant que son projet initial ne tombe à l’eau. Il dit désormais être prêt à reprendre et à relancer sa dynamique.</p>"
+    ],
+    "sources": [
+      {
+        "name": "MMA Fighting",
+        "title": "Ethyn Ewing reveals names who turned him down before Kyler Phillips finally said ‘yes’",
+        "url": "https://mmafighting.com/ufc/525091/ethyn-ewing-reveals-names-who-turned-him-down-before-kyler-phillips-finally-said-yes",
+        "publishedAt": "2026-12-09T18:00:00.000Z",
+        "retrievedAt": "2026-12-09T18:36:57.283Z",
+        "bodyHash": "ce46c8d532eb2d52b3f8608a1ffd82f11c5d71fa605def3682262cf93f00e504"
+      }
+    ],
+    "editorialReview": {
+      "method": "source-grounded-draft-and-independent-review",
+      "verifiedAt": "2026-12-09T18:36:57.283Z"
+    },
+    "image": "/assets/editorial/ethyn-ewing-revele-que-bryce-mitchell-et-david-martinez-ont-decline-les-combats-proposes.webp",
+    "publicationBatchId": "2026-12-09T18:00:00.000Z",
+    "evidenceHashes": [
+      {
+        "sourceUrl": "https://mmafighting.com/ufc/525091/ethyn-ewing-reveals-names-who-turned-him-down-before-kyler-phillips-finally-said-yes",
+        "sha256": "179354cb88fbdee589556853570091951c32b6f20a6012cc386e4b2173332f3f"
+      },
+      {
+        "sourceUrl": "https://mmafighting.com/ufc/525091/ethyn-ewing-reveals-names-who-turned-him-down-before-kyler-phillips-finally-said-yes",
+        "sha256": "0d0564877b4f10550d19fc5ff062b3514ab3256d8ee55a7b8ec62d392a335841"
+      },
+      {
+        "sourceUrl": "https://mmafighting.com/ufc/525091/ethyn-ewing-reveals-names-who-turned-him-down-before-kyler-phillips-finally-said-yes",
+        "sha256": "0cc65e303bae9c8b14d4196b180629e2b3c89ff0fc929af395e05bd29390c47a"
+      }
+    ]
+  },
+  {
+    "newsKey": "tommy-mcmillen-sparring-death-sentence",
+    "imageAlt": "Tommy McMillen et Death Sentence",
+    "imageCaption": "Photographie publiée par MMA Fighting avec son article. Crédit : MMA Fighting.",
+    "imageCredit": "MMA Fighting",
+    "imageSource": {
+      "url": "https://platform.mmafighting.com/wp-content/uploads/sites/109/2026/12/Screenshot-2026-12-09-at-9.20.38-AM.png?quality=90&strip=all&crop=0%2C0%2C100%2C93.089439725402&w=1200",
+      "ogImageUrl": "https://platform.mmafighting.com/wp-content/uploads/sites/109/2026/12/Screenshot-2026-12-09-at-9.20.38-AM.png?quality=90&strip=all&crop=0%2C0%2C100%2C93.089439725402&w=1200",
+      "pageUrl": "https://mmafighting.com/ufc/525179/video-tommy-mcmillen-tosses-death-sentence-around-in-spar-with-sean-omalley-in-opposing-corner",
+      "publisher": "MMA Fighting",
+      "credit": "MMA Fighting",
+      "creditBasis": "source-publisher-only",
+      "sourceImageAlt": "Tommy McMillen and Death Sentence",
+      "rightsStatus": "unverified",
+      "fetchedAt": "2026-12-09T18:37:26.887Z",
+      "originalWidth": 1199,
+      "originalHeight": 627
+    },
+    "imageWidth": 1200,
+    "imageHeight": 675,
+    "illustration": false,
+    "slug": "tommy-mcmillen-prend-parfois-le-dessus-sur-death-sentence-en-sparring",
+    "title": "Tommy McMillen prend parfois le dessus sur Death Sentence en sparring",
+    "excerpt": "Une vidéo de sparring montre Tommy McMillen face à Death Sentence à la Red Hawk Academy, où l’influenceur prépare un prochain combat.",
+    "category": "actualites",
+    "kicker": "MMA Fighting · Vidéo de sparring",
+    "date": "2026-12-09",
+    "publishedAt": "2026-12-09T18:36:57.283Z",
+    "verifiedAt": "2026-12-09T18:36:57.283Z",
+    "sourcePublishedAt": "2026-12-09T16:00:00.000Z",
+    "status": "published",
+    "author": "Rédaction PRISE MMA",
+    "readTime": "2 min",
+    "originalReporting": false,
+    "content": [
+      "<p class=\"lead\">Une vidéo de sparring met en scène Tommy McMillen face à l’influenceur et combattant Death Sentence à la Red Hawk Academy, en Arizona. La séquence, fournie par Title Fight et présentée par MMA Fighting, montre McMillen s’entraîner à rythme modéré et prendre parfois le dessus, en faisant notamment tourner son partenaire autour de la cage.</p>",
+      "<h2>Une séance à la Red Hawk Academy</h2>",
+      "<p>Death Sentence avait été accueilli dans la salle de l’entraîneur Tim Welch pour préparer un prochain combat. Sean O’Malley, ancien champion des poids coqs de l’UFC, était également présent. Pendant le sparring, Death Sentence a tenté quelques techniques en rotation et a terminé la séance sans s’effondrer.</p>",
+      "<h2>McMillen et O’Malley saluent son effort</h2>",
+      "<p>Après l’échange, McMillen a décrit Death Sentence comme un combattant solide et estimé qu’il avait les qualités nécessaires, rapporte MMA Fighting. O’Malley a, lui, dit à McMillen qu’il avait donné l’impression que l’exercice était facile. Avant le sparring, les deux partenaires avaient plaisanté sur la façon d’aborder l’entraînement.</p>",
+      "<h2>Tim Welch souligne sa persévérance</h2>",
+      "<p>L’entraîneur Tim Welch a également donné une appréciation positive de la séance, selon MMA Fighting. Il s’attendait à ce que Death Sentence abandonne sous la pression de McMillen, mais l’influenceur a continué à bouger et n’a pas renoncé. Welch a jugé son effort impressionnant.</p>"
+    ],
+    "sources": [
+      {
+        "name": "MMA Fighting",
+        "title": "Video: Tommy McMillen tosses Death Sentence around in spar with Sean O’Malley in opposing corner",
+        "url": "https://mmafighting.com/ufc/525179/video-tommy-mcmillen-tosses-death-sentence-around-in-spar-with-sean-omalley-in-opposing-corner",
+        "publishedAt": "2026-12-09T16:00:00.000Z",
+        "retrievedAt": "2026-12-09T18:36:57.283Z",
+        "bodyHash": "68a8f4014ba964804f1e1850cc1f47fbe6983841ef6b0bed99c89b811a0daf7a"
+      }
+    ],
+    "editorialReview": {
+      "method": "source-grounded-draft-and-independent-review",
+      "verifiedAt": "2026-12-09T18:36:57.283Z"
+    },
+    "image": "/assets/editorial/tommy-mcmillen-prend-parfois-le-dessus-sur-death-sentence-en-sparring.webp",
+    "publicationBatchId": "2026-12-09T18:00:00.000Z",
+    "evidenceHashes": [
+      {
+        "sourceUrl": "https://mmafighting.com/ufc/525179/video-tommy-mcmillen-tosses-death-sentence-around-in-spar-with-sean-omalley-in-opposing-corner",
+        "sha256": "61681f7930dfec1fadb7191401f70dc9534346e0838e4d6276808b3cb3af38d5"
+      },
+      {
+        "sourceUrl": "https://mmafighting.com/ufc/525179/video-tommy-mcmillen-tosses-death-sentence-around-in-spar-with-sean-omalley-in-opposing-corner",
+        "sha256": "afb38dd6f9bd7fcbc131d2b9482f1c91063860b3f921fc37e996716076ca8f09"
+      },
+      {
+        "sourceUrl": "https://mmafighting.com/ufc/525179/video-tommy-mcmillen-tosses-death-sentence-around-in-spar-with-sean-omalley-in-opposing-corner",
+        "sha256": "3d995f41fec9f3293f386cd3269db323f975fd8752dee45058adfaac5d01efbb"
+      }
+    ]
+  },
+  {
+    "newsKey": "cody-garbrandt-combat-adieu-carlos-vera-ufc-cleveland",
+    "imageAlt": "Cody Garbrandt",
+    "imageCaption": "Photographie publiée par MMA Fighting avec son article. Crédit : MMA Fighting.",
+    "imageCredit": "MMA Fighting",
+    "imageSource": {
+      "url": "https://platform.mmafighting.com/wp-content/uploads/sites/109/2026/12/gettyimages-2285693343.jpg?quality=90&strip=all&crop=0%2C0.98634762699581%2C100%2C78.534031413613&w=1200",
+      "ogImageUrl": "https://platform.mmafighting.com/wp-content/uploads/sites/109/2026/12/gettyimages-2285693343.jpg?quality=90&strip=all&crop=0%2C0.98634762699581%2C100%2C78.534031413613&w=1200",
+      "pageUrl": "https://mmafighting.com/ufc/525215/cody-garbrandt-retirement-bout-announced-for-ufc-cleveland",
+      "publisher": "MMA Fighting",
+      "credit": "MMA Fighting",
+      "creditBasis": "source-publisher-only",
+      "sourceImageAlt": "Cody Garbrandt",
+      "rightsStatus": "unverified",
+      "fetchedAt": "2026-12-09T18:37:58.801Z",
+      "originalWidth": 1200,
+      "originalHeight": 624
+    },
+    "imageWidth": 1200,
+    "imageHeight": 675,
+    "illustration": false,
+    "slug": "cody-garbrandt-disputera-son-combat-d-adieu-contre-carlos-vera-a-l-ufc-cleveland",
+    "title": "Cody Garbrandt disputera son combat d’adieu contre Carlos Vera à l’UFC Cleveland",
+    "excerpt": "Cody Garbrandt affrontera Carlos Vera pour son combat d’adieu à l’UFC Cleveland, le 13 février, à la Rocket Arena.",
+    "category": "actualites",
+    "kicker": "UFC · Combat d’adieu annoncé",
+    "date": "2026-12-09",
+    "publishedAt": "2026-12-09T18:36:57.283Z",
+    "verifiedAt": "2026-12-09T18:36:57.283Z",
+    "sourcePublishedAt": "2026-12-09T15:40:25.000Z",
+    "status": "published",
+    "author": "Rédaction PRISE MMA",
+    "readTime": "2 min",
+    "originalReporting": false,
+    "content": [
+      "<p class=\"lead\">L’UFC a annoncé mercredi que Cody Garbrandt affrontera Carlos Vera lors de son combat d’adieu, à l’UFC Cleveland. L’événement se tiendra à la Rocket Arena le 13 février. Garbrandt avait récemment confié à Mike Heck, de MMA Fighting, qu’il souhaitait livrer son dernier combat dans l’Ohio, son État natal.</p>",
+      "<h2>Le parcours de Cody Garbrandt</h2>",
+      "<p>Ancien champion des poids coqs, Garbrandt affiche un bilan de 15 victoires et 8 défaites. Il avait remporté ses six premiers combats à l’UFC avant de battre Dominick Cruz en cinq rounds et de décrocher le titre. Il a ensuite perdu deux combats de championnat consécutifs face à T.J. Dillashaw et n’a remporté que quatre combats depuis 2017.</p>",
+      "<h2>Carlos Vera, son adversaire</h2>",
+      "<p>Vera, âgé de 39 ans et crédité d’un bilan de 12-4, a participé à The Ultimate Fighter 31. Après une défaite face à Rinya Nakamura pour ses débuts, il a rebondi en soumettant Josias Musasa avant la fin d’un round.</p>",
+      "<h2>Les autres combats annoncés</h2>",
+      "<p>La carte comprend aussi Taner Trembley contre Manolo Zecchini, Mitch Raposo face à Alex Perez et Sean King contre Ollie Schmid. Cezary Oleksiejczuk affrontera Ryan Loder, tandis que Jovan Leka sera opposé à Thomas Petersen. Le combat principal opposera les poids moyens Joe Pyfer et Bo Nickal.</p>"
+    ],
+    "sources": [
+      {
+        "name": "MMA Fighting",
+        "title": "Cody Garbrandt retirement bout announced for UFC Cleveland",
+        "url": "https://mmafighting.com/ufc/525215/cody-garbrandt-retirement-bout-announced-for-ufc-cleveland",
+        "publishedAt": "2026-12-09T15:40:25.000Z",
+        "retrievedAt": "2026-12-09T18:36:57.283Z",
+        "bodyHash": "fda23736662ed56f0ffa5a5797c5970751725b36da65315ab9e0e96513497e5c"
+      }
+    ],
+    "editorialReview": {
+      "method": "source-grounded-draft-and-independent-review",
+      "verifiedAt": "2026-12-09T18:36:57.283Z"
+    },
+    "image": "/assets/editorial/cody-garbrandt-disputera-son-combat-d-adieu-contre-carlos-vera-a-l-ufc-cleveland.webp",
+    "publicationBatchId": "2026-12-09T18:00:00.000Z",
+    "evidenceHashes": [
+      {
+        "sourceUrl": "https://mmafighting.com/ufc/525215/cody-garbrandt-retirement-bout-announced-for-ufc-cleveland",
+        "sha256": "e5176c3d12bdb615cd123a796a30fd20751e160654c431f0aa876db7f85bea14"
+      },
+      {
+        "sourceUrl": "https://mmafighting.com/ufc/525215/cody-garbrandt-retirement-bout-announced-for-ufc-cleveland",
+        "sha256": "3ec799b4f8cf99db3d0c67c8362b3dec5945ed58be72465a5eb4f64cc29ee075"
+      },
+      {
+        "sourceUrl": "https://mmafighting.com/ufc/525215/cody-garbrandt-retirement-bout-announced-for-ufc-cleveland",
+        "sha256": "5647e494f8b2dcbe8232d9429c974705841d4547c673423e483308838ba181e0"
+      },
+      {
+        "sourceUrl": "https://mmafighting.com/ufc/525215/cody-garbrandt-retirement-bout-announced-for-ufc-cleveland",
+        "sha256": "4ce214423042ba9fd25912547d1ee2471140749e9fa2b49bc13f4707d313329b"
+      }
+    ]
+  },
+  {
+    "newsKey": "michael-bisping-pronostic-pavlovich-pereira",
+    "imageAlt": "Photographie publiée par ActuMMA avec son article source.",
+    "imageCaption": "Photographie publiée par ActuMMA avec son article. Crédit : ActuMMA.",
+    "imageCredit": "ActuMMA",
+    "imageSource": {
+      "url": "https://www.actumma.com/wp-content/uploads/2026/12/bisping-pronostic-pereira-pavlovich.jpg",
+      "ogImageUrl": "https://www.actumma.com/wp-content/uploads/2026/12/bisping-pronostic-pereira-pavlovich.jpg",
+      "pageUrl": "https://actumma.com/michael-bisping-donne-son-pronostic-pour-alex-pereira-vs-sergei-pavlovich-et-revient-sur-sa-defaite-contre-ciryl-gane/195721",
+      "publisher": "ActuMMA",
+      "credit": "ActuMMA",
+      "creditBasis": "source-publisher-only",
+      "sourceImageAlt": null,
+      "rightsStatus": "unverified",
+      "fetchedAt": "2026-12-09T18:38:17.398Z",
+      "originalWidth": 1200,
+      "originalHeight": 675
+    },
+    "imageWidth": 1200,
+    "imageHeight": 675,
+    "illustration": false,
+    "slug": "michael-bisping-mise-sur-sergei-pavlovich-face-a-alex-pereira",
+    "title": "Michael Bisping mise sur Sergei Pavlovich face à Alex Pereira",
+    "excerpt": "Michael Bisping voit Sergei Pavlovich s’imposer contre Alex Pereira à l’UFC 335, tout en reconnaissant un scénario de victoire pour le Brésilien.",
+    "category": "actualites",
+    "kicker": "UFC · Pronostic",
+    "date": "2026-12-09",
+    "publishedAt": "2026-12-09T18:36:57.283Z",
+    "verifiedAt": "2026-12-09T18:36:57.283Z",
+    "sourcePublishedAt": "2026-12-09T14:00:28.000Z",
+    "status": "published",
+    "author": "Rédaction PRISE MMA",
+    "readTime": "2 min",
+    "originalReporting": false,
+    "content": [
+      "<p class=\"lead\">Michael Bisping a choisi Sergei Pavlovich pour le combat qui l’oppose à Alex Pereira à l’UFC 335. Dans des propos tenus dans son podcast Believe You Me et rapportés par ActuMMA, l’ancien champion des middleweights estime que le Russe a l’avantage, sans écarter une victoire du Brésilien.</p>",
+      "<h2>Un pronostic en faveur du poids lourd russe</h2>",
+      "<p>Bisping explique que son pronostic est moins catégorique que celui qu’il avait formulé avant le combat de Pereira contre Ciryl Gane. Il juge toutefois possible que Pereira touche durement Pavlovich et remporte l’affrontement. S’il devait miser, il choisirait néanmoins le poids lourd russe.</p>",
+      "<h2>Bisping critique la réaction de Pereira après sa défaite</h2>",
+      "<p>L’ancien champion est aussi revenu sur les critiques de Pereira après sa défaite contre Gane. Le Brésilien avait dénoncé des coups à l’arrière de la tête et contesté l’arbitrage d’Herb Dean. Bisping lui reproche d’avoir passé plusieurs mois à se plaindre après le combat.</p>",
+      "<h2>Un choix de combat qu’il salue malgré ses reproches</h2>",
+      "<p>Il dit également ne pas avoir apprécié la campagne ni la pétition visant l’arbitre. Malgré ces reproches, Bisping salue le choix de Pereira d’affronter Pavlovich, qu’il décrit comme un poids lourd redoutable. Le Brésilien avait évoqué la possibilité de redescendre chez les light heavyweights en cas de défaite.</p>"
+    ],
+    "sources": [
+      {
+        "name": "ActuMMA",
+        "title": "Michael Bisping donne son pronostic pour Alex Pereira vs Sergei Pavlovich et revient sur sa défaite contre Ciryl Gane",
+        "url": "https://actumma.com/michael-bisping-donne-son-pronostic-pour-alex-pereira-vs-sergei-pavlovich-et-revient-sur-sa-defaite-contre-ciryl-gane/195721",
+        "publishedAt": "2026-12-09T14:00:28.000Z",
+        "retrievedAt": "2026-12-09T18:36:57.283Z",
+        "bodyHash": "9a96b3b5f8ab593c213529efc308aefd7d98d7ffc3cc488483e47c72d8296d2a"
+      }
+    ],
+    "editorialReview": {
+      "method": "source-grounded-draft-and-independent-review",
+      "verifiedAt": "2026-12-09T18:36:57.283Z"
+    },
+    "image": "/assets/editorial/michael-bisping-mise-sur-sergei-pavlovich-face-a-alex-pereira.webp",
+    "publicationBatchId": "2026-12-09T18:00:00.000Z",
+    "evidenceHashes": [
+      {
+        "sourceUrl": "https://actumma.com/michael-bisping-donne-son-pronostic-pour-alex-pereira-vs-sergei-pavlovich-et-revient-sur-sa-defaite-contre-ciryl-gane/195721",
+        "sha256": "6bc19a97c40a985ebe0bf26ba3615ff79cb1d17d1c2f2a881b83bac98cfb45a2"
+      },
+      {
+        "sourceUrl": "https://actumma.com/michael-bisping-donne-son-pronostic-pour-alex-pereira-vs-sergei-pavlovich-et-revient-sur-sa-defaite-contre-ciryl-gane/195721",
+        "sha256": "5879f954e4b442764c29ed69a68a3a21b54ac9426a0ef858f40d8c4e5b4533d7"
+      },
+      {
+        "sourceUrl": "https://actumma.com/michael-bisping-donne-son-pronostic-pour-alex-pereira-vs-sergei-pavlovich-et-revient-sur-sa-defaite-contre-ciryl-gane/195721",
+        "sha256": "a45d8bea2364d65b746c4745af7ffb2fa5bc7d187d4547b2854d841444d614df"
+      },
+      {
+        "sourceUrl": "https://actumma.com/michael-bisping-donne-son-pronostic-pour-alex-pereira-vs-sergei-pavlovich-et-revient-sur-sa-defaite-contre-ciryl-gane/195721",
+        "sha256": "0943fb20d184c7425a5ad896b888f0d747bc36a226a0420529099077d2251e84"
+      }
+    ]
+  },
+  {
+    "newsKey": "dana-white-pensait-adesanya-prendrait-retraite-octogone",
+    "imageAlt": "Photographie publiée par ActuMMA avec son article source.",
+    "imageCaption": "Photographie publiée par ActuMMA avec son article. Crédit : ActuMMA.",
+    "imageCredit": "ActuMMA",
+    "imageSource": {
+      "url": "https://www.actumma.com/wp-content/uploads/2026/12/dana-white-reaction-defaite-adesanya-ufc.jpg",
+      "ogImageUrl": "https://www.actumma.com/wp-content/uploads/2026/12/dana-white-reaction-defaite-adesanya-ufc.jpg",
+      "pageUrl": "https://actumma.com/dana-white-reagit-apres-la-cinquieme-defaite-consecutive-disrael-adesanya-a-lufc/195718",
+      "publisher": "ActuMMA",
+      "credit": "ActuMMA",
+      "creditBasis": "source-publisher-only",
+      "sourceImageAlt": null,
+      "rightsStatus": "unverified",
+      "fetchedAt": "2026-12-09T18:38:35.071Z",
+      "originalWidth": 1200,
+      "originalHeight": 675
+    },
+    "imageWidth": 1200,
+    "imageHeight": 675,
+    "illustration": false,
+    "slug": "dana-white-pensait-qu-israel-adesanya-prendrait-sa-retraite-dans-l-octogone",
+    "title": "Dana White pensait qu’Israel Adesanya prendrait sa retraite dans l’octogone",
+    "excerpt": "Dana White dit avoir pensé qu’Israel Adesanya prendrait sa retraite dans l’octogone après son combat contre Roman Kopylov.",
+    "category": "actualites",
+    "kicker": "UFC · Déclaration",
+    "date": "2026-12-09",
+    "publishedAt": "2026-12-09T18:36:57.283Z",
+    "verifiedAt": "2026-12-09T18:36:57.283Z",
+    "sourcePublishedAt": "2026-12-09T13:48:24.000Z",
+    "status": "published",
+    "author": "Rédaction PRISE MMA",
+    "readTime": "2 min",
+    "originalReporting": false,
+    "content": [
+      "<p class=\"lead\">Dana White a expliqué avoir cru qu’Israel Adesanya prendrait sa retraite dans l’octogone après son combat. Le patron de l’UFC s’est exprimé sur le sujet dans le podcast It Is What It Is, selon ActuMMA. Il pensait que le Nigérian mettrait un terme à sa carrière, mais Adesanya ne l’a pas fait.</p>",
+      "<h2>La défaite contre Roman Kopylov</h2>",
+      "<p>À l’UFC Riyad, Israel Adesanya a perdu par décision unanime contre Roman Kopylov, qui avait accepté le combat trois jours avant l’événement. Cette défaite constitue sa cinquième consécutive. Adesanya n’a plus gagné depuis son K.-O. infligé à Alex Pereira, en avril 2023.</p>",
+      "<h2>L’analyse de Dana White sur le combat</h2>",
+      "<p>White a décrit Kopylov comme un adversaire coriace, arrivé à la dernière minute après s’être préparé pour un autre combat. Il a aussi relevé qu’Adesanya s’était incliné à la décision, sans être mis K.-O. Le patron de l’UFC a dit ne pas savoir comment la situation évoluerait et a exprimé son respect pour le combattant.</p>",
+      "<h2>Les motivations pour continuer</h2>",
+      "<p>Dana White s’est également demandé ce qui pouvait inciter un combattant au parcours comparable à ceux d’Anderson Silva et d’Adesanya à poursuivre sa carrière. Il a évoqué la rémunération comme une raison possible de continuer. Il n’a toutefois pas affirmé qu’Adesanya allait prendre sa retraite : son avenir reste incertain.</p>"
+    ],
+    "sources": [
+      {
+        "name": "ActuMMA",
+        "title": "Dana White réagit après la cinquième défaite consécutive d’Israel Adesanya à l’UFC",
+        "url": "https://actumma.com/dana-white-reagit-apres-la-cinquieme-defaite-consecutive-disrael-adesanya-a-lufc/195718",
+        "publishedAt": "2026-12-09T13:48:24.000Z",
+        "retrievedAt": "2026-12-09T18:36:57.283Z",
+        "bodyHash": "a9729e6b4bd727376ca4264a54ac686ff7ca10c321d611d688ed69301acc7961"
+      }
+    ],
+    "editorialReview": {
+      "method": "source-grounded-draft-and-independent-review",
+      "verifiedAt": "2026-12-09T18:36:57.283Z"
+    },
+    "image": "/assets/editorial/dana-white-pensait-qu-israel-adesanya-prendrait-sa-retraite-dans-l-octogone.webp",
+    "publicationBatchId": "2026-12-09T18:00:00.000Z",
+    "evidenceHashes": [
+      {
+        "sourceUrl": "https://actumma.com/dana-white-reagit-apres-la-cinquieme-defaite-consecutive-disrael-adesanya-a-lufc/195718",
+        "sha256": "778af3398b31db72b5ddf695d791d8861de198899f56f1004f1020a5fdaa7f36"
+      },
+      {
+        "sourceUrl": "https://actumma.com/dana-white-reagit-apres-la-cinquieme-defaite-consecutive-disrael-adesanya-a-lufc/195718",
+        "sha256": "da728903570b652bf1b72c21d5a85f9eff6d59a7d739cd5cabb4abe14023a079"
+      },
+      {
+        "sourceUrl": "https://actumma.com/dana-white-reagit-apres-la-cinquieme-defaite-consecutive-disrael-adesanya-a-lufc/195718",
+        "sha256": "bc638b211b48d217ade0564844d49b19d62b42c668f5627cefc2f5020bda9a16"
+      }
+    ]
+  },
+  {
+    "newsKey": "sean-omalley-pronostic-victoire-diego-lopes-titre-bmf",
+    "imageAlt": "Lopes face à Garcia lors de l’UFC Freedom 250",
+    "imageCaption": "Photographie publiée par MMA Fighting avec son article. Crédit : MMA Fighting.",
+    "imageCredit": "MMA Fighting",
+    "imageSource": {
+      "url": "https://platform.mmafighting.com/wp-content/uploads/sites/109/2026/06/gettyimages-2281618061.jpg?quality=90&strip=all&crop=0%2C4.742352311988%2C100%2C78.517357521593&w=1200",
+      "ogImageUrl": "https://platform.mmafighting.com/wp-content/uploads/sites/109/2026/06/gettyimages-2281618061.jpg?quality=90&strip=all&crop=0%2C4.742352311988%2C100%2C78.517357521593&w=1200",
+      "pageUrl": "https://mmafighting.com/ufc/524897/morning-report-sean-omalley-picks-diego-lopes-to-win-bmf-title-diego-lopes-is-starving",
+      "publisher": "MMA Fighting",
+      "credit": "MMA Fighting",
+      "creditBasis": "source-publisher-only",
+      "sourceImageAlt": "UFC Freedom 250: Lopes v Garcia",
+      "rightsStatus": "unverified",
+      "fetchedAt": "2026-12-09T18:39:16.301Z",
+      "originalWidth": 1200,
+      "originalHeight": 624
+    },
+    "imageWidth": 1200,
+    "imageHeight": 675,
+    "illustration": false,
+    "slug": "sean-o-malley-predit-une-victoire-de-diego-lopes-pour-le-titre-bmf",
+    "title": "Sean O’Malley prédit une victoire de Diego Lopes pour le titre BMF",
+    "excerpt": "Sean O’Malley prédit la victoire de Diego Lopes contre Charles Oliveira pour le titre BMF et explique pourquoi la montée de catégorie ne l’inquiète pas.",
+    "category": "actualites",
+    "kicker": "UFC · Pronostic",
+    "date": "2026-12-09",
+    "publishedAt": "2026-12-09T18:36:57.283Z",
+    "verifiedAt": "2026-12-09T18:36:57.283Z",
+    "sourcePublishedAt": "2026-12-09T13:00:00.000Z",
+    "status": "published",
+    "author": "Rédaction PRISE MMA",
+    "readTime": "2 min",
+    "originalReporting": false,
+    "content": [
+      "<p class=\"lead\">Sean O’Malley mise sur Diego Lopes pour battre Charles Oliveira et remporter le titre BMF. Dans une intervention sur sa chaîne YouTube, rapportée par MMA Fighting, il estime que le changement de catégorie ne devrait pas empêcher Lopes de s’imposer. Oliveira défendra sa ceinture face à lui dans le combat principal de l’UFC 335, samedi.</p>",
+      "<h2>La montée de catégorie ne l’inquiète pas</h2>",
+      "<p>Lopes a obtenu cette chance après un KO à l’UFC White House, dans un combat disputé à 145 livres. Il monte de catégorie pour cette occasion. O’Malley explique l’avoir croisé à plusieurs reprises et l’avoir trouvé imposant. Il pense ainsi que Lopes peut bien faire à 155 livres.</p>",
+      "<h2>Une lutte défensive comme consigne</h2>",
+      "<p>Pour gagner, O’Malley conseille à Lopes de miser sur la lutte défensive et de ne pas se laisser emporter par l’émotion. Il le met en garde contre les séquences de lutte et les échanges au sol avec Oliveira, qu’il considère comme particulièrement dangereux pour conclure un combat. Selon lui, Lopes peut s’imposer en suivant cette approche.</p>",
+      "<h2>O’Malley souligne la motivation de Lopes</h2>",
+      "<p>O’Malley pense qu’Oliveira cherchera à prendre Lopes au corps et à l’amener au sol, à l’image de ce qu’il a fait contre Max Holloway. Il estime toutefois que Lopes ne le laissera pas imposer ce scénario et insiste sur son envie de décrocher une ceinture. Oliveira, lui, a remporté le titre BMF en battant Holloway en mars.</p>"
+    ],
+    "sources": [
+      {
+        "name": "MMA Fighting",
+        "title": "Morning Report | Sean O’Malley picks Diego Lopes to win BMF title: ‘Diego Lopes is STARVING’",
+        "url": "https://mmafighting.com/ufc/524897/morning-report-sean-omalley-picks-diego-lopes-to-win-bmf-title-diego-lopes-is-starving",
+        "publishedAt": "2026-12-09T13:00:00.000Z",
+        "retrievedAt": "2026-12-09T18:36:57.283Z",
+        "bodyHash": "1663e5c847b127bd626c7fab6776695f54136394ed6f0d75ddd164731a71a52d"
+      }
+    ],
+    "editorialReview": {
+      "method": "source-grounded-draft-and-independent-review",
+      "verifiedAt": "2026-12-09T18:36:57.283Z"
+    },
+    "image": "/assets/editorial/sean-o-malley-predit-une-victoire-de-diego-lopes-pour-le-titre-bmf.webp",
+    "publicationBatchId": "2026-12-09T18:00:00.000Z",
+    "evidenceHashes": [
+      {
+        "sourceUrl": "https://mmafighting.com/ufc/524897/morning-report-sean-omalley-picks-diego-lopes-to-win-bmf-title-diego-lopes-is-starving",
+        "sha256": "1b91043b0997f857d25b9bfdae6aa1e1e90735ba7a352aede543cc8815bd9b47"
+      },
+      {
+        "sourceUrl": "https://mmafighting.com/ufc/524897/morning-report-sean-omalley-picks-diego-lopes-to-win-bmf-title-diego-lopes-is-starving",
+        "sha256": "c2780d3c734e82e7d251d9b8192dc5e83f1dbde85bf8514733a3c522143daa39"
+      },
+      {
+        "sourceUrl": "https://mmafighting.com/ufc/524897/morning-report-sean-omalley-picks-diego-lopes-to-win-bmf-title-diego-lopes-is-starving",
+        "sha256": "ed5042c095afdbc74f6e5e25abebeb1cb9015e4229380be4958eb8a4b894f7c4"
+      },
+      {
+        "sourceUrl": "https://mmafighting.com/ufc/524897/morning-report-sean-omalley-picks-diego-lopes-to-win-bmf-title-diego-lopes-is-starving",
+        "sha256": "81934ade2c456468736a6d50be9082f9267cf1b5e738d3d3750b489b14506085"
+      }
+    ]
+  },
+  {
     "newsKey": "ian-machado-garry-demande-recrutement-jason-jackson-ufc",
     "imageAlt": "Photographie publiée par La Sueur avec son article source.",
     "imageCaption": "Photographie publiée par La Sueur avec son article. Crédit : La Sueur.",
