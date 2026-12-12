@@ -1,5 +1,452 @@
 [
   {
+    "newsKey": "ufc-335-resultats-carte-preliminaire",
+    "imageAlt": "Pesée cérémonielle de l’UFC 335 : Oliveira contre Lopes.",
+    "imageCaption": "Photographie publiée par MMA Fighting avec son article. Crédit : MMA Fighting.",
+    "imageCredit": "MMA Fighting",
+    "imageSource": {
+      "url": "https://platform.mmafighting.com/wp-content/uploads/sites/109/2026/12/gettyimages-2309434883.jpg?quality=90&strip=all&crop=0%2C0%2C100%2C78.534031413613&w=1200",
+      "ogImageUrl": "https://platform.mmafighting.com/wp-content/uploads/sites/109/2026/12/gettyimages-2309434883.jpg?quality=90&strip=all&crop=0%2C0%2C100%2C78.534031413613&w=1200",
+      "pageUrl": "https://mmafighting.com/ufc/525699/ufc-335-results-oliveira-vs-lopes",
+      "publisher": "MMA Fighting",
+      "credit": "MMA Fighting",
+      "creditBasis": "source-publisher-only",
+      "sourceImageAlt": "UFC 335: Oliveira v Lopes - Ceremonial Weigh-in",
+      "rightsStatus": "unverified",
+      "fetchedAt": "2026-12-12T23:43:10.129Z",
+      "originalWidth": 1200,
+      "originalHeight": 624
+    },
+    "imageWidth": 1200,
+    "imageHeight": 675,
+    "illustration": false,
+    "slug": "ufc-335-trois-resultats-publies-sur-la-carte-preliminaire",
+    "title": "UFC 335 : trois résultats publiés sur la carte préliminaire",
+    "excerpt": "MMA Fighting recense trois victoires lors des premiers préliminaires de l’UFC 335 et propose un suivi en direct de la carte principale.",
+    "category": "actualites",
+    "kicker": "UFC · Résultats en direct",
+    "date": "2026-12-12",
+    "publishedAt": "2026-12-12T23:42:57.197Z",
+    "verifiedAt": "2026-12-12T23:42:57.197Z",
+    "sourcePublishedAt": "2026-12-12T05:00:00.000Z",
+    "status": "published",
+    "author": "Rédaction PRISE MMA",
+    "readTime": "2 min",
+    "originalReporting": false,
+    "content": [
+      "<p class=\"lead\">MMA Fighting publie les résultats de l’UFC 335 et assure un suivi en direct de toute la carte principale. Le gala se déroule à la T-Mobile Arena, à Las Vegas, samedi soir. En tête d’affiche, Charles Oliveira défend sa ceinture BMF contre Diego Lopes dans un combat des poids légers.</p>",
+      "<h2>L’affiche principale</h2>",
+      "<p>Le combat de co-vedette oppose Alex Pereira à Sergei Pavlovich. La carte principale comprend également Brandon Moreno contre Charles Johnson, King Green face à Jared Gordon et Damian Pinas contre Christopher Ewert.</p>",
+      "<h2>Les autres combats annoncés</h2>",
+      "<p>La carte préliminaire réunit Kyler Phillips et Ethyn Ewing, Chase Hooper et Chris Padilla, Chris Gutierrez et Cody Haddon, ainsi que Quentin Pasley et Junior Tafa. Jacqueline Cavalcanti et Michelle Montague figurent sur les premiers préliminaires.</p>",
+      "<h2>Trois résultats sur les premiers préliminaires</h2>",
+      "<p>Les résultats publiés dans l’article concernent John Yannis, vainqueur de Malcolm Wellmaker par décision partagée, Angela Hill, qui bat Shanelle Dyer à l’unanimité, et Roque Conceicao, également vainqueur à l’unanimité face à Nilson Rojas. Les juges donnent respectivement les scores de 29-28, 29-28 et 28-29 ; de 29-28 à trois reprises ; puis de 30-27 et 29-27 à deux reprises.</p>"
+    ],
+    "sources": [
+      {
+        "name": "MMA Fighting",
+        "title": "LIVE! UFC 335 Results: Oliveira vs. Lopes",
+        "url": "https://mmafighting.com/ufc/525699/ufc-335-results-oliveira-vs-lopes",
+        "publishedAt": "2026-12-12T05:00:00.000Z",
+        "retrievedAt": "2026-12-12T23:42:57.197Z",
+        "bodyHash": "be02ecf26931618da5e188845f5a9294776f653a46e161a89ef90e2dc79faf75"
+      }
+    ],
+    "editorialReview": {
+      "method": "source-grounded-draft-and-independent-review",
+      "verifiedAt": "2026-12-12T23:42:57.197Z"
+    },
+    "image": "/assets/editorial/ufc-335-trois-resultats-publies-sur-la-carte-preliminaire.webp",
+    "publicationBatchId": "2026-12-12T18:00:00.000Z",
+    "evidenceHashes": [
+      {
+        "sourceUrl": "https://mmafighting.com/ufc/525699/ufc-335-results-oliveira-vs-lopes",
+        "sha256": "ebeb7b4c22799810c096f3e37a0f6bc40479a2cb99dc32fbaf24cc6b9004c024"
+      },
+      {
+        "sourceUrl": "https://mmafighting.com/ufc/525699/ufc-335-results-oliveira-vs-lopes",
+        "sha256": "610851e809eb903289be7135a9043f32bd3c0f03e42cfb714c4ae5a5cb0bac27"
+      },
+      {
+        "sourceUrl": "https://mmafighting.com/ufc/525699/ufc-335-results-oliveira-vs-lopes",
+        "sha256": "e8643e66b1d29183eb59b693c52c97fc61836bd1d602e70e7bdc90a1f32f9372"
+      }
+    ]
+  },
+  {
+    "newsKey": "roque-conceicao-estime-revanche-nilson-rojas",
+    "imageAlt": "Dana White’s Contender Series, saison 10, semaine 9 : Conceicao face à Chavez.",
+    "imageCaption": "Photographie publiée par MMA Fighting avec son article. Crédit : MMA Fighting.",
+    "imageCredit": "MMA Fighting",
+    "imageSource": {
+      "url": "https://platform.mmafighting.com/wp-content/uploads/sites/109/2026/12/gettyimages-2298970709.jpg?quality=90&strip=all&crop=0%2C9.2329608553275%2C100%2C78.534031413613&w=1200",
+      "ogImageUrl": "https://platform.mmafighting.com/wp-content/uploads/sites/109/2026/12/gettyimages-2298970709.jpg?quality=90&strip=all&crop=0%2C9.2329608553275%2C100%2C78.534031413613&w=1200",
+      "pageUrl": "https://mmafighting.com/ufc/525610/roque-conceicao-ufc-335-opponent-looking-for-revenge-after-i-beat-his-friend-on-contender-series",
+      "publisher": "MMA Fighting",
+      "credit": "MMA Fighting",
+      "creditBasis": "source-publisher-only",
+      "sourceImageAlt": "Dana White’s Contender Series Season 10, Week 9: Conceicao v Chavez",
+      "rightsStatus": "unverified",
+      "fetchedAt": "2026-12-12T23:43:27.113Z",
+      "originalWidth": 1200,
+      "originalHeight": 624
+    },
+    "imageWidth": 1200,
+    "imageHeight": 675,
+    "illustration": false,
+    "slug": "roque-conceicao-estime-que-nilson-rojas-voudra-venger-son-coequipier",
+    "title": "Roque Conceicao estime que Nilson Rojas voudra venger son coéquipier",
+    "excerpt": "Roque Conceicao estime que Nilson Rojas voudra venger son coéquipier Alexander Chavez, soumis par le Brésilien au Contender Series.",
+    "category": "actualites",
+    "kicker": "UFC · Déclaration",
+    "date": "2026-12-12",
+    "publishedAt": "2026-12-12T23:42:57.197Z",
+    "verifiedAt": "2026-12-12T23:42:57.197Z",
+    "sourcePublishedAt": "2026-12-12T20:00:00.000Z",
+    "status": "published",
+    "author": "Rédaction PRISE MMA",
+    "readTime": "2 min",
+    "originalReporting": false,
+    "content": [
+      "<p class=\"lead\">Roque Conceicao estime que Nilson Rojas abordera leur combat avec une volonté de revanche. Le Brésilien doit faire ses débuts à l’UFC contre le Péruvien à l’UFC 335, à Las Vegas. Il avait auparavant soumis Alexander Chavez au Dana White’s Contender Series pour décrocher un contrat avec l’organisation. Chavez et Rojas sont coéquipiers au Pitbull Martial Arts Center.</p>",
+      "<h2>Une revanche selon Conceicao</h2>",
+      "<p>Interrogé par MMA Fighting, Conceicao dit penser que Rojas voudra le battre parce qu’il a soumis l’un de ses coéquipiers. Le Brésilien estime aussi que cette situation augmente la pression sur son adversaire. Il présente toutefois cette revanche comme son interprétation, et non comme une intention confirmée par Rojas.</p>",
+      "<h2>Le parcours au Contender Series en question</h2>",
+      "<p>Conceicao souligne être passé deux fois par le processus de sélection du Contender Series. Il oppose cette expérience au parcours de Rojas, arrivé directement à l’UFC et battu lors de ses débuts par Bilal Hasan, en août. Selon lui, la défaite pourrait peser sur le Péruvien, sans qu’il sache précisément comment celui-ci vit la situation.</p>",
+      "<h2>Un début attendu à l’UFC</h2>",
+      "<p>Conceicao affirme être meilleur qu’au Contender Series et vouloir terminer l’année sur une note positive. Il espère obtenir une victoire par KO ou soumission pour marquer ses débuts à l’UFC ; il s’agit de son objectif, pas d’un résultat acquis.</p>"
+    ],
+    "sources": [
+      {
+        "name": "MMA Fighting",
+        "title": "Roque Conceicao: UFC 335 opponent ‘looking for revenge’ after I beat his friend on Contender Series",
+        "url": "https://mmafighting.com/ufc/525610/roque-conceicao-ufc-335-opponent-looking-for-revenge-after-i-beat-his-friend-on-contender-series",
+        "publishedAt": "2026-12-12T20:00:00.000Z",
+        "retrievedAt": "2026-12-12T23:42:57.197Z",
+        "bodyHash": "7015fccdbf6d31654ed815db1e340174233cefcc4aff91077220092c61da719c"
+      }
+    ],
+    "editorialReview": {
+      "method": "source-grounded-draft-and-independent-review",
+      "verifiedAt": "2026-12-12T23:42:57.197Z"
+    },
+    "image": "/assets/editorial/roque-conceicao-estime-que-nilson-rojas-voudra-venger-son-coequipier.webp",
+    "publicationBatchId": "2026-12-12T18:00:00.000Z",
+    "evidenceHashes": [
+      {
+        "sourceUrl": "https://mmafighting.com/ufc/525610/roque-conceicao-ufc-335-opponent-looking-for-revenge-after-i-beat-his-friend-on-contender-series",
+        "sha256": "2335ac7f1e3079a57727a9958f563803cef087c18f3270dedf6972bf8216aedc"
+      },
+      {
+        "sourceUrl": "https://mmafighting.com/ufc/525610/roque-conceicao-ufc-335-opponent-looking-for-revenge-after-i-beat-his-friend-on-contender-series",
+        "sha256": "22d999b4a34ef33b49081cb0a28b2a3305f7cdc426ee3bfafec79f51a39b9bce"
+      },
+      {
+        "sourceUrl": "https://mmafighting.com/ufc/525610/roque-conceicao-ufc-335-opponent-looking-for-revenge-after-i-beat-his-friend-on-contender-series",
+        "sha256": "40aca1987478df908e0b3e5d9b756358b74de6d94e5d0c2dc8aafba98bbd0d65"
+      }
+    ]
+  },
+  {
+    "newsKey": "charles-oliveira-favori-ufc-335",
+    "imageAlt": "Photographie publiée par La Sueur avec son article source.",
+    "imageCaption": "Photographie publiée par La Sueur avec son article. Crédit : La Sueur.",
+    "imageCredit": "La Sueur",
+    "imageSource": {
+      "url": "https://lasueur.com/wp-content/uploads/2026/12/Charles-Oliveira-1.webp",
+      "ogImageUrl": "https://lasueur.com/wp-content/uploads/2026/12/Charles-Oliveira-1.webp",
+      "pageUrl": "https://lasueur.com/charles-oliveira-le-roi-des-records-a-lufc-12-12-2026",
+      "publisher": "La Sueur",
+      "credit": "La Sueur",
+      "creditBasis": "source-publisher-only",
+      "sourceImageAlt": null,
+      "rightsStatus": "unverified",
+      "fetchedAt": "2026-12-12T23:45:32.557Z",
+      "originalWidth": 1200,
+      "originalHeight": 675
+    },
+    "imageWidth": 1200,
+    "imageHeight": 675,
+    "illustration": false,
+    "slug": "charles-oliveira-annonce-legerement-favori-avant-l-ufc-335",
+    "title": "Charles Oliveira annoncé légèrement favori avant l’UFC 335",
+    "excerpt": "Charles Oliveira est annoncé légèrement favori par les bookmakers avant l’UFC 335. Face à Diego Lopes, il peut améliorer trois records de l’organisation.",
+    "category": "actualites",
+    "kicker": "UFC · Favori annoncé",
+    "date": "2026-12-12",
+    "publishedAt": "2026-12-12T23:42:57.197Z",
+    "verifiedAt": "2026-12-12T23:42:57.197Z",
+    "sourcePublishedAt": "2026-12-12T15:42:11.000Z",
+    "status": "published",
+    "author": "Rédaction PRISE MMA",
+    "readTime": "2 min",
+    "originalReporting": false,
+    "content": [
+      "<p class=\"lead\">À quelques heures de l’UFC 335, Charles Oliveira est annoncé légèrement favori par les bookmakers face à Diego Lopes. La Sueur rapporte cette tendance à l’approche du combat, qui doit opposer les deux Brésiliens en main event de l’événement.</p>",
+      "<h2>La première défense de la ceinture BMF</h2>",
+      "<p>Cette rencontre marque la première défense de la ceinture BMF d’Oliveira. Ancien champion lightweight de l’organisation, le Brésilien détient aujourd’hui ce titre. Face à son compatriote, il aura la possibilité d’améliorer plusieurs records établis à l’UFC.</p>",
+      "<h2>Trois records détenus par Oliveira</h2>",
+      "<p>Oliveira évolue dans l’organisation depuis 2010. En 37 combats à l’UFC, il détient trois records mentionnés par La Sueur : le plus grand nombre de victoires avant la limite, avec 21, le plus grand total de victoires par soumission, avec 17, et le plus grand nombre de bonus de combat, avec 21.</p>",
+      "<h2>Une occasion d’améliorer ses records</h2>",
+      "<p>Ces records concernent les victoires avant la limite, les soumissions et les bonus de combat. La Sueur souligne qu’Oliveira aura l’occasion d’améliorer ses propres records face à Lopes.</p>"
+    ],
+    "sources": [
+      {
+        "name": "La Sueur",
+        "title": "Charles Oliveira, le roi des records à l’UFC",
+        "url": "https://lasueur.com/charles-oliveira-le-roi-des-records-a-lufc-12-12-2026",
+        "publishedAt": "2026-12-12T15:42:11.000Z",
+        "retrievedAt": "2026-12-12T23:42:57.197Z",
+        "bodyHash": "34f732126413263fb811221de2865cd33fc47e2fc13433ab727e258386f89484"
+      }
+    ],
+    "editorialReview": {
+      "method": "source-grounded-draft-and-independent-review",
+      "verifiedAt": "2026-12-12T23:42:57.197Z"
+    },
+    "image": "/assets/editorial/charles-oliveira-annonce-legerement-favori-avant-l-ufc-335.webp",
+    "publicationBatchId": "2026-12-12T18:00:00.000Z",
+    "evidenceHashes": [
+      {
+        "sourceUrl": "https://lasueur.com/charles-oliveira-le-roi-des-records-a-lufc-12-12-2026",
+        "sha256": "8d40a62796d2da878f5ec70427374bf9efb6da55c9e8ecf4da3e1e523ad32762"
+      },
+      {
+        "sourceUrl": "https://lasueur.com/charles-oliveira-le-roi-des-records-a-lufc-12-12-2026",
+        "sha256": "793360ef207d4cf473e7348ad85465e6238f84ca6178f931ded207974e840d6f"
+      },
+      {
+        "sourceUrl": "https://lasueur.com/charles-oliveira-le-roi-des-records-a-lufc-12-12-2026",
+        "sha256": "8371d49724ce3281eaef291ea5f355ad0ba22d7d399a2fe9ee3715d842804c7f"
+      }
+    ]
+  },
+  {
+    "newsKey": "arman-tsarukyan-crainte-ufc-coupe-forfait-makhachev",
+    "imageAlt": "Islam Makhachev et Arman Tsarukyan",
+    "imageCaption": "Photographie publiée par MMA Fighting avec son article. Crédit : MMA Fighting.",
+    "imageCredit": "MMA Fighting",
+    "imageSource": {
+      "url": "https://platform.mmafighting.com/wp-content/uploads/sites/109/2026/04/gettyimages-2194304403.jpg?quality=90&strip=all&crop=0%2C2.3013913689393%2C100%2C73.174509743177&w=1200",
+      "ogImageUrl": "https://platform.mmafighting.com/wp-content/uploads/sites/109/2026/04/gettyimages-2194304403.jpg?quality=90&strip=all&crop=0%2C2.3013913689393%2C100%2C73.174509743177&w=1200",
+      "pageUrl": "https://mmafighting.com/ufc/525733/arman-tsarukyan-thought-ufc-was-going-to-cut-me-after-pulling-out-of-islam-makhachev-title-fight",
+      "publisher": "MMA Fighting",
+      "credit": "MMA Fighting",
+      "creditBasis": "source-publisher-only",
+      "sourceImageAlt": "Islam Makhachev and Arman Tsarukyan",
+      "rightsStatus": "unverified",
+      "fetchedAt": "2026-12-12T23:46:03.319Z",
+      "originalWidth": 1200,
+      "originalHeight": 626
+    },
+    "imageWidth": 1200,
+    "imageHeight": 675,
+    "illustration": false,
+    "slug": "arman-tsarukyan-dit-avoir-craint-d-etre-coupe-par-l-ufc-apres-son-forfait",
+    "title": "Arman Tsarukyan dit avoir craint d’être coupé par l’UFC après son forfait",
+    "excerpt": "Arman Tsarukyan raconte avoir craint que l’UFC le coupe après son forfait contre Islam Makhachev, lors d’une prise de parole rapportée par MMA Fighting.",
+    "category": "actualites",
+    "kicker": "UFC · Déclaration",
+    "date": "2026-12-12",
+    "publishedAt": "2026-12-12T23:42:57.197Z",
+    "verifiedAt": "2026-12-12T23:42:57.197Z",
+    "sourcePublishedAt": "2026-12-12T15:00:00.000Z",
+    "status": "published",
+    "author": "Rédaction PRISE MMA",
+    "readTime": "2 min",
+    "originalReporting": false,
+    "content": [
+      "<p class=\"lead\">Arman Tsarukyan a cru que l’UFC pourrait mettre fin à son contrat après son forfait contre Islam Makhachev à l’UFC 311. MMA Fighting rapporte que le combattant l’a raconté dans The Joe Rogan Experience, en évoquant une période où, selon lui, l’organisation ne savait pas quoi faire de lui.</p>",
+      "<p>Le combat pour le titre des poids légers devait se tenir en janvier 2025. Tsarukyan s’est retiré à la suite d’une blessure au dos, et Makhachev a finalement affronté Renato Moicano, appelé en remplacement. Le forfait a également fait reculer Tsarukyan dans la hiérarchie des prétendants, rapporte MMA Fighting.</p>",
+      "<h2>Une blessure au dos pendant la semaine du combat</h2>",
+      "<p>Tsarukyan explique s’être blessé au dos lors d’une séance de sparring. Alors qu’il coupait du poids pendant la semaine du combat, son état s’est aggravé : il dit ne plus pouvoir marcher du mardi au mercredi.</p>",
+      "<h2>Un possible malentendu avec l’UFC</h2>",
+      "<p>Le combattant attribue la tension qui a suivi à un possible malentendu. Il affirme qu’un médecin de l’UFC a minimisé ses douleurs et suppose que celui-ci a pu dire à Dana White qu’il simulait. Tsarukyan précise ne pas savoir avec certitude ce qui a été rapporté au dirigeant.</p>"
+    ],
+    "sources": [
+      {
+        "name": "MMA Fighting",
+        "title": "Arman Tsarukyan thought UFC was ‘going to cut me’ after pulling out of Islam Makhachev title fight",
+        "url": "https://mmafighting.com/ufc/525733/arman-tsarukyan-thought-ufc-was-going-to-cut-me-after-pulling-out-of-islam-makhachev-title-fight",
+        "publishedAt": "2026-12-12T15:00:00.000Z",
+        "retrievedAt": "2026-12-12T23:42:57.197Z",
+        "bodyHash": "a58b579a86c606452de8ba66ed29c74876fc5803a83378c6333425274ecc8166"
+      }
+    ],
+    "editorialReview": {
+      "method": "source-grounded-draft-and-independent-review",
+      "verifiedAt": "2026-12-12T23:42:57.197Z"
+    },
+    "image": "/assets/editorial/arman-tsarukyan-dit-avoir-craint-d-etre-coupe-par-l-ufc-apres-son-forfait.webp",
+    "publicationBatchId": "2026-12-12T18:00:00.000Z",
+    "evidenceHashes": [
+      {
+        "sourceUrl": "https://mmafighting.com/ufc/525733/arman-tsarukyan-thought-ufc-was-going-to-cut-me-after-pulling-out-of-islam-makhachev-title-fight",
+        "sha256": "32f862d35140d32251477792d3f6094c6b52299ed516a7b1204131358e7c2e75"
+      },
+      {
+        "sourceUrl": "https://mmafighting.com/ufc/525733/arman-tsarukyan-thought-ufc-was-going-to-cut-me-after-pulling-out-of-islam-makhachev-title-fight",
+        "sha256": "2c4f4ad1cbf90e84effd03cd383472ea38fe83fa98c88dcb32c2692c4de14b66"
+      },
+      {
+        "sourceUrl": "https://mmafighting.com/ufc/525733/arman-tsarukyan-thought-ufc-was-going-to-cut-me-after-pulling-out-of-islam-makhachev-title-fight",
+        "sha256": "5c35e959533c07c204f08ceb98620d522b6af61c4a225b6fa08928c4518493ef"
+      }
+    ]
+  },
+  {
+    "newsKey": "ufc-335-pronostics-carte-principale",
+    "imageAlt": "Charles Oliveira",
+    "imageCaption": "Photographie publiée par MMA Fighting avec son article. Crédit : MMA Fighting.",
+    "imageCredit": "MMA Fighting",
+    "imageSource": {
+      "url": "https://platform.mmafighting.com/wp-content/uploads/sites/109/2026/04/gettyimages-2265360527.jpg?quality=90&strip=all&crop=0%2C2.7534754729995%2C100%2C78.548664175195&w=1200",
+      "ogImageUrl": "https://platform.mmafighting.com/wp-content/uploads/sites/109/2026/04/gettyimages-2265360527.jpg?quality=90&strip=all&crop=0%2C2.7534754729995%2C100%2C78.548664175195&w=1200",
+      "pageUrl": "https://mmafighting.com/ufc/525638/ufc-335-predictions",
+      "publisher": "MMA Fighting",
+      "credit": "MMA Fighting",
+      "creditBasis": "source-publisher-only",
+      "sourceImageAlt": "Charles Oliveira",
+      "rightsStatus": "unverified",
+      "fetchedAt": "2026-12-12T23:46:28.884Z",
+      "originalWidth": 1200,
+      "originalHeight": 623
+    },
+    "imageWidth": 1200,
+    "imageHeight": 675,
+    "illustration": false,
+    "slug": "ufc-335-mma-fighting-livre-ses-pronostics-pour-la-carte-principale",
+    "title": "UFC 335 : MMA Fighting livre ses pronostics pour la carte principale",
+    "excerpt": "MMA Fighting livre ses choix pour la carte principale de l’UFC 335 : Oliveira par soumission, Pavlovich par KO et Moreno à la décision.",
+    "category": "actualites",
+    "kicker": "UFC · Pronostics",
+    "date": "2026-12-12",
+    "publishedAt": "2026-12-12T23:42:57.197Z",
+    "verifiedAt": "2026-12-12T23:42:57.197Z",
+    "sourcePublishedAt": "2026-12-12T13:00:00.000Z",
+    "status": "published",
+    "author": "Rédaction PRISE MMA",
+    "readTime": "2 min",
+    "originalReporting": false,
+    "content": [
+      "<p class=\"lead\">MMA Fighting a publié ses pronostics pour la carte principale de l’UFC 335. Pour le combat entre Charles Oliveira et Diego Lopes, le média choisit Oliveira, qu’il voit l’emporter par soumission. Son analyse envisage une issue au sol, après un affrontement où les deux combattants pourraient échanger debout.</p>",
+      "<h2>Pavlovich choisi contre Pereira</h2>",
+      "<p>Face à Alex Pereira, Sergei Pavlovich est donné vainqueur par KO au premier round par MMA Fighting. Dans le duel entre Brandon Moreno et Charles Johnson, le média mise plutôt sur Moreno, qu’il voit s’imposer à la décision. L’article présente cette rencontre comme un combat potentiellement disputé.</p>",
+      "<h2>Green attendu à la décision</h2>",
+      "<p>MMA Fighting pronostique également une victoire de King Green à la décision contre Jared Gordon. Les deux hommes s’étaient déjà affrontés en 2023 : la défaite de Gordon avait été changée en « no contest » après révision des images, à la suite d’un choc de têtes.</p>",
+      "<h2>Pinas favori pour un KO</h2>",
+      "<p>Pour Damian Pinas contre Christopher Ewert, le média prévoit un succès de Pinas par KO. Ewert remplace Baisangur Susurkaev et accepte le combat avec moins de deux semaines de préavis, selon l’article. Ces choix sont des pronostics de MMA Fighting, et non des résultats annoncés.</p>"
+    ],
+    "sources": [
+      {
+        "name": "MMA Fighting",
+        "title": "UFC 335 predictions",
+        "url": "https://mmafighting.com/ufc/525638/ufc-335-predictions",
+        "publishedAt": "2026-12-12T13:00:00.000Z",
+        "retrievedAt": "2026-12-12T23:42:57.197Z",
+        "bodyHash": "ee0235531cc1e3ac89d0a3d131712050c27baf89babcb10bc95659ce86007a74"
+      }
+    ],
+    "editorialReview": {
+      "method": "source-grounded-draft-and-independent-review",
+      "verifiedAt": "2026-12-12T23:42:57.197Z"
+    },
+    "image": "/assets/editorial/ufc-335-mma-fighting-livre-ses-pronostics-pour-la-carte-principale.webp",
+    "publicationBatchId": "2026-12-12T18:00:00.000Z",
+    "evidenceHashes": [
+      {
+        "sourceUrl": "https://mmafighting.com/ufc/525638/ufc-335-predictions",
+        "sha256": "290737623a80982e6356d16fe2821afbcc90dda305b24d6696a079f6544b2563"
+      },
+      {
+        "sourceUrl": "https://mmafighting.com/ufc/525638/ufc-335-predictions",
+        "sha256": "7404e782fe40b3b1ab902cf8fc9b277011bfa1d9965a14a001439a5b6c3d185b"
+      },
+      {
+        "sourceUrl": "https://mmafighting.com/ufc/525638/ufc-335-predictions",
+        "sha256": "dd5a962b0186b99e629a326fe8513629ef7d27f9631ad3351044419e8abc4097"
+      },
+      {
+        "sourceUrl": "https://mmafighting.com/ufc/525638/ufc-335-predictions",
+        "sha256": "3d6555172ceb00fec97950a32d9e561d936ac4998956a272c36e09f37dc74e6b"
+      }
+    ]
+  },
+  {
+    "newsKey": "assita-ouattara-tko-debuts-professionnels-ares",
+    "imageAlt": "Photographie publiée par RMC Sport avec son article source.",
+    "imageCaption": "Photographie publiée par RMC Sport avec son article. Crédit : RMC Sport.",
+    "imageCredit": "RMC Sport",
+    "imageSource": {
+      "url": "https://io-fsly-bfmtv.cdn.nextradiotv.com/9rLEa_VgPegxdBcFXRWhFqeHXoc=/0x85:2048x1237/images/Assita-Ouattara-lors-de-l-Ares-46-a-l-Adidas-Arena-le-11-decembre-2026-2400417.jpg",
+      "ogImageUrl": "https://io-fsly-bfmtv.cdn.nextradiotv.com/9rLEa_VgPegxdBcFXRWhFqeHXoc=/0x85:2048x1237/images/Assita-Ouattara-lors-de-l-Ares-46-a-l-Adidas-Arena-le-11-decembre-2026-2400417.jpg",
+      "pageUrl": "https://rmcsport.bfmtv.com/sports-de-combat/mma/un-tko-fulgurant-apres-48-secondes-premier-succes-a-l-ares-pour-assita-ouattara-vainqueure-de-l-arene-sur-netflix_AV-202612120159.html",
+      "publisher": "RMC Sport",
+      "credit": "RMC Sport",
+      "creditBasis": "source-publisher-only",
+      "sourceImageAlt": null,
+      "rightsStatus": "unverified",
+      "fetchedAt": "2026-12-12T23:46:48.431Z",
+      "originalWidth": 2048,
+      "originalHeight": 1152
+    },
+    "imageWidth": 1200,
+    "imageHeight": 675,
+    "illustration": false,
+    "slug": "assita-ouattara-signe-un-tko-en-48-secondes-pour-ses-debuts-professionnels-a-l-ares",
+    "title": "Assita Ouattara signe un TKO en 48 secondes pour ses débuts professionnels à l’ARES",
+    "excerpt": "Assita Ouattara a remporté son premier combat professionnel à l’ARES par TKO, après 48 secondes face à Jaylane Rebeka Valente.",
+    "category": "actualites",
+    "kicker": "ARES · Résultat",
+    "date": "2026-12-12",
+    "publishedAt": "2026-12-12T23:42:57.197Z",
+    "verifiedAt": "2026-12-12T23:42:57.197Z",
+    "sourcePublishedAt": "2026-12-12T09:01:12.000Z",
+    "status": "published",
+    "author": "Rédaction PRISE MMA",
+    "readTime": "2 min",
+    "originalReporting": false,
+    "content": [
+      "<p class=\"lead\">Assita Ouattara a remporté son premier combat professionnel lors de la soirée Ares 46, vendredi soir à l’Adidas Arena. La Française a battu la Brésilienne Jaylane Rebeka Valente par TKO après 48 secondes, pour ses débuts sur le circuit professionnel.</p>",
+      "<h2>Un arrêt après une séquence au sol</h2>",
+      "<p>Ouattara a amené son adversaire au sol avant de la frapper avec les poings et les coudes. L’arbitre a interrompu le combat et accordé le TKO à la Française. Selon RMC Sport, cette décision a déplu à Valente, qui estimait pouvoir encore poursuivre.</p>",
+      "<h2>Une première victoire célébrée à Paris</h2>",
+      "<p>RMC Sport rapporte qu’Assita Ouattara a partagé son succès avec le public parisien, puis avec son équipe dans les coulisses. Dans des propos rapportés par le média, la combattante s’est réjouie de sa performance et a décrit le combat comme facile.</p>",
+      "<h2>Un parcours amateur récent</h2>",
+      "<p>Ouattara avait remporté quelques semaines auparavant le tournoi féminin de L’Arène, l’émission diffusée sur Netflix, qui proposait une récompense d’environ 100 000 euros et une proposition de contrat professionnel. Elle avait ensuite choisi de poursuivre sur le circuit amateur et remporté, début novembre à Tbilissi, le titre mondial face à Kenza Elkihel, sur décision unanime.</p>"
+    ],
+    "sources": [
+      {
+        "name": "RMC Sport",
+        "title": "Un TKO fulgurant après 48 secondes: premier succès à l'ARES pour Assita Ouattara, vainqueure de l'Arène sur...",
+        "url": "https://rmcsport.bfmtv.com/sports-de-combat/mma/un-tko-fulgurant-apres-48-secondes-premier-succes-a-l-ares-pour-assita-ouattara-vainqueure-de-l-arene-sur-netflix_AV-202612120159.html",
+        "publishedAt": "2026-12-12T09:01:12.000Z",
+        "retrievedAt": "2026-12-12T23:42:57.197Z",
+        "bodyHash": "5fd87b12cfd89683b9068d8205224e9bfaeaeb8bdf37947676a9584e18c769c3"
+      }
+    ],
+    "editorialReview": {
+      "method": "source-grounded-draft-and-independent-review",
+      "verifiedAt": "2026-12-12T23:42:57.197Z"
+    },
+    "image": "/assets/editorial/assita-ouattara-signe-un-tko-en-48-secondes-pour-ses-debuts-professionnels-a-l-ares.webp",
+    "publicationBatchId": "2026-12-12T18:00:00.000Z",
+    "evidenceHashes": [
+      {
+        "sourceUrl": "https://rmcsport.bfmtv.com/sports-de-combat/mma/un-tko-fulgurant-apres-48-secondes-premier-succes-a-l-ares-pour-assita-ouattara-vainqueure-de-l-arene-sur-netflix_AV-202612120159.html",
+        "sha256": "67afeeae8142cc19e5d24df96bfa0d12fae20de926d22a4675c94594e45a060c"
+      },
+      {
+        "sourceUrl": "https://rmcsport.bfmtv.com/sports-de-combat/mma/un-tko-fulgurant-apres-48-secondes-premier-succes-a-l-ares-pour-assita-ouattara-vainqueure-de-l-arene-sur-netflix_AV-202612120159.html",
+        "sha256": "c2bb877fddd0d0e242d22c0822b651737aecc0a88d2fb39863bc63fd208e1ffc"
+      },
+      {
+        "sourceUrl": "https://rmcsport.bfmtv.com/sports-de-combat/mma/un-tko-fulgurant-apres-48-secondes-premier-succes-a-l-ares-pour-assita-ouattara-vainqueure-de-l-arene-sur-netflix_AV-202612120159.html",
+        "sha256": "1b5907c3840bed2f2ef79547a15a95ffc9cddeea492b776924d005c37c9f1070"
+      }
+    ]
+  },
+  {
     "newsKey": "ethyn-ewing-adversaires-ont-refuse-combat-kyler-phillips",
     "imageAlt": "UFC 322 : Della Maddalena contre Makhachev",
     "imageCaption": "Photographie publiée par MMA Fighting avec son article. Crédit : MMA Fighting.",
