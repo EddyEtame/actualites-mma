@@ -20,6 +20,9 @@ const ogImage = `${SITE_URL}/og/home.jpg`;
 const rosterOrgs = new Set(fighters.map(fighter => fighter.org)).size;
 const inWords = ['zéro', 'une', 'deux', 'trois', 'quatre', 'cinq', 'six', 'sept', 'huit', 'neuf', 'dix'];
 const rosterOrgsLabel = `${inWords[rosterOrgs] ?? rosterOrgs} organisation${rosterOrgs > 1 ? 's' : ''}`;
+import NoelTete from '../components/NoelTete.astro';
+import NoelDepeche from '../components/NoelDepeche.astro';
+import NoelEncart from '../components/NoelEncart.astro';
 ---
 
 <!doctype html>
@@ -69,10 +72,12 @@ const rosterOrgsLabel = `${inWords[rosterOrgs] ?? rosterOrgs} organisation${rost
     "knowsAbout": ["MMA", "UFC", "ARES", "Hexagone MMA", "PFL", "ONE Championship"]
   })} />
 
+  <NoelTete />
 </head>
 
 <body class="home">
   <a class="skip" href="#contenu">Aller au contenu</a>
+  <NoelDepeche />
 
   <!-- ======================== HEADER ======================== -->
   <header>
@@ -378,6 +383,8 @@ const rosterOrgsLabel = `${inWords[rosterOrgs] ?? rosterOrgs} organisation${rost
   </main>
 
   <!-- ======================== FOOTER ======================== -->
+  <div class="pm-noel-pied pm-noel"><NoelEncart ou="pied" compact /></div>
+
   <footer>
     <div class="footer-inner">
       <div class="footer-brand">
