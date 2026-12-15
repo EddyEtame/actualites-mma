@@ -3,6 +3,9 @@
    Respecte les standards Baffled Bar : SEO sémantique complet, polices locales optimisées,
    header compact au scroll, tiroir mobile accessible, maillage interne et liens externes. */
 import articles from '../data/articles.json';
+import NoelTete from '../components/NoelTete.astro';
+import NoelDepeche from '../components/NoelDepeche.astro';
+import NoelEncart from '../components/NoelEncart.astro';
 import { publishedArticles, formatDate, SITE_URL, SITE_NAME, pageTitle, metaDescription } from '../lib/editorial.mjs';
 interface Props {
   title: string;
@@ -115,10 +118,12 @@ const latestArticles = publishedArticles(articles).slice(0, 6);
     })} />
   )}
 
+  <NoelTete />
 </head>
 
 <body>
   <a class="skip" href="#contenu">Aller au contenu</a>
+  <NoelDepeche />
 
   <!-- ========================== SITE HEADER ========================== -->
   <header>
@@ -188,6 +193,8 @@ const latestArticles = publishedArticles(articles).slice(0, 6);
       <polygon points="100,30 152,48 170,100 152,152 100,170 48,152 30,100 48,48" stroke="currentColor" stroke-width="0.3" opacity="0.08"></polygon>
     </svg>
   </div>
+
+  <div class="pm-noel-pied pm-noel"><NoelEncart ou="pied" compact /></div>
 
   <!-- ========================== SITE FOOTER ========================== -->
   <footer>

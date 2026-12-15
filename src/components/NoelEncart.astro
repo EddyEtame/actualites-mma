@@ -1,0 +1,18 @@
+---
+/* L'encart du modèle d'article, après le 2e paragraphe : une annonce, et
+   écrite comme telle — le lecteur d'un média doit savoir qu'on lui vend. */
+import { noelActif, lienNoel, BOUTON_NOEL } from '../data/noel.mjs';
+const { ou = 'article', compact = false } = Astro.props;
+---
+{noelActif() && (
+  <aside class:list={['pm-encart', 'pm-noel', { 'pm-encart--compact': compact }]} aria-label="Annonce : offres de Noël Boxing Center">
+    <p class="pm-encart__k"><span>Annonce</span> Partenaire entraînement · <span data-noel-jours>jusqu’au 31/12</span></p>
+    <p class="pm-encart__titre">Passer de l’écran à la cage, à Noël.</p>
+    <ul class="pm-encart__prix">
+      <li><span>6 mois</span><b>149 €</b><s>250 €</s></li>
+      <li><span>3 mois</span><b>99 €</b><s>150 €</s></li>
+    </ul>
+    <p class="pm-encart__texte">Badge et frais d’inscription inclus, cours illimités dans les 5 salles Boxing Center de Toulouse — dont la cage de l’avenue des États-Unis. Jusqu’au 31 décembre, 23 h 59.</p>
+    <a class="pm-encart__go" href={lienNoel('encart', ou)} target="_blank" rel="noopener noreferrer">{BOUTON_NOEL} <span aria-hidden="true">→</span></a>
+  </aside>
+)}

@@ -51,7 +51,7 @@ for (const file of files) {
     // online shop (boutique-de-boxe.com, the « équipement du cours » line of a club card) and the map licence credit lead out.
     for (const [, href] of html.matchAll(/href="(https?:\/\/[^"]+)"/g)) {
       const host = new URL(href.replaceAll('&amp;', '&')).hostname.replace(/^www\./, '');
-      assert([new URL(SITE_URL).hostname.replace(/^www\./, ''), 'clubmma.fr', 'mmatoulouse.com', 'boutique-de-boxe.com', 'openstreetmap.org'].includes(host), `${route}: outbound link to ${host}`);
+      assert([new URL(SITE_URL).hostname.replace(/^www\./, ''), 'clubmma.fr', 'mmatoulouse.com', 'boutique-de-boxe.com', 'openstreetmap.org', /* Noël 2026 : l'annonce marquée « Annonce » mène à la boutique officielle Boxing Center */ 'boutique.boxingcenter.fr'].includes(host), `${route}: outbound link to ${host}`);
     }
   }
 }

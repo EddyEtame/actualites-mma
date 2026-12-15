@@ -3,6 +3,7 @@
    Respecte les standards de la skill 'article-writing' et 'baffled-bar' :
    Typographie éditoriale haute densité, métadonnées Schema.org complètes, maillage interne. */
 import Base from '../../layouts/Base.astro';
+import NoelEncart from '../../components/NoelEncart.astro';
 import articles from '../../data/articles.json';
 import { publishedArticles, formatDate, SITE_URL, SITE_NAME } from '../../lib/editorial.mjs';
 
@@ -14,6 +15,8 @@ export function getStaticPaths() {
 }
 
 const { article } = Astro.props;
+/* Noël 2026 : l'annonce se pose après le 2e VRAI paragraphe (<p>), jamais entre un intertitre et son texte */
+const apresNoel = (() => { let n = 0; for (const [i, bloc] of (article.content || []).entries()) { if (/^\s*<p[\s>]/i.test(bloc) && ++n === 2) return i; } return -1; })();
 const otherArticles = publishedArticles(articles).filter(a => a.slug !== article.slug).slice(0, 3);
 const articleUrl = `${SITE_URL}/actualites/${article.slug}/`;
 const byline = article.author || `Rédaction ${SITE_NAME}`;
@@ -168,8 +171,11 @@ const breadcrumbSchema = {
     <!-- Corps de l'article -->
     <div class="article-layout">
       <div class="article-body">
-        {article.content && article.content.map(paragraph => (
-          <Fragment set:html={paragraph} />
+        {article.content && article.content.map((paragraph, i) => (
+          <>
+            <Fragment set:html={paragraph} />
+            {i === apresNoel && <NoelEncart ou="article" />}
+          </>
         ))}
 
         <section class="article-sources" id="sources">

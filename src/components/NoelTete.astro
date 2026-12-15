@@ -1,0 +1,28 @@
+---
+/* Avant le premier rendu : la dépêche fermée (24 h) ou l'offre finie ne
+   clignotent pas à l'écran. La date ne vit que dans src/data/noel.mjs. */
+import { NOEL_FIN, noelActif } from '../data/noel.mjs';
+import '../styles/noel.css';
+const actif = noelActif();
+---
+{actif && (
+  <script is:inline define:vars={{ FIN: NOEL_FIN }}>
+    (function () {
+      var d = document.documentElement;
+      if (Date.now() >= Date.parse(FIN)) { d.setAttribute('data-noel-fini', ''); return; }
+      d.setAttribute('data-noel', '');
+      try { var t = +localStorage.getItem('pm-noel-depeche'); if (t && Date.now() - t < 864e5) d.setAttribute('data-noel-clos', ''); } catch (e) {}
+      document.addEventListener('click', function (e) {
+        if (!(e.target.closest && e.target.closest('.pm-depeche__x'))) return;
+        d.setAttribute('data-noel-clos', '');
+        try { localStorage.setItem('pm-noel-depeche', String(Date.now())); } catch (e) {}
+      });
+      var paris = function (x) { var p = new Intl.DateTimeFormat('fr-FR', { timeZone: 'Europe/Paris', year: 'numeric', month: '2-digit', day: '2-digit' }).format(x).split('/'); return Date.UTC(+p[2], +p[1] - 1, +p[0]); };
+      document.addEventListener('DOMContentLoaded', function () {
+        var n = Math.round((paris(new Date(Date.parse(FIN))) - paris(new Date())) / 864e5);
+        var c = n <= 0 ? 'dernier jour' : 'J-' + n;
+        [].forEach.call(document.querySelectorAll('[data-noel-jours]'), function (el) { el.textContent = c; });
+      });
+    })();
+  </script>
+)}
