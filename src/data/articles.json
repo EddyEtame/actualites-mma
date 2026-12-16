@@ -1,5 +1,457 @@
 [
   {
+    "newsKey": "matt-brown-estime-style-ciryl-gane-defavorable-alex-pereira",
+    "imageAlt": "Photographie publiée par ActuMMA avec son article source.",
+    "imageCaption": "Photographie publiée par ActuMMA avec son article. Crédit : ActuMMA.",
+    "imageCredit": "ActuMMA",
+    "imageSource": {
+      "url": "https://www.actumma.com/wp-content/uploads/2026/12/alex-pereira-ciryl-gane-revanche-prono.jpg",
+      "ogImageUrl": "https://www.actumma.com/wp-content/uploads/2026/12/alex-pereira-ciryl-gane-revanche-prono.jpg",
+      "pageUrl": "https://actumma.com/une-legende-de-lufc-se-montre-categorique-sur-une-revanche-entre-alex-pereira-et-ciryl-gane/195905",
+      "publisher": "ActuMMA",
+      "credit": "ActuMMA",
+      "creditBasis": "source-publisher-only",
+      "sourceImageAlt": null,
+      "rightsStatus": "unverified",
+      "fetchedAt": "2026-12-16T06:42:35.022Z",
+      "originalWidth": 1200,
+      "originalHeight": 675
+    },
+    "imageWidth": 1200,
+    "imageHeight": 675,
+    "illustration": false,
+    "slug": "matt-brown-estime-que-le-style-de-ciryl-gane-reste-defavorable-a-alex-pereira",
+    "title": "Matt Brown estime que le style de Ciryl Gane reste défavorable à Alex Pereira",
+    "excerpt": "Matt Brown juge que le style de Ciryl Gane reste défavorable à Alex Pereira, malgré la récente victoire du Brésilien contre Sergei Pavlovich.",
+    "category": "actualites",
+    "kicker": "UFC · Avis sur une revanche",
+    "date": "2026-12-16",
+    "publishedAt": "2026-12-16T06:42:21.807Z",
+    "verifiedAt": "2026-12-16T06:42:21.807Z",
+    "sourcePublishedAt": "2026-12-16T06:34:06.000Z",
+    "status": "published",
+    "author": "Rédaction PRISE MMA",
+    "readTime": "2 min",
+    "originalReporting": false,
+    "content": [
+      "<p class=\"lead\">La victoire d’Alex Pereira contre Sergei Pavlovich n’a pas changé l’avis de Matt Brown sur une éventuelle revanche face à Ciryl Gane. Le Brésilien a battu Pavlovich par K.-O. au deuxième round, lors de l’UFC 335 à Las Vegas. Ce succès le replace dans la course au titre des poids lourds.</p>",
+      "<h2>Brown maintient son pronostic</h2>",
+      "<p>Dans le dernier épisode du podcast The Fighter vs. The Writer, Matt Brown a commenté cette performance. D’après les propos rapportés par ActuMMA, l’ancien combattant estime que Pereira a montré qu’il pouvait rivaliser chez les poids lourds, mais qu’il n’a rien vu qui le convainque qu’il puisse battre Gane.</p>",
+      "<h2>Le style de Gane en question</h2>",
+      "<p>Brown explique son point de vue par les déplacements et les qualités techniques du Français. Il le décrit comme difficile à toucher, notamment parce qu’il ne reste pas immobile face à son adversaire. Selon lui, cette opposition de styles reste défavorable à Pereira.</p>",
+      "<h2>Une menace offensive reconnue</h2>",
+      "<p>Matt Brown reconnaît toutefois que Pereira pourrait atteindre Gane et souligne la puissance offensive du Brésilien. ActuMMA relève que cet avis contraste avec celui d’Israel Adesanya, qui a récemment mis en garde Gane au sujet d’une éventuelle revanche. Aucun combat entre les deux poids lourds n’est annoncé dans ces propos.</p>"
+    ],
+    "sources": [
+      {
+        "name": "ActuMMA",
+        "title": "Une légende de l’UFC se montre catégorique sur une revanche entre Alex Pereira et Ciryl Gane",
+        "url": "https://actumma.com/une-legende-de-lufc-se-montre-categorique-sur-une-revanche-entre-alex-pereira-et-ciryl-gane/195905",
+        "publishedAt": "2026-12-16T06:34:06.000Z",
+        "retrievedAt": "2026-12-16T06:42:21.807Z",
+        "bodyHash": "2b3ab58554b5a068e9b2f04c00fff151530cd64c85f5c34a4333eaa089c386a6"
+      }
+    ],
+    "editorialReview": {
+      "method": "source-grounded-draft-and-independent-review",
+      "verifiedAt": "2026-12-16T06:42:21.807Z"
+    },
+    "image": "/assets/editorial/matt-brown-estime-que-le-style-de-ciryl-gane-reste-defavorable-a-alex-pereira.webp",
+    "publicationBatchId": "2026-12-15T18:00:00.000Z",
+    "evidenceHashes": [
+      {
+        "sourceUrl": "https://actumma.com/une-legende-de-lufc-se-montre-categorique-sur-une-revanche-entre-alex-pereira-et-ciryl-gane/195905",
+        "sha256": "ead57c3c8e57b5793130b4037747993760d3164c9b0ae3e82f2b07345af9d06d"
+      },
+      {
+        "sourceUrl": "https://actumma.com/une-legende-de-lufc-se-montre-categorique-sur-une-revanche-entre-alex-pereira-et-ciryl-gane/195905",
+        "sha256": "5ca05000e32502434b0e4c6d7512cdba20d6d8098c77cb169b48a10a7a2712e1"
+      },
+      {
+        "sourceUrl": "https://actumma.com/une-legende-de-lufc-se-montre-categorique-sur-une-revanche-entre-alex-pereira-et-ciryl-gane/195905",
+        "sha256": "8c96827cc118e9208090abddf47b1f3f3b18bff25d8a38aa44ad9a70d5749333"
+      },
+      {
+        "sourceUrl": "https://actumma.com/une-legende-de-lufc-se-montre-categorique-sur-une-revanche-entre-alex-pereira-et-ciryl-gane/195905",
+        "sha256": "7281ee4fc6f8bcae7b001f1e8566ba5d6ea709099dae2456b0104804ed6781b3"
+      }
+    ]
+  },
+  {
+    "newsKey": "paul-dena-fin-contrat-hexagone-mma-options",
+    "imageAlt": "Photographie publiée par ActuMMA avec son article source.",
+    "imageCaption": "Photographie publiée par ActuMMA avec son article. Crédit : ActuMMA.",
+    "imageCredit": "ActuMMA",
+    "imageSource": {
+      "url": "https://www.actumma.com/wp-content/uploads/2026/12/paul-dena-quitte-hexagone-mma.jpg",
+      "ogImageUrl": "https://www.actumma.com/wp-content/uploads/2026/12/paul-dena-quitte-hexagone-mma.jpg",
+      "pageUrl": "https://actumma.com/paul-dena-annonce-la-fin-de-son-contrat-avec-hexagone-mma-et-evoque-son-avenir/195901",
+      "publisher": "ActuMMA",
+      "credit": "ActuMMA",
+      "creditBasis": "source-publisher-only",
+      "sourceImageAlt": null,
+      "rightsStatus": "unverified",
+      "fetchedAt": "2026-12-16T06:42:53.019Z",
+      "originalWidth": 1200,
+      "originalHeight": 675
+    },
+    "imageWidth": 1200,
+    "imageHeight": 675,
+    "illustration": false,
+    "slug": "paul-dena-arrive-au-terme-de-son-contrat-avec-hexagone-mma-et-etudie-plusieurs-options",
+    "title": "Paul Dena arrive au terme de son contrat avec Hexagone MMA et étudie plusieurs options",
+    "excerpt": "Paul Dena est arrivé au terme de son contrat avec Hexagone MMA. Il indique avoir reçu des propositions de plusieurs organisations.",
+    "category": "actualites",
+    "kicker": "Hexagone MMA · Avenir",
+    "date": "2026-12-16",
+    "publishedAt": "2026-12-16T06:42:21.807Z",
+    "verifiedAt": "2026-12-16T06:42:21.807Z",
+    "sourcePublishedAt": "2026-12-16T06:21:45.000Z",
+    "status": "published",
+    "author": "Rédaction PRISE MMA",
+    "readTime": "2 min",
+    "originalReporting": false,
+    "content": [
+      "<p class=\"lead\">Paul Dena n’est plus sous contrat avec Hexagone MMA. Le Français est arrivé au terme de son engagement et n’a pas encore décidé de la suite de sa carrière. Il indique avoir reçu plusieurs propositions.</p>",
+      "<h2>Plusieurs organisations intéressées</h2>",
+      "<p>Dans une vidéo publiée sur son compte Instagram, Paul Dena a fait le point sur sa situation. ActuMMA rapporte qu’il a cité le KSW, MVP, le PFL et Ares parmi les pistes évoquées. Le combattant a déclaré ne pas savoir encore quelle option choisir.</p>",
+      "<h2>Une possible suite chez Hexagone MMA</h2>",
+      "<p>Dena n’exclut pas de rester au sein de l’organisation française, avec l’objectif d’aller chercher la ceinture. Il a également évoqué une revanche face à Anzor Baybatyrov, sans annoncer de décision ni de combat confirmé.</p>",
+      "<h2>Un parcours professionnel récent</h2>",
+      "<p>Passé professionnel en mai 2025, le Rennais a remporté ses trois premiers combats avant de perdre contre Baybatyrov en juin, à Lyon. Il s’est relancé le 24 octobre en battant Bilal Labid par décision unanime. Son bilan professionnel est de quatre victoires pour une défaite.</p>"
+    ],
+    "sources": [
+      {
+        "name": "ActuMMA",
+        "title": "Paul Dena annonce la fin de son contrat avec Hexagone MMA et évoque son avenir",
+        "url": "https://actumma.com/paul-dena-annonce-la-fin-de-son-contrat-avec-hexagone-mma-et-evoque-son-avenir/195901",
+        "publishedAt": "2026-12-16T06:21:45.000Z",
+        "retrievedAt": "2026-12-16T06:42:21.807Z",
+        "bodyHash": "2406c1a7bf064b5c8dfa4a4ec21e6853bacea14bdd0eb92e239a3b80405de36f"
+      }
+    ],
+    "editorialReview": {
+      "method": "source-grounded-draft-and-independent-review",
+      "verifiedAt": "2026-12-16T06:42:21.807Z"
+    },
+    "image": "/assets/editorial/paul-dena-arrive-au-terme-de-son-contrat-avec-hexagone-mma-et-etudie-plusieurs-options.webp",
+    "publicationBatchId": "2026-12-15T18:00:00.000Z",
+    "evidenceHashes": [
+      {
+        "sourceUrl": "https://actumma.com/paul-dena-annonce-la-fin-de-son-contrat-avec-hexagone-mma-et-evoque-son-avenir/195901",
+        "sha256": "6e8702600469f17eab67000638a597e709895bca9574d98b0886aaf7048120ab"
+      },
+      {
+        "sourceUrl": "https://actumma.com/paul-dena-annonce-la-fin-de-son-contrat-avec-hexagone-mma-et-evoque-son-avenir/195901",
+        "sha256": "15649cadac3cef53d8a5013b2be1a21e7fef8e5fffeeefe31dcaa493f9fa5e70"
+      },
+      {
+        "sourceUrl": "https://actumma.com/paul-dena-annonce-la-fin-de-son-contrat-avec-hexagone-mma-et-evoque-son-avenir/195901",
+        "sha256": "ca98e09a0b3db3d5d758f676f7502a8148b4d2a9e9c2f81cc9dd1e95a1b50bb8"
+      }
+    ]
+  },
+  {
+    "newsKey": "jourdain-font-combat-ufc-337",
+    "imageAlt": "Charles Jourdain",
+    "imageCaption": "Photographie publiée par MMA Fighting avec son article. Crédit : MMA Fighting.",
+    "imageCredit": "MMA Fighting",
+    "imageSource": {
+      "url": "https://platform.mmafighting.com/wp-content/uploads/sites/109/2026/12/gettyimages-2296145942.jpg?quality=90&strip=all&crop=0%2C1.518387190114%2C100%2C78.534031413613&w=1200",
+      "ogImageUrl": "https://platform.mmafighting.com/wp-content/uploads/sites/109/2026/12/gettyimages-2296145942.jpg?quality=90&strip=all&crop=0%2C1.518387190114%2C100%2C78.534031413613&w=1200",
+      "pageUrl": "https://mmafighting.com/ufc/526657/ufc-337-strickland-vs-imavov-2-adds-battle-of-bantamweight-veterans",
+      "publisher": "MMA Fighting",
+      "credit": "MMA Fighting",
+      "creditBasis": "source-publisher-only",
+      "sourceImageAlt": "Charles Jourdain",
+      "rightsStatus": "unverified",
+      "fetchedAt": "2026-12-16T06:43:05.284Z",
+      "originalWidth": 1200,
+      "originalHeight": 623
+    },
+    "imageWidth": 1200,
+    "imageHeight": 675,
+    "illustration": false,
+    "slug": "charles-jourdain-et-rob-font-s-affronteront-a-l-ufc-337",
+    "title": "Charles Jourdain et Rob Font s’affronteront à l’UFC 337",
+    "excerpt": "L’UFC a annoncé l’ajout de Charles Jourdain contre Rob Font à l’UFC 337, prévu le 20 février à Orlando. Les deux vétérans sortent de défaites.",
+    "category": "actualites",
+    "kicker": "UFC · Combat confirmé",
+    "date": "2026-12-16",
+    "publishedAt": "2026-12-16T06:42:21.807Z",
+    "verifiedAt": "2026-12-16T06:42:21.807Z",
+    "sourcePublishedAt": "2026-12-16T00:00:00.000Z",
+    "status": "published",
+    "author": "Rédaction PRISE MMA",
+    "readTime": "2 min",
+    "originalReporting": false,
+    "content": [
+      "<p class=\"lead\">Charles Jourdain et Rob Font se retrouveront dans la cage à l’UFC 337. Selon MMA Fighting, l’UFC a annoncé mardi que leur combat aurait lieu lors de l’événement du 20 février au Kia Center, à Orlando, en Floride. Les deux vétérans des poids coqs chercheront à relancer leur saison 2027 après des revers en 2026.</p>",
+      "<h2>Jourdain reste sur une défaite contre Marlon Vera</h2>",
+      "<p>Jourdain avait enchaîné trois victoires après être descendu des poids plumes chez les poids coqs. Cette série s’est arrêtée face à Marlon Vera, ancien prétendant au titre, à l’UFC 331 : Vera l’a arrêté par des frappes au troisième round. Son prochain combat à Orlando sera sa 19e apparition à l’UFC.</p>",
+      "<h2>Font veut mettre fin à deux revers consécutifs</h2>",
+      "<p>De son côté, Font abordera ce duel après deux défaites de suite. Le vétéran, longtemps en vue chez les poids coqs, n’a remporté que trois de ses neuf derniers combats. L’affrontement avec Jourdain représentera sa 22e apparition à l’UFC.</p>",
+      "<h2>Strickland et Imavov en tête d’affiche</h2>",
+      "<p>L’UFC 337 sera également marqué par le combat principal entre le champion des poids moyens Sean Strickland et Nassourdine Imavov. Strickland défendra son titre lors de cette revanche.</p>"
+    ],
+    "sources": [
+      {
+        "name": "MMA Fighting",
+        "title": "UFC 337: Strickland vs. Imavov 2 adds battle of bantamweight veterans",
+        "url": "https://mmafighting.com/ufc/526657/ufc-337-strickland-vs-imavov-2-adds-battle-of-bantamweight-veterans",
+        "publishedAt": "2026-12-16T00:00:00.000Z",
+        "retrievedAt": "2026-12-16T06:42:21.807Z",
+        "bodyHash": "d4c1d656fe93074de2ede58a29832f14c4b67101ca623d3ad2690cf086d53b00"
+      }
+    ],
+    "editorialReview": {
+      "method": "source-grounded-draft-and-independent-review",
+      "verifiedAt": "2026-12-16T06:42:21.807Z"
+    },
+    "image": "/assets/editorial/charles-jourdain-et-rob-font-s-affronteront-a-l-ufc-337.webp",
+    "publicationBatchId": "2026-12-15T18:00:00.000Z",
+    "evidenceHashes": [
+      {
+        "sourceUrl": "https://mmafighting.com/ufc/526657/ufc-337-strickland-vs-imavov-2-adds-battle-of-bantamweight-veterans",
+        "sha256": "8bf254dcebbe60522d282902d24da8ea28354407daf5f5fecc62628f850e1e5f"
+      },
+      {
+        "sourceUrl": "https://mmafighting.com/ufc/526657/ufc-337-strickland-vs-imavov-2-adds-battle-of-bantamweight-veterans",
+        "sha256": "d23819437b2434c6727fe6a40c2708f58dfc105f133f3c7f296e51afda454e81"
+      },
+      {
+        "sourceUrl": "https://mmafighting.com/ufc/526657/ufc-337-strickland-vs-imavov-2-adds-battle-of-bantamweight-veterans",
+        "sha256": "ab988e15715ce41a02f8b58a4dfe1face078f83b3c0209c188b858def2dd8360"
+      },
+      {
+        "sourceUrl": "https://mmafighting.com/ufc/526657/ufc-337-strickland-vs-imavov-2-adds-battle-of-bantamweight-veterans",
+        "sha256": "1486cb0a7c953954e8c034fdee3c47960d1b7989767404bd0bc4dccbcdf55d4b"
+      }
+    ]
+  },
+  {
+    "newsKey": "ufc-premier-evenement-kazakhstan-2027",
+    "imageAlt": "Shavkat Rakhmonov",
+    "imageCaption": "Photographie publiée par MMA Fighting avec son article. Crédit : MMA Fighting.",
+    "imageCredit": "MMA Fighting",
+    "imageSource": {
+      "url": "https://platform.mmafighting.com/wp-content/uploads/sites/109/2026/12/gettyimages-2188810754.jpg?quality=90&strip=all&crop=0%2C10.737738744787%2C100%2C78.524522510427&w=1200",
+      "ogImageUrl": "https://platform.mmafighting.com/wp-content/uploads/sites/109/2026/12/gettyimages-2188810754.jpg?quality=90&strip=all&crop=0%2C10.737738744787%2C100%2C78.524522510427&w=1200",
+      "pageUrl": "https://mmafighting.com/ufc/526495/ufc-kazakhstan-announced-for-2027",
+      "publisher": "MMA Fighting",
+      "credit": "MMA Fighting",
+      "creditBasis": "source-publisher-only",
+      "sourceImageAlt": "Shavkat Rakhmonov",
+      "rightsStatus": "unverified",
+      "fetchedAt": "2026-12-16T06:43:34.368Z",
+      "originalWidth": 1200,
+      "originalHeight": 623
+    },
+    "imageWidth": 1200,
+    "imageHeight": 675,
+    "illustration": false,
+    "slug": "l-ufc-annonce-son-premier-evenement-au-kazakhstan-pour-2027",
+    "title": "L’UFC annonce son premier événement au Kazakhstan pour 2027",
+    "excerpt": "L’UFC organisera son premier événement au Kazakhstan en 2027, à Almaty. La date et le lieu précis restent à déterminer.",
+    "category": "actualites",
+    "kicker": "UFC · Événement annoncé",
+    "date": "2026-12-16",
+    "publishedAt": "2026-12-16T06:42:21.807Z",
+    "verifiedAt": "2026-12-16T06:42:21.807Z",
+    "sourcePublishedAt": "2026-12-15T22:00:00.000Z",
+    "status": "published",
+    "author": "Rédaction PRISE MMA",
+    "readTime": "2 min",
+    "originalReporting": false,
+    "content": [
+      "<p class=\"lead\">L’UFC organisera son premier événement au Kazakhstan en 2027. La promotion a annoncé lundi que la soirée se tiendrait à Almaty, sans communiquer de date ni de lieu exact. MMA Fighting a rapporté cette annonce.</p>",
+      "<h2>Un accord pluriannuel avec Zuffa Boxing</h2>",
+      "<p>Selon un communiqué de presse, l’événement s’inscrit dans un accord pluriannuel qui concerne à la fois l’UFC et Zuffa Boxing. Aucun combat n’a encore été annoncé pour cette première carte, indique également MMA Fighting.</p>",
+      "<h2>Dana White met en avant la scène locale</h2>",
+      "<p>Dans le communiqué, le PDG de l’UFC Dana White souligne le développement des sports de combat au Kazakhstan et la présence d’athlètes talentueux en boxe comme en MMA. Il évoque aussi l’intérêt des supporters locaux pour les sports de combat. Ces propos sont rapportés par MMA Fighting.</p>",
+      "<h2>Aucun combat dévoilé pour l’instant</h2>",
+      "<p>Parmi les combattants kazakhstanais cités figurent Shavkat Rakhmonov, Asu Almabayev, Damir Ismagulov et Diyar Nurgozhay. La promotion n’a toutefois annoncé aucun affrontement pour l’événement d’Almaty, dont la date et le lieu précis restent à confirmer.</p>"
+    ],
+    "sources": [
+      {
+        "name": "MMA Fighting",
+        "title": "UFC Kazakhstan announced for 2027",
+        "url": "https://mmafighting.com/ufc/526495/ufc-kazakhstan-announced-for-2027",
+        "publishedAt": "2026-12-15T22:00:00.000Z",
+        "retrievedAt": "2026-12-16T06:42:21.807Z",
+        "bodyHash": "3cc747c81c5fbb9950948c330530ac5eaf7fdf083b2868deca19e5eac0bb0126"
+      }
+    ],
+    "editorialReview": {
+      "method": "source-grounded-draft-and-independent-review",
+      "verifiedAt": "2026-12-16T06:42:21.807Z"
+    },
+    "image": "/assets/editorial/l-ufc-annonce-son-premier-evenement-au-kazakhstan-pour-2027.webp",
+    "publicationBatchId": "2026-12-15T18:00:00.000Z",
+    "evidenceHashes": [
+      {
+        "sourceUrl": "https://mmafighting.com/ufc/526495/ufc-kazakhstan-announced-for-2027",
+        "sha256": "fe22e35e8ccda08be56cff99cfc7ee33bdd2f098871560de9120da8ceeaee6b7"
+      },
+      {
+        "sourceUrl": "https://mmafighting.com/ufc/526495/ufc-kazakhstan-announced-for-2027",
+        "sha256": "68333e255362befdb6c0e85846fd73f169adbc081d8dd355e55f74017d5a0918"
+      },
+      {
+        "sourceUrl": "https://mmafighting.com/ufc/526495/ufc-kazakhstan-announced-for-2027",
+        "sha256": "20f66d237ccd3259a41b161bc22fece03e8fba7a304f24b1d141ec650ef0a808"
+      }
+    ]
+  },
+  {
+    "newsKey": "usman-nurmagomedov-evoque-bonne-nouvelle",
+    "imageAlt": "Usman Nurmagomedov",
+    "imageCaption": "Photographie publiée par MMA Fighting avec son article. Crédit : MMA Fighting.",
+    "imageCredit": "MMA Fighting",
+    "imageSource": {
+      "url": "https://platform.mmafighting.com/wp-content/uploads/sites/109/2026/12/gettyimages-2259851604.jpg?quality=90&strip=all&crop=0%2C3.2117730242676%2C100%2C78.534031413613&w=1200",
+      "ogImageUrl": "https://platform.mmafighting.com/wp-content/uploads/sites/109/2026/12/gettyimages-2259851604.jpg?quality=90&strip=all&crop=0%2C3.2117730242676%2C100%2C78.534031413613&w=1200",
+      "pageUrl": "https://mmafighting.com/pfl/526637/usman-nurmagomedov-hints-at-upcoming-good-news",
+      "publisher": "MMA Fighting",
+      "credit": "MMA Fighting",
+      "creditBasis": "source-publisher-only",
+      "sourceImageAlt": "Usman Nurmagomedov",
+      "rightsStatus": "unverified",
+      "fetchedAt": "2026-12-16T06:44:45.849Z",
+      "originalWidth": 1200,
+      "originalHeight": 624
+    },
+    "imageWidth": 1200,
+    "imageHeight": 675,
+    "illustration": false,
+    "slug": "usman-nurmagomedov-evoque-une-bonne-nouvelle-sans-en-preciser-la-nature",
+    "title": "Usman Nurmagomedov évoque une « bonne nouvelle » sans en préciser la nature",
+    "excerpt": "Usman Nurmagomedov a publié un message sur Instagram, présenté comme une bonne nouvelle pour ceux qui l’apprécient, sans en dévoiler le contenu.",
+    "category": "actualites",
+    "kicker": "MMA · Déclaration",
+    "date": "2026-12-16",
+    "publishedAt": "2026-12-16T06:42:21.807Z",
+    "verifiedAt": "2026-12-16T06:42:21.807Z",
+    "sourcePublishedAt": "2026-12-15T19:00:00.000Z",
+    "status": "published",
+    "author": "Rédaction PRISE MMA",
+    "readTime": "2 min",
+    "originalReporting": false,
+    "content": [
+      "<p class=\"lead\">Usman Nurmagomedov a laissé entrevoir une prochaine étape sans en révéler la teneur. MMA Fighting rapporte que l’ancien champion de la PFL a publié mardi un message dans une story Instagram, où il présente ce qui vient comme une bonne nouvelle pour ceux qui l’aiment, mais comme une mauvaise pour ceux qui ne l’apprécient pas.</p>",
+      "<h2>Un message sans précision</h2>",
+      "<p>Dans ce message, Nurmagomedov ajoute qu’il n’a jamais cherché à plaire à ses détracteurs. Il ne donne cependant aucun indice concret sur la nature de la nouvelle. MMA Fighting précise qu’il n’a apporté aucune clarification après cette publication.</p>",
+      "<h2>Un agent libre évoqué à l’UFC</h2>",
+      "<p>Nurmagomedov est agent libre depuis la fin de son contrat avec la PFL, en juillet. Selon MMA Fighting, son nom a souvent été évoqué comme une cible possible de l’UFC. Sa prise de parole ne confirme toutefois ni négociation, ni signature, ni destination pour la suite.</p>",
+      "<h2>Un contexte sportif récent</h2>",
+      "<p>Cette déclaration intervient après une saison 2026 réussie, rappelle le média. Nurmagomedov avait défendu à deux reprises son titre des poids légers de la PFL, en terminant Alfie Davis puis Archie Colgan. Son message ne précise pas si la nouvelle concerne sa carrière sportive.</p>"
+    ],
+    "sources": [
+      {
+        "name": "MMA Fighting",
+        "title": "Usman Nurmagomedov hints at upcoming ‘good news’",
+        "url": "https://mmafighting.com/pfl/526637/usman-nurmagomedov-hints-at-upcoming-good-news",
+        "publishedAt": "2026-12-15T19:00:00.000Z",
+        "retrievedAt": "2026-12-16T06:42:21.807Z",
+        "bodyHash": "1648857d2a9ef361a10708669c8dfe61fbb5d12166a249c9eedcafee4f31921b"
+      }
+    ],
+    "editorialReview": {
+      "method": "source-grounded-draft-and-independent-review",
+      "verifiedAt": "2026-12-16T06:42:21.807Z"
+    },
+    "image": "/assets/editorial/usman-nurmagomedov-evoque-une-bonne-nouvelle-sans-en-preciser-la-nature.webp",
+    "publicationBatchId": "2026-12-15T18:00:00.000Z",
+    "evidenceHashes": [
+      {
+        "sourceUrl": "https://mmafighting.com/pfl/526637/usman-nurmagomedov-hints-at-upcoming-good-news",
+        "sha256": "d88ad24880ee3ebd1fdf3095a8105c3cc67b16ab2cb78227e80a07a8ed006d9e"
+      },
+      {
+        "sourceUrl": "https://mmafighting.com/pfl/526637/usman-nurmagomedov-hints-at-upcoming-good-news",
+        "sha256": "16dcfb4f7b0cdcb8ddb62033858eb5ab51ced465f3a73498998056dc66f07fba"
+      },
+      {
+        "sourceUrl": "https://mmafighting.com/pfl/526637/usman-nurmagomedov-hints-at-upcoming-good-news",
+        "sha256": "453bfda1a04eddf2b254a5900c8501c252dfacce7c1b440bd21ff4a605c0ac0f"
+      }
+    ]
+  },
+  {
+    "newsKey": "manon-fiorot-wang-cong-ufc-cleveland",
+    "imageAlt": "Manon Fiorot",
+    "imageCaption": "Photographie publiée par MMA Fighting avec son article. Crédit : MMA Fighting.",
+    "imageCredit": "MMA Fighting",
+    "imageSource": {
+      "url": "https://platform.mmafighting.com/wp-content/uploads/sites/109/2026/12/gettyimages-2242321395.jpg?quality=90&strip=all&crop=0%2C21.465968586387%2C100%2C78.534031413613&w=1200",
+      "ogImageUrl": "https://platform.mmafighting.com/wp-content/uploads/sites/109/2026/12/gettyimages-2242321395.jpg?quality=90&strip=all&crop=0%2C21.465968586387%2C100%2C78.534031413613&w=1200",
+      "pageUrl": "https://mmafighting.com/ufc/526604/manon-fiorot-vs-wang-cong-added-to-ufc-cleveland",
+      "publisher": "MMA Fighting",
+      "credit": "MMA Fighting",
+      "creditBasis": "source-publisher-only",
+      "sourceImageAlt": "Manon Fiorot",
+      "rightsStatus": "unverified",
+      "fetchedAt": "2026-12-16T06:45:17.430Z",
+      "originalWidth": 1200,
+      "originalHeight": 624
+    },
+    "imageWidth": 1200,
+    "imageHeight": 675,
+    "illustration": false,
+    "slug": "manon-fiorot-et-wang-cong-ajoutees-a-l-ufc-cleveland",
+    "title": "Manon Fiorot et Wang Cong ajoutées à l’UFC Cleveland",
+    "excerpt": "Manon Fiorot et Wang Cong s’affronteront à l’UFC Cleveland, après l’annonce officielle de leur combat par l’organisation.",
+    "category": "actualites",
+    "kicker": "UFC · Combat confirmé",
+    "date": "2026-12-16",
+    "publishedAt": "2026-12-16T06:42:21.807Z",
+    "verifiedAt": "2026-12-16T06:42:21.807Z",
+    "sourcePublishedAt": "2026-12-15T18:00:00.000Z",
+    "status": "published",
+    "author": "Rédaction PRISE MMA",
+    "readTime": "2 min",
+    "originalReporting": false,
+    "content": [
+      "<p class=\"lead\">Manon Fiorot et Wang Cong se retrouveront à l’UFC Cleveland dans un combat des poids mouches. Selon MMA Fighting, l’UFC a annoncé cette affiche, prévue le 13 février à la Rocket Arena.</p>",
+      "<h2>Les deux combattantes dans les classements</h2>",
+      "<p>Fiorot présente un bilan de 13-3, contre 10-2 pour Wang. Dans les classements mondiaux de MMA Fighting, elles occupent respectivement les 4e et 15e places chez les poids mouches. Fiorot figure aussi au 8e rang du classement livre pour livre du média.</p>",
+      "<h2>Le parcours récent de Manon Fiorot</h2>",
+      "<p>Après sept victoires consécutives pour commencer sa carrière à l’UFC, Fiorot a obtenu une chance de disputer la ceinture des poids mouches face à Valentina Shevchenko à l’UFC 315, en mai 2025. Shevchenko l’a battue à la décision unanime. La Française a ensuite rebondi avec un KO en 74 secondes contre Jasmine Jasudavicius, avant de s’incliner face à l’ancienne championne Alexa Grasso lors de sa sortie la plus récente, en septembre.</p>",
+      "<h2>Wang Cong veut également rebondir</h2>",
+      "<p>Wang sort elle aussi d’une défaite face à une adversaire de premier plan. Elle a été en tête d’affiche de l’UFC 332 en octobre, face à Natalia Silva, pour le titre vacant des poids mouches, après que Shevchenko a abandonné la ceinture en raison de son inactivité. Silva a battu Wang et mis fin à sa série de quatre victoires consécutives en remportant le titre.</p>"
+    ],
+    "sources": [
+      {
+        "name": "MMA Fighting",
+        "title": "Manon Fiorot vs. Wang Cong added to UFC Cleveland",
+        "url": "https://mmafighting.com/ufc/526604/manon-fiorot-vs-wang-cong-added-to-ufc-cleveland",
+        "publishedAt": "2026-12-15T18:00:00.000Z",
+        "retrievedAt": "2026-12-16T06:42:21.807Z",
+        "bodyHash": "f7f1bcc5c854cc9eec2a56dad497611b4db278bb077f7d52fe98733f9e0697bb"
+      }
+    ],
+    "editorialReview": {
+      "method": "source-grounded-draft-and-independent-review",
+      "verifiedAt": "2026-12-16T06:42:21.807Z"
+    },
+    "image": "/assets/editorial/manon-fiorot-et-wang-cong-ajoutees-a-l-ufc-cleveland.webp",
+    "publicationBatchId": "2026-12-15T18:00:00.000Z",
+    "evidenceHashes": [
+      {
+        "sourceUrl": "https://mmafighting.com/ufc/526604/manon-fiorot-vs-wang-cong-added-to-ufc-cleveland",
+        "sha256": "9ce3c197848cc284b8d2dd2d5802af325deeb42c37ce90df9f69531c73806608"
+      },
+      {
+        "sourceUrl": "https://mmafighting.com/ufc/526604/manon-fiorot-vs-wang-cong-added-to-ufc-cleveland",
+        "sha256": "478305f02d4c9717ae75d860a361853b4f152201a267e1932b06769be5d3cd2c"
+      },
+      {
+        "sourceUrl": "https://mmafighting.com/ufc/526604/manon-fiorot-vs-wang-cong-added-to-ufc-cleveland",
+        "sha256": "b7d900090f988282d6d6a1f45ca017ed701f6a3cffb6bc73252cfc3a8cc96e7c"
+      }
+    ]
+  },
+  {
     "newsKey": "ufc-335-resultats-carte-preliminaire",
     "imageAlt": "Pesée cérémonielle de l’UFC 335 : Oliveira contre Lopes.",
     "imageCaption": "Photographie publiée par MMA Fighting avec son article. Crédit : MMA Fighting.",
