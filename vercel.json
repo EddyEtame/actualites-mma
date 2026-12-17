@@ -6,22 +6,22 @@
   "redirects": [
     {
       "source": "/offre-noel",
-      "destination": "https://boutique.boxingcenter.fr/offre-noel?utm_source=actu-mma.com&utm_medium=redirect&utm_campaign=noel-2026",
+      "destination": "https://boutique.boxingcenter.fr/abonnements",
       "statusCode": 302
     },
     {
       "source": "/offre-noel/",
-      "destination": "https://boutique.boxingcenter.fr/offre-noel?utm_source=actu-mma.com&utm_medium=redirect&utm_campaign=noel-2026",
+      "destination": "https://boutique.boxingcenter.fr/abonnements",
       "statusCode": 302
     },
     {
       "source": "/noel",
-      "destination": "https://boutique.boxingcenter.fr/offre-noel?utm_source=actu-mma.com&utm_medium=redirect&utm_campaign=noel-2026",
+      "destination": "https://boutique.boxingcenter.fr/abonnements",
       "statusCode": 302
     },
     {
       "source": "/noel/",
-      "destination": "https://boutique.boxingcenter.fr/offre-noel?utm_source=actu-mma.com&utm_medium=redirect&utm_campaign=noel-2026",
+      "destination": "https://boutique.boxingcenter.fr/abonnements",
       "statusCode": 302
     },
     {
