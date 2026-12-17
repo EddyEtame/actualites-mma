@@ -18,10 +18,11 @@ html[data-noel-fini] .nv, html[data-noel-fini] .nv-talon { display: none !import
 .nv-talon { --w: 184px; --sw: 0px; position: fixed; z-index: 8994; right: 20px; bottom: 90px; width: calc(var(--w) + var(--sw)); height: calc(var(--w) * .25);
   padding: 0; border: 0; border-radius: 10px; cursor: pointer; background: #0a1020; color: #fff; text-align: left;
   box-shadow: 0 0 0 1px rgba(242,178,74,.85), 0 12px 30px rgba(0,0,0,.45), 0 0 46px rgba(242,178,74,.32);
-  opacity: 0; transform: translateY(12px) scale(.9); pointer-events: none;
-  transition: opacity .45s cubic-bezier(.2,.8,.3,1), transform .45s cubic-bezier(.2,.8,.3,1), box-shadow .3s; }
-.nv-talon.is-in { opacity: 1; transform: none; pointer-events: auto; }
-.nv-talon.nv-talon--cache, .nv-talon.nv-talon--grandit { opacity: 0 !important; transform: scale(.92) !important; pointer-events: none !important; }
+  opacity: 0; transform: translateY(12px) scale(.9); pointer-events: none; visibility: hidden;
+  transition: opacity .45s cubic-bezier(.2,.8,.3,1), transform .45s cubic-bezier(.2,.8,.3,1), box-shadow .3s, visibility 0s .45s; }
+/* caché, il sort aussi de l'ordre du clavier : la touche Tab ne tombe jamais sur un bouton invisible */
+.nv-talon.is-in { opacity: 1; transform: none; pointer-events: auto; visibility: visible; transition-delay: 0s; }
+.nv-talon.nv-talon--cache, .nv-talon.nv-talon--grandit { opacity: 0 !important; transform: scale(.92) !important; pointer-events: none !important; visibility: hidden !important; }
 .nv-talon:hover { transform: translateY(-3px); box-shadow: 0 0 0 1.5px rgba(255,226,160,.95), 0 16px 36px rgba(0,0,0,.5), 0 0 70px rgba(242,178,74,.45); }
 .nv-talon:focus-visible { outline: 3px solid #f2b24a; outline-offset: 3px; }
 .nv-talon__affiche { position: absolute; left: 0; top: 0; bottom: 0; width: var(--w); overflow: hidden; border-radius: inherit; }
@@ -50,7 +51,10 @@ html[data-noel-fini] .nv, html[data-noel-fini] .nv-talon { display: none !import
 @keyframes nvReflet { to { transform: translateX(130%); } }
 
 /* ---------------- la vitrine : l'affiche entière ---------------- */
-.nv { position: fixed; z-index: 8995; right: 20px; bottom: 90px; width: min(330px, 74vw); aspect-ratio: 4 / 5; display: grid;
+/* la largeur suit aussi la hauteur libre au-dessus de l'ancre (--nv-bas, posé par le script) : sur un
+   téléphone couché, l'affiche ne sort plus par le haut de l'écran */
+.nv { position: fixed; z-index: 8995; right: 20px; bottom: 90px; aspect-ratio: 4 / 5; display: grid;
+  width: min(330px, 74vw, calc((100vh - var(--nv-bas, 90px) - 16px) * .8)); width: min(330px, 74vw, calc((100dvh - var(--nv-bas, 90px) - 16px) * .8));
   border-radius: 18px; overflow: hidden; isolation: isolate; background: #0a1020; color: #fff;
   box-shadow: 0 0 0 1px rgba(242,178,74,.7), 0 30px 80px rgba(0,0,0,.6), 0 0 110px rgba(242,178,74,.28);
   transform-origin: 100% 100%; transform: scale(.52, .14); opacity: 0; visibility: hidden; pointer-events: none;
@@ -102,15 +106,17 @@ html[data-noel-fini] .nv, html[data-noel-fini] .nv-talon { display: none !import
   50% { box-shadow: 0 0 0 1.5px rgba(255,226,160,.95), 0 30px 80px rgba(0,0,0,.6), 0 0 140px rgba(242,178,74,.42); } }
 @media (max-width: 600px) {
   .nv-talon { --w: 156px; border-radius: 8px; }
-  .nv { width: min(258px, 68vw); border-radius: 14px; }
+  .nv { width: min(258px, 68vw, calc((100vh - var(--nv-bas, 90px) - 16px) * .8)); width: min(258px, 68vw, calc((100dvh - var(--nv-bas, 90px) - 16px) * .8)); border-radius: 14px; }
   .nv__j { font-size: .6rem; }
 }
 @media (prefers-reduced-motion: reduce) {
   .nv, .nv.is-ouverte { transition: opacity .25s, visibility 0s; transform: none; }
-  .nv-talon { transition: opacity .25s; transform: none; }
+  .nv-talon { transition: opacity .25s, visibility 0s .25s; transform: none; }
 }
 /* l'ancre à gauche : la vitrine naît du coin gauche */
 .nv.nv--gauche { transform-origin: 0 100%; }
 .nv--gauche .nv__x { justify-self: end; }
 /* le crochet du site (la roue, le gant) s'efface le temps que la vitrine est ouverte */
 .nv-ancre--grandit { opacity: 0 !important; pointer-events: none !important; transition: opacity .25s !important; }
+/* à l'impression, ni talon ni affiche sur chaque page */
+@media print { .nv, .nv-talon { display: none !important; } }

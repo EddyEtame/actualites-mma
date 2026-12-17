@@ -166,6 +166,7 @@
         if (gauche) { e.style.left = cote + "px"; e.style.right = "auto"; } else { e.style.right = cote + "px"; e.style.left = "auto"; }
         e.style.bottom = bas;
       });
+      v.style.setProperty("--nv-bas", bas);
     };
     /* le talon et la vitrine se posent au-dessus de l'ancre (même bord), recalculé à chaque taille */
     var placer = function () {
