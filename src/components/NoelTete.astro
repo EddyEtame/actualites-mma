@@ -5,7 +5,7 @@ import { NOEL_FIN, noelActif } from '../data/noel.mjs';
 import '../styles/noel.css';
 const actif = noelActif();
 ---
-{actif && (
+{actif && (<>
   <script is:inline define:vars={{ FIN: NOEL_FIN }}>
     (function () {
       var d = document.documentElement;
@@ -23,6 +23,13 @@ const actif = noelActif();
         var c = n <= 0 ? 'dernier jour' : 'J-' + n;
         [].forEach.call(document.querySelectorAll('[data-noel-jours]'), function (el) { el.textContent = c; });
       });
+      /* le crochet des affiches (Eddy, 17/12 : « add the hook to […] the blogs ») : posé sur le bouton
+         rouge de retour en haut (il apparaît avec lui), il grandit en affiche de la campagne, six mois
+         puis trois ; comme tout ce que le média montre de l'offre, il est marqué « Annonce » */
+      window.NOEL_VITRINE = { fin: FIN, source: 'actu-mma.com', images: '/noel/vitrine/',
+        ancre: '.back-to-top', cache: 'body.menu-open', classe: 'nv--pm', etiquette: 'Annonce' };
+      var l = document.createElement('link'); l.rel = 'stylesheet'; l.href = '/noel/noel-vitrine.css?v=2'; document.head.appendChild(l);
     })();
   </script>
-)}
+  <script is:inline src="/noel/noel-vitrine.js?v=2" defer></script>
+</>)}

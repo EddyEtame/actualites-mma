@@ -39,3 +39,24 @@ html[data-noel-fini] .pm-noel, html[data-noel-clos] .pm-depeche { display: none 
 .pm-encart--compact .pm-encart__texte { font-size: .85rem; }
 .pm-noel-pied { max-width: 1240px; margin: 0 auto 2.5rem; padding: 0 clamp(16px, 4vw, 40px); }
 .pm-noel-pied:empty { display: none; }
+
+/* ------------- le crochet des affiches : l'annonce posée sur le bouton « haut de page » -------------
+   Le média marque cette offre « Annonce » partout : le talon et l'affiche aussi (une publicité se
+   reconnaît comme telle). Le talon monte sur le bouton rouge de retour en haut et apparaît avec lui,
+   à angles vifs, le filet rouge des encarts d'article à sa gauche ; l'affiche en naît, même coin. */
+.nv-talon.nv--pm { border-radius: 2px; background: #0B0D14;
+  box-shadow: 0 0 0 1px rgba(244, 241, 234, .18), 0 14px 32px rgba(0, 0, 0, .5), 0 0 40px rgba(242, 178, 74, .26); }
+.nv-talon.nv--pm:hover { box-shadow: 0 0 0 1px rgba(244, 241, 234, .4), 0 18px 38px rgba(0, 0, 0, .55), 0 0 60px rgba(242, 178, 74, .4); }
+.nv-talon.nv--pm::before, .nv.nv--pm::before { content: ""; position: absolute; z-index: 4; left: 0; top: 0; bottom: 0; width: 3px; background: var(--red, #D4220A); pointer-events: none; }
+.nv.nv--pm::before { width: 4px; }
+.nv--pm .nv-k { font: 700 9.5px/1 var(--mono, monospace); letter-spacing: .14em; color: #fff; background: var(--red, #D4220A); padding: 4px 6px 3px; }
+.nv--pm .nv-talon__k { left: 10px; }
+.nv.nv--pm { border-radius: 4px; box-shadow: 0 0 0 1px rgba(244, 241, 234, .2), 0 30px 80px rgba(0, 0, 0, .6), 0 0 110px rgba(242, 178, 74, .26); }
+.nv--pm .nv__k { left: 14px; top: 14px; }
+.nv--pm .nv__j { font-family: var(--mono, monospace); background: var(--red, #D4220A); border-radius: 0; box-shadow: 0 6px 16px rgba(212, 34, 10, .45); }
+.nv--pm .nv__x { border-radius: 0; }
+@media (prefers-reduced-motion: no-preference) { .nv.nv--pm.is-ouverte { animation-name: pmRespire; } }
+@keyframes pmRespire {
+  0%, 100% { box-shadow: 0 0 0 1px rgba(244, 241, 234, .2), 0 30px 80px rgba(0, 0, 0, .6), 0 0 90px rgba(242, 178, 74, .2); }
+  50% { box-shadow: 0 0 0 1px rgba(244, 241, 234, .45), 0 30px 80px rgba(0, 0, 0, .6), 0 0 140px rgba(242, 178, 74, .4); }
+}

@@ -1,0 +1,116 @@
+/* =====================================================================
+   NOËL 2026 — LA VITRINE DES DEUX AFFICHES (noel-vitrine.js, v2)
+   Le talon (le bloc du prix de l'affiche, découpé net) au-dessus du bouton
+   de l'assistant ; la vitrine (l'affiche entière) qui en naît, même coin.
+   Tout ce qui vit jusqu'au 31 porte [data-noel-seul]. L'habillage propre à
+   un site (classe, souche, étiquette) vit dans la feuille de ce site.
+   ===================================================================== */
+html[data-noel-fini] .nv, html[data-noel-fini] .nv-talon { display: none !important; }
+/* le témoin que la feuille est là : le script attend de le lire avant de poser quoi que ce soit */
+:root { --nv-pret: 1; }
+
+/* ---------------- le talon : le bloc du prix de l'affiche ----------------
+   L'affiche fait 4 × 5 ; le bloc du prix (« 6 MOIS 149 € 250 € » et « 101 €
+   économisés ») occupe 6–96 % de sa largeur et 66–84 % de sa hauteur (mesuré
+   sur les deux affiches : la ligne « badge + frais » commence à 85,8 %, on
+   s'arrête avant elle au lieu de la couper en deux).
+   --w : la largeur du bloc découpé ; --sw : la souche à sa droite (0 sans souche). */
+.nv-talon { --w: 184px; --sw: 0px; position: fixed; z-index: 8994; right: 20px; bottom: 90px; width: calc(var(--w) + var(--sw)); height: calc(var(--w) * .25);
+  padding: 0; border: 0; border-radius: 10px; cursor: pointer; background: #0a1020; color: #fff; text-align: left;
+  box-shadow: 0 0 0 1px rgba(242,178,74,.85), 0 12px 30px rgba(0,0,0,.45), 0 0 46px rgba(242,178,74,.32);
+  opacity: 0; transform: translateY(12px) scale(.9); pointer-events: none;
+  transition: opacity .45s cubic-bezier(.2,.8,.3,1), transform .45s cubic-bezier(.2,.8,.3,1), box-shadow .3s; }
+.nv-talon.is-in { opacity: 1; transform: none; pointer-events: auto; }
+.nv-talon.nv-talon--cache, .nv-talon.nv-talon--grandit { opacity: 0 !important; transform: scale(.92) !important; pointer-events: none !important; }
+.nv-talon:hover { transform: translateY(-3px); box-shadow: 0 0 0 1.5px rgba(255,226,160,.95), 0 16px 36px rgba(0,0,0,.5), 0 0 70px rgba(242,178,74,.45); }
+.nv-talon:focus-visible { outline: 3px solid #f2b24a; outline-offset: 3px; }
+.nv-talon__affiche { position: absolute; left: 0; top: 0; bottom: 0; width: var(--w); overflow: hidden; border-radius: inherit; }
+.nv-talon--souche .nv-talon__affiche { border-top-right-radius: 0; border-bottom-right-radius: 0; }
+.nv-talon__v { position: absolute; inset: 0; opacity: 0; transition: opacity .7s; }
+.nv-talon__v.is-la { opacity: 1; }
+.nv-talon__v img { position: absolute; max-width: none; width: calc(var(--w) / .9); height: auto;
+  left: calc(var(--w) / .9 * -.06); top: calc(var(--w) / .9 * 1.25 * -.66); }
+.nv-talon__reflet { position: absolute; inset: 0; pointer-events: none; transform: translateX(-130%);
+  background: linear-gradient(105deg, transparent 35%, rgba(255,240,200,.65) 50%, transparent 65%); mix-blend-mode: screen; }
+/* la souche (Blagnac : le vol) : à droite du bloc, son texte tourne quand l'offre change */
+.nv-talon--souche { --sw: 58px; }
+.nv-talon__souche { position: absolute; right: 0; top: 0; bottom: 0; width: var(--sw); display: grid; align-content: center; justify-items: center; gap: 3px;
+  border-left: 1px dashed rgba(255,255,255,.35); border-top-right-radius: inherit; border-bottom-right-radius: inherit; background: #151d33; color: #f2b24a; }
+.nv-talon__souche small { font: 700 8px/1 system-ui, sans-serif; letter-spacing: .16em; text-transform: uppercase; color: rgba(255,255,255,.6); }
+.nv-talon__souche b { font: 800 13px/1 ui-monospace, "SFMono-Regular", Menlo, Consolas, monospace; letter-spacing: .02em; white-space: pre; font-variant-numeric: tabular-nums; }
+/* le mot posé sur le talon et dans la vitrine (« Annonce » sur un média) */
+.nv-k { display: inline-block; font: 700 9.5px/1 ui-monospace, "SFMono-Regular", Menlo, Consolas, monospace; letter-spacing: .14em; text-transform: uppercase;
+  color: #fff; background: #e8001c; padding: 4px 6px 3px; pointer-events: none; }
+.nv-talon__k { position: absolute; z-index: 2; left: 8px; top: 0; transform: translateY(-58%); }
+@media (prefers-reduced-motion: no-preference) {
+  .nv-talon.nv-talon--respire { animation: nvRespireTalon 1.4s cubic-bezier(.3,.7,.3,1); }
+  .nv-talon.nv-talon--respire .nv-talon__reflet { animation: nvReflet 1.2s .1s cubic-bezier(.3,.6,.3,1); }
+}
+@keyframes nvRespireTalon { 0%, 100% { scale: 1; } 35% { scale: 1.07; } }
+@keyframes nvReflet { to { transform: translateX(130%); } }
+
+/* ---------------- la vitrine : l'affiche entière ---------------- */
+.nv { position: fixed; z-index: 8995; right: 20px; bottom: 90px; width: min(330px, 74vw); aspect-ratio: 4 / 5; display: grid;
+  border-radius: 18px; overflow: hidden; isolation: isolate; background: #0a1020; color: #fff;
+  box-shadow: 0 0 0 1px rgba(242,178,74,.7), 0 30px 80px rgba(0,0,0,.6), 0 0 110px rgba(242,178,74,.28);
+  transform-origin: 100% 100%; transform: scale(.52, .14); opacity: 0; visibility: hidden; pointer-events: none;
+  transition: transform .55s cubic-bezier(.55,0,.6,.2), opacity .35s .1s, visibility 0s .6s; }
+.nv.is-ouverte { transform: none; opacity: 1; visibility: visible; pointer-events: auto;
+  transition: transform .7s cubic-bezier(.18,1.3,.3,1), opacity .25s, visibility 0s; }
+.nv__tete { grid-area: 1 / 1; align-self: start; z-index: 3; display: grid; padding: 4px 3.4rem 0 .55rem; pointer-events: none; }
+.nv__barre { display: flex; gap: 4px; }
+.nv__barre i { flex: 1; height: 2px; border-radius: 2px; background: rgba(255,255,255,.35); overflow: hidden; }
+.nv__barre b { display: block; height: 100%; width: 100%; background: #f2b24a; transform: scaleX(0); transform-origin: 0 50%; }
+.nv__barre i.is-fait b { transform: none; }
+.nv.is-ouverte .nv__barre i.is-cours b { animation: nvBarre var(--nv-duree, 4300ms) linear forwards; }
+.nv__barre i.is-pause b { animation-play-state: paused !important; }
+@keyframes nvBarre { to { transform: none; } }
+.nv__j { position: absolute; left: 3.5%; bottom: 3.2%; z-index: 3; font: 700 .68rem/1 ui-monospace, "SFMono-Regular", Menlo, Consolas, monospace; letter-spacing: .1em; color: #fff;
+  background: #e8001c; padding: .34rem .5rem; border-radius: 3px; transform: rotate(-8deg); box-shadow: 0 6px 16px rgba(232,0,28,.45); pointer-events: none; }
+.nv__k { position: absolute; z-index: 3; left: 10px; top: 12px; }
+.nv__x { grid-area: 1 / 1; justify-self: end; align-self: start; z-index: 4; width: 44px; height: 44px; margin: .2rem .2rem 0 0; padding: 0; border: 0;
+  display: grid; place-items: center; border-radius: 50%; color: #fff; background: rgba(5,9,20,.5); font-size: .85rem; cursor: pointer; }
+.nv__x:hover { background: rgba(5,9,20,.85); }
+.nv__x:focus-visible { outline: 2px solid #f2b24a; outline-offset: -3px; }
+.nv__o { grid-area: 1 / 1; position: relative; display: block; color: inherit; text-decoration: none; opacity: 0; pointer-events: none;
+  transform: perspective(900px) rotateX(var(--rx, 0deg)) rotateY(var(--ry, 0deg)); transition: opacity .6s, transform .25s ease-out; }
+.nv__o.is-la { opacity: 1; pointer-events: auto; z-index: 1; }
+.nv__o:focus-visible { outline: 3px solid #f2b24a; outline-offset: -3px; }
+.nv__img { position: absolute; inset: 0; overflow: hidden; }
+.nv__img img { width: 100%; height: 100%; object-fit: cover; display: block; }
+/* la feuille d'or qui passe sur l'affiche */
+.nv__img::after { content: ""; position: absolute; inset: -20% -60%; transform: translateX(-70%) rotate(8deg); opacity: 0; mix-blend-mode: screen;
+  background: linear-gradient(100deg, transparent 38%, rgba(255,226,160,.36) 47%, rgba(255,255,255,.5) 50%, rgba(255,226,160,.36) 53%, transparent 62%); }
+/* le reflet qui suit le pointeur */
+.nv__lueur { position: absolute; inset: 0; z-index: 1; pointer-events: none; opacity: 0; transition: opacity .3s; mix-blend-mode: screen;
+  background: radial-gradient(circle at var(--lx, 50%) var(--ly, 30%), rgba(255,238,196,.32), transparent 46%); }
+.nv:hover .nv__lueur { opacity: 1; }
+/* l'éclat sur le bloc du prix quand l'offre arrive */
+.nv__o::after { content: ""; position: absolute; left: 4%; right: 4%; top: 65%; height: 22%; z-index: 1; pointer-events: none; opacity: 0; mix-blend-mode: screen;
+  background: radial-gradient(60% 70% at 50% 50%, rgba(255,240,200,.7), rgba(242,178,74,.25) 45%, transparent 72%); }
+@media (prefers-reduced-motion: no-preference) {
+  .nv__o.joue .nv__img img { animation: nvKen var(--nv-duree, 4300ms) cubic-bezier(.2,.7,.3,1) both; }
+  .nv__o.joue .nv__img::after { animation: nvFeuille 1.3s .25s cubic-bezier(.3,.6,.3,1) both, nvFeuille2 1.3s 2.6s cubic-bezier(.3,.6,.3,1) both; }
+  .nv__o.joue::after { animation: nvEclat .9s .1s ease-out both; }
+  .nv.is-ouverte { animation: nvRespire 2.6s ease-in-out .7s infinite; }
+}
+@keyframes nvKen { from { transform: scale(1.035); } to { transform: none; } }
+@keyframes nvFeuille { 0% { opacity: 0; transform: translateX(-70%) rotate(8deg); } 25% { opacity: 1; } 100% { opacity: 0; transform: translateX(70%) rotate(8deg); } }
+@keyframes nvFeuille2 { 0% { opacity: 0; transform: translateX(-70%) rotate(8deg); } 25% { opacity: .8; } 100% { opacity: 0; transform: translateX(70%) rotate(8deg); } }
+@keyframes nvEclat { 0% { opacity: 0; transform: scaleX(.6); } 30% { opacity: 1; } 100% { opacity: 0; transform: scaleX(1.15); } }
+@keyframes nvRespire { 0%, 100% { box-shadow: 0 0 0 1px rgba(242,178,74,.7), 0 30px 80px rgba(0,0,0,.6), 0 0 90px rgba(242,178,74,.22); }
+  50% { box-shadow: 0 0 0 1.5px rgba(255,226,160,.95), 0 30px 80px rgba(0,0,0,.6), 0 0 140px rgba(242,178,74,.42); } }
+@media (max-width: 600px) {
+  .nv-talon { --w: 156px; border-radius: 8px; }
+  .nv { width: min(258px, 68vw); border-radius: 14px; }
+  .nv__j { font-size: .6rem; }
+}
+@media (prefers-reduced-motion: reduce) {
+  .nv, .nv.is-ouverte { transition: opacity .25s, visibility 0s; transform: none; }
+  .nv-talon { transition: opacity .25s; transform: none; }
+}
+/* l'ancre à gauche : la vitrine naît du coin gauche */
+.nv.nv--gauche { transform-origin: 0 100%; }
+.nv--gauche .nv__x { justify-self: end; }
+/* le crochet du site (la roue, le gant) s'efface le temps que la vitrine est ouverte */
+.nv-ancre--grandit { opacity: 0 !important; pointer-events: none !important; transition: opacity .25s !important; }
