@@ -1,5 +1,445 @@
 [
   {
+    "newsKey": "tommy-mcmillen-sachets-substance-presumee-cocaine",
+    "imageAlt": "Tommy McMillen",
+    "imageCaption": "Photographie publiée par MMA Fighting avec son article. Crédit : MMA Fighting.",
+    "imageCredit": "MMA Fighting",
+    "imageSource": {
+      "url": "https://platform.mmafighting.com/wp-content/uploads/sites/109/2026/12/gettyimages-2294954113.jpg?quality=90&strip=all&crop=0%2C3.3429790542811%2C100%2C78.544111510059&w=1200",
+      "ogImageUrl": "https://platform.mmafighting.com/wp-content/uploads/sites/109/2026/12/gettyimages-2294954113.jpg?quality=90&strip=all&crop=0%2C3.3429790542811%2C100%2C78.544111510059&w=1200",
+      "pageUrl": "https://mmafighting.com/ufc/526871/report-police-think-tommy-mcmillen-had-2-baggies-of-suspected-cocaine-on-him-at-time-of-overdose",
+      "publisher": "MMA Fighting",
+      "credit": "MMA Fighting",
+      "creditBasis": "source-publisher-only",
+      "sourceImageAlt": "Tommy McMillen",
+      "rightsStatus": "unverified",
+      "fetchedAt": "2026-12-18T20:51:28.071Z",
+      "originalWidth": 1200,
+      "originalHeight": 623
+    },
+    "imageWidth": 1200,
+    "imageHeight": 675,
+    "illustration": false,
+    "slug": "tommy-mcmillen-un-rapport-evoque-deux-sachets-de-cocaine-presumee",
+    "title": "Tommy McMillen : un rapport évoque deux sachets de cocaïne présumée",
+    "excerpt": "MMA Fighting rapporte que la police aurait trouvé deux sachets d’une substance présumée être de la cocaïne sur Tommy McMillen lors de son overdose.",
+    "category": "actualites",
+    "kicker": "UFC · Rapport de police",
+    "date": "2026-12-18",
+    "publishedAt": "2026-12-18T20:50:40.931Z",
+    "verifiedAt": "2026-12-18T20:50:40.931Z",
+    "sourcePublishedAt": "2026-12-18T19:00:00.000Z",
+    "status": "published",
+    "author": "Rédaction PRISE MMA",
+    "readTime": "2 min",
+    "originalReporting": false,
+    "content": [
+      "<p class=\"lead\">MMA Fighting rapporte que le rapport de police évoque deux sachets contenant une substance blanche présumée être de la cocaïne, retrouvés sur Tommy McMillen lors de son overdose. Le combattant a été découvert inconscient dans le club Cake, en Arizona, en novembre.</p>",
+      "<h2>L’intervention des policiers</h2>",
+      "<p>Selon le document, les policiers lui ont administré trois doses de Narcan avant de le conduire dans un hôpital local. Il indique aussi que McMillen ne répondait pas et ne respirait pas à l’arrivée des policiers.</p>",
+      "<h2>Les explications de McMillen</h2>",
+      "<p>Après sa sortie de l’hôpital, McMillen a abordé l’incident sur le podcast de Joe Rogan. Il a expliqué qu’il avait plusieurs substances sur lui et qu’un mélange ou un produit de mauvaise qualité avait pu contribuer à son malaise. Il a également dit ne pas se souvenir de son arrivée au club ni de sa prise en charge.</p>",
+      "<h2>Un retour à l’entraînement</h2>",
+      "<p>Il a depuis repris l’entraînement et espère revenir à l’UFC au début de 2027.</p>"
+    ],
+    "sources": [
+      {
+        "name": "MMA Fighting",
+        "title": "Report: Police think Tommy McMillen had 2 baggies of suspected cocaine on him at time of overdose",
+        "url": "https://mmafighting.com/ufc/526871/report-police-think-tommy-mcmillen-had-2-baggies-of-suspected-cocaine-on-him-at-time-of-overdose",
+        "publishedAt": "2026-12-18T19:00:00.000Z",
+        "retrievedAt": "2026-12-18T20:50:40.931Z",
+        "bodyHash": "94556733258a35279d9dcfd8817eeaa3022f79282f4e9b80bb6c297eca9a9a89"
+      }
+    ],
+    "editorialReview": {
+      "method": "source-grounded-draft-and-independent-review",
+      "verifiedAt": "2026-12-18T20:50:40.931Z"
+    },
+    "image": "/assets/editorial/tommy-mcmillen-un-rapport-evoque-deux-sachets-de-cocaine-presumee.webp",
+    "publicationBatchId": "2026-12-18T18:00:00.000Z",
+    "evidenceHashes": [
+      {
+        "sourceUrl": "https://mmafighting.com/ufc/526871/report-police-think-tommy-mcmillen-had-2-baggies-of-suspected-cocaine-on-him-at-time-of-overdose",
+        "sha256": "a3fdcaada62d1dde7490116ec17ececf2ecb1b6392d73c8080cb93f9c0255761"
+      },
+      {
+        "sourceUrl": "https://mmafighting.com/ufc/526871/report-police-think-tommy-mcmillen-had-2-baggies-of-suspected-cocaine-on-him-at-time-of-overdose",
+        "sha256": "aa99f464b843a09161d50468989f83e1e821558f89cc4df7ae25d7c521970a2c"
+      },
+      {
+        "sourceUrl": "https://mmafighting.com/ufc/526871/report-police-think-tommy-mcmillen-had-2-baggies-of-suspected-cocaine-on-him-at-time-of-overdose",
+        "sha256": "88d1f87f7bbf28009fae5173ce1f4698d17f438015604bec3588ee9452355de8"
+      },
+      {
+        "sourceUrl": "https://mmafighting.com/ufc/526871/report-police-think-tommy-mcmillen-had-2-baggies-of-suspected-cocaine-on-him-at-time-of-overdose",
+        "sha256": "71fce014a6b9b1c49f212196cc3b07ce9dc721fea081ee3bb7d223d2ddc1e94b"
+      }
+    ]
+  },
+  {
+    "newsKey": "sean-strickland-course-motocross-avant-combat-imavov",
+    "imageAlt": "Photographie publiée par RMC Sport avec son article source.",
+    "imageCaption": "Photographie publiée par RMC Sport avec son article. Crédit : RMC Sport.",
+    "imageCredit": "RMC Sport",
+    "imageSource": {
+      "url": "https://io-fsly-bfmtv.cdn.nextradiotv.com/3j_5Gt64RCWMQmlLZB9rG_4vjc4=/0x67:400x292/images/Sean-Strickland-lors-d-une-course-de-motocross-dans-le-desert-californien-le-17-decembre-2026-2404387.jpg",
+      "ogImageUrl": "https://io-fsly-bfmtv.cdn.nextradiotv.com/3j_5Gt64RCWMQmlLZB9rG_4vjc4=/0x67:400x292/images/Sean-Strickland-lors-d-une-course-de-motocross-dans-le-desert-californien-le-17-decembre-2026-2404387.jpg",
+      "pageUrl": "https://rmcsport.bfmtv.com/sports-de-combat/mma/ufc/je-n-ai-jamais-eu-aussi-mal-partout-deux-mois-avant-son-combat-contre-imavov-strickland-a-participe-a-une-course-de-motocross_AV-202612180588.html",
+      "publisher": "RMC Sport",
+      "credit": "RMC Sport",
+      "creditBasis": "source-publisher-only",
+      "sourceImageAlt": null,
+      "rightsStatus": "unverified",
+      "fetchedAt": "2026-12-18T20:52:39.854Z",
+      "originalWidth": 400,
+      "originalHeight": 225
+    },
+    "imageWidth": 1200,
+    "imageHeight": 675,
+    "illustration": false,
+    "slug": "sean-strickland-participe-a-une-course-de-motocross-avant-son-combat-contre-nassourdine-imavov",
+    "title": "Sean Strickland participe à une course de motocross avant son combat contre Nassourdine Imavov",
+    "excerpt": "Sean Strickland a pris part à une course de motocross en Californie, à deux mois de son combat annoncé contre Nassourdine Imavov.",
+    "category": "actualites",
+    "kicker": "UFC · Motocross",
+    "date": "2026-12-18",
+    "publishedAt": "2026-12-18T20:50:40.931Z",
+    "verifiedAt": "2026-12-18T20:50:40.931Z",
+    "sourcePublishedAt": "2026-12-18T15:31:23.000Z",
+    "status": "published",
+    "author": "Rédaction PRISE MMA",
+    "readTime": "2 min",
+    "originalReporting": false,
+    "content": [
+      "<p class=\"lead\">Sean Strickland a participé à une course de motocross dans le désert californien, à deux mois de son combat contre Nassourdine Imavov. L’affrontement a été officialisé pour l’UFC 337, à Orlando, le 20 février 2027. Le parcours s’étendait sur près de 100 kilomètres et empruntait des chemins étroits et rocailleux.</p>",
+      "<h2>Une chute pendant la course</h2>",
+      "<p>Une vidéo publiée sur le compte Instagram de Strickland le montre tomber avec son véhicule dans un buisson. En légende, il a fait état de douleurs généralisées particulièrement fortes. RMC Sport rapporte ainsi la réaction du combattant américain à cette sortie.</p>",
+      "<h2>Une passion affichée sur les réseaux</h2>",
+      "<p>Le natif d’Anaheim montre régulièrement son intérêt pour le motocross sur les réseaux sociaux et dans des vidéos YouTube. Il y apparaît sur une moto et évoque cette discipline, qu’il pratique aussi avec des figures du milieu.</p>",
+      "<h2>Un précédent accident évité</h2>",
+      "<p>Fin septembre, Strickland et des amis avaient déjà frôlé un accident en roulant de nuit avec un véhicule tout-terrain. L’engin avait effectué plusieurs tonneaux sur des chemins de terre et de cailloux. Tous les participants s’en étaient sortis indemnes, sans blessure importante signalée pour Strickland.</p>"
+    ],
+    "sources": [
+      {
+        "name": "RMC Sport",
+        "title": "\"Je n’ai jamais eu aussi mal partout\": Sean Strickland participe à une course de motocross, deux mois avant...",
+        "url": "https://rmcsport.bfmtv.com/sports-de-combat/mma/ufc/je-n-ai-jamais-eu-aussi-mal-partout-deux-mois-avant-son-combat-contre-imavov-strickland-a-participe-a-une-course-de-motocross_AV-202612180588.html",
+        "publishedAt": "2026-12-18T15:31:23.000Z",
+        "retrievedAt": "2026-12-18T20:50:40.931Z",
+        "bodyHash": "0cabe314b49ab509771424d867b7599a9c46c397aa442c8acf5804550c841f26"
+      }
+    ],
+    "editorialReview": {
+      "method": "source-grounded-draft-and-independent-review",
+      "verifiedAt": "2026-12-18T20:50:40.931Z"
+    },
+    "image": "/assets/editorial/sean-strickland-participe-a-une-course-de-motocross-avant-son-combat-contre-nassourdine-imavov.webp",
+    "publicationBatchId": "2026-12-18T18:00:00.000Z",
+    "evidenceHashes": [
+      {
+        "sourceUrl": "https://rmcsport.bfmtv.com/sports-de-combat/mma/ufc/je-n-ai-jamais-eu-aussi-mal-partout-deux-mois-avant-son-combat-contre-imavov-strickland-a-participe-a-une-course-de-motocross_AV-202612180588.html",
+        "sha256": "551c53de09e5f694352983ecbea10ee34f044408e1ffc31ba0128c2f480a28b3"
+      },
+      {
+        "sourceUrl": "https://rmcsport.bfmtv.com/sports-de-combat/mma/ufc/je-n-ai-jamais-eu-aussi-mal-partout-deux-mois-avant-son-combat-contre-imavov-strickland-a-participe-a-une-course-de-motocross_AV-202612180588.html",
+        "sha256": "4675fcb30ede64b343a2fe048e3eb7639418272da73d03434b87bea5031aa20b"
+      },
+      {
+        "sourceUrl": "https://rmcsport.bfmtv.com/sports-de-combat/mma/ufc/je-n-ai-jamais-eu-aussi-mal-partout-deux-mois-avant-son-combat-contre-imavov-strickland-a-participe-a-une-course-de-motocross_AV-202612180588.html",
+        "sha256": "e61ea01001141ad04f2e46e4c27143c1508946cf14413eaf7258ab6fd044a649"
+      }
+    ]
+  },
+  {
+    "newsKey": "jon-jones-arthrite-retraite",
+    "imageAlt": "Jon Jones",
+    "imageCaption": "Photographie publiée par MMA Fighting avec son article. Crédit : MMA Fighting.",
+    "imageCredit": "MMA Fighting",
+    "imageSource": {
+      "url": "https://platform.mmafighting.com/wp-content/uploads/sites/109/2026/12/gettyimages-2285696989.jpg?quality=90&strip=all&crop=0%2C1.3596859291286%2C100%2C78.523597770539&w=1200",
+      "ogImageUrl": "https://platform.mmafighting.com/wp-content/uploads/sites/109/2026/12/gettyimages-2285696989.jpg?quality=90&strip=all&crop=0%2C1.3596859291286%2C100%2C78.523597770539&w=1200",
+      "pageUrl": "https://mmafighting.com/ufc/526945/jon-jones-laments-having-to-retire-god-gave-me-a-beautiful-gift-of-being-a-really-awesome-fighter-and-then-he-just-cut-it-off",
+      "publisher": "MMA Fighting",
+      "credit": "MMA Fighting",
+      "creditBasis": "source-publisher-only",
+      "sourceImageAlt": "Jon Jones",
+      "rightsStatus": "unverified",
+      "fetchedAt": "2026-12-18T20:52:53.986Z",
+      "originalWidth": 1200,
+      "originalHeight": 624
+    },
+    "imageWidth": 1200,
+    "imageHeight": 675,
+    "illustration": false,
+    "slug": "jon-jones-explique-pourquoi-l-arthrite-l-a-convaincu-d-arreter",
+    "title": "Jon Jones explique pourquoi l’arthrite l’a convaincu d’arrêter",
+    "excerpt": "Jon Jones explique que l’arthrite et les douleurs de son dernier camp l’ont convaincu de mettre fin à sa carrière de combattant.",
+    "category": "actualites",
+    "kicker": "UFC · Déclaration",
+    "date": "2026-12-18",
+    "publishedAt": "2026-12-18T20:50:40.931Z",
+    "verifiedAt": "2026-12-18T20:50:40.931Z",
+    "sourcePublishedAt": "2026-12-18T15:00:00.000Z",
+    "status": "published",
+    "author": "Rédaction PRISE MMA",
+    "readTime": "2 min",
+    "originalReporting": false,
+    "content": [
+      "<p class=\"lead\">Jon Jones est revenu sur les raisons de sa retraite lors d’un échange diffusé sur Kick avec Quinton « Rampage » Jackson. Selon MMA Fighting, l’ancien champion de l’UFC a évoqué l’arthrite et les douleurs qui ont accompagné sa préparation pour son dernier combat contre Stipe Miocic. Il a expliqué que ces difficultés lui avaient fait comprendre qu’il ne pouvait plus continuer à combattre.</p>",
+      "<h2>Des douleurs pendant son dernier camp</h2>",
+      "<p>Jones a raconté qu’il avait du mal à rester debout ou assis longtemps pendant cette période. Il devait aussi dormir avec un oreiller entre les jambes. L’ancien champion a attribué à l’arthrite une partie de ses difficultés et a indiqué que la douleur avait pesé dans sa décision de s’arrêter.</p>",
+      "<h2>L’endurance au cœur de sa décision</h2>",
+      "<p>Dans ses propos rapportés par MMA Fighting, Jones a également expliqué que l’endurance et l’investissement dans l’entraînement comptaient parmi ses principaux atouts. Il aimait courir et nager, mais ne plus pouvoir s’entraîner au même niveau l’a conduit à renoncer à la compétition plutôt que de poursuivre avec des capacités réduites.</p>",
+      "<h2>Une retraite maintenue après une tentative de retour</h2>",
+      "<p>Jones avait annoncé sa retraite en 2025, puis envisagé brièvement un retour afin de participer à la carte de l’UFC organisée à la Maison-Blanche en juin. Cette possibilité ne s’étant pas concrétisée, il est resté retraité. Il avait déjà cité l’arthrite parmi les principales raisons qui l’empêchaient de continuer à combattre.</p>"
+    ],
+    "sources": [
+      {
+        "name": "MMA Fighting",
+        "title": "Jon Jones reveals how he lost ‘beautiful gift of being a really awesome fighter’",
+        "url": "https://mmafighting.com/ufc/526945/jon-jones-laments-having-to-retire-god-gave-me-a-beautiful-gift-of-being-a-really-awesome-fighter-and-then-he-just-cut-it-off",
+        "publishedAt": "2026-12-18T15:00:00.000Z",
+        "retrievedAt": "2026-12-18T20:50:40.931Z",
+        "bodyHash": "8e92e2203ce5f6dfaef3917a94a62395f0410a953ffd296e0c6c04c55d2c88c2"
+      }
+    ],
+    "editorialReview": {
+      "method": "source-grounded-draft-and-independent-review",
+      "verifiedAt": "2026-12-18T20:50:40.931Z"
+    },
+    "image": "/assets/editorial/jon-jones-explique-pourquoi-l-arthrite-l-a-convaincu-d-arreter.webp",
+    "publicationBatchId": "2026-12-18T18:00:00.000Z",
+    "evidenceHashes": [
+      {
+        "sourceUrl": "https://mmafighting.com/ufc/526945/jon-jones-laments-having-to-retire-god-gave-me-a-beautiful-gift-of-being-a-really-awesome-fighter-and-then-he-just-cut-it-off",
+        "sha256": "e5ca8fe2139a5b46c1514c83ec9b5252097cab8e85b7b1da6ca28b2c465ddc27"
+      },
+      {
+        "sourceUrl": "https://mmafighting.com/ufc/526945/jon-jones-laments-having-to-retire-god-gave-me-a-beautiful-gift-of-being-a-really-awesome-fighter-and-then-he-just-cut-it-off",
+        "sha256": "f52462eca470a7bd59fd3bc36e61aadd20ec0b741704d800ff76bd0c6a5a41e2"
+      }
+    ]
+  },
+  {
+    "newsKey": "debat-cejudo-usman-chances-diego-lopes-titre-leger",
+    "imageAlt": "Diego Lopes",
+    "imageCaption": "Photographie publiée par MMA Fighting avec son article. Crédit : MMA Fighting.",
+    "imageCredit": "MMA Fighting",
+    "imageSource": {
+      "url": "https://platform.mmafighting.com/wp-content/uploads/sites/109/2026/12/gettyimages-2309605538.jpg?quality=90&strip=all&crop=0%2C2.8273920183144%2C100%2C78.534031413613&w=1200",
+      "ogImageUrl": "https://platform.mmafighting.com/wp-content/uploads/sites/109/2026/12/gettyimages-2309605538.jpg?quality=90&strip=all&crop=0%2C2.8273920183144%2C100%2C78.534031413613&w=1200",
+      "pageUrl": "https://mmafighting.com/ufc/526834/morning-report-henry-cejudo-argues-diego-lopes-now-front-runner-for-lightweight-ufc-title-fight",
+      "publisher": "MMA Fighting",
+      "credit": "MMA Fighting",
+      "creditBasis": "source-publisher-only",
+      "sourceImageAlt": "Diego Lopes",
+      "rightsStatus": "unverified",
+      "fetchedAt": "2026-12-18T20:53:17.021Z",
+      "originalWidth": 1200,
+      "originalHeight": 623
+    },
+    "imageWidth": 1200,
+    "imageHeight": 675,
+    "illustration": false,
+    "slug": "diego-lopes-au-c-ur-d-un-debat-sur-le-prochain-titre-leger-de-l-ufc",
+    "title": "Diego Lopes au cœur d’un débat sur le prochain titre léger de l’UFC",
+    "excerpt": "Henry Cejudo défend les chances de Diego Lopes pour le titre léger, tandis que Kamaru Usman estime qu’il ne devrait pas devancer les autres prétendants.",
+    "category": "actualites",
+    "kicker": "UFC · Débat sur le titre",
+    "date": "2026-12-18",
+    "publishedAt": "2026-12-18T20:50:40.931Z",
+    "verifiedAt": "2026-12-18T20:50:40.931Z",
+    "sourcePublishedAt": "2026-12-18T13:00:00.000Z",
+    "status": "published",
+    "author": "Rédaction PRISE MMA",
+    "readTime": "2 min",
+    "originalReporting": false,
+    "content": [
+      "<p class=\"lead\">Les chances de Diego Lopes pour le prochain combat de titre léger à l’UFC divisent Henry Cejudo et Kamaru Usman. Dans le podcast Pound 4 Pound, les deux anciens champions ont confronté leurs avis, rapporte MMA Fighting.</p>",
+      "<h2>Cejudo inclut Lopes parmi les options</h2>",
+      "<p>Cejudo estime que Lopes peut prétendre au titre. Il met en avant l’élan créé par ses récents combats et sa relation avec l’UFC. Selon lui, si Justin Gaethje ne poursuit pas, les possibilités restantes sont Lopes et Alexander Volkanovski. Il ne présente toutefois pas Lopes comme l’unique candidat.</p>",
+      "<h2>Usman écarte cette possibilité</h2>",
+      "<p>Usman considère au contraire qu’un passage direct de Lopes devant les autres prétendants ne serait pas réaliste. Si Gaethje ne combat pas, il voit plutôt Arman Tsarukyan affronter Ilia Topuria pour la ceinture. Il rappelle aussi que Tsarukyan a battu Charles Oliveira.</p>",
+      "<h2>Le succès contre Oliveira relance la discussion</h2>",
+      "<p>Le débat suit la victoire de Lopes sur Oliveira, obtenu par KO en 58 secondes, et sa conquête de la ceinture BMF. Lopes figure actuellement dans le top 5 des classements officiels de l’UFC chez les poids légers et les poids plumes. Cejudo et Usman divergent donc sur la place que ce succès peut lui ouvrir dans la course au titre.</p>"
+    ],
+    "sources": [
+      {
+        "name": "MMA Fighting",
+        "title": "Morning Report: Henry Cejudo argues Diego Lopes now front-runner for UFC lightweight title fight",
+        "url": "https://mmafighting.com/ufc/526834/morning-report-henry-cejudo-argues-diego-lopes-now-front-runner-for-lightweight-ufc-title-fight",
+        "publishedAt": "2026-12-18T13:00:00.000Z",
+        "retrievedAt": "2026-12-18T20:50:40.931Z",
+        "bodyHash": "83597625297662c9bb55fbf497539355d6ae72b37eb5fd467efe22b28aa82229"
+      }
+    ],
+    "editorialReview": {
+      "method": "source-grounded-draft-and-independent-review",
+      "verifiedAt": "2026-12-18T20:50:40.931Z"
+    },
+    "image": "/assets/editorial/diego-lopes-au-c-ur-d-un-debat-sur-le-prochain-titre-leger-de-l-ufc.webp",
+    "publicationBatchId": "2026-12-18T18:00:00.000Z",
+    "evidenceHashes": [
+      {
+        "sourceUrl": "https://mmafighting.com/ufc/526834/morning-report-henry-cejudo-argues-diego-lopes-now-front-runner-for-lightweight-ufc-title-fight",
+        "sha256": "f2daeb08c83ce74a69d03668b6df3fea53656906cffdedde4faf9364256223c3"
+      },
+      {
+        "sourceUrl": "https://mmafighting.com/ufc/526834/morning-report-henry-cejudo-argues-diego-lopes-now-front-runner-for-lightweight-ufc-title-fight",
+        "sha256": "68509f563fa400bd8dc3b2f9c8a1ea151ed08c1a8795010377037a23be5291ee"
+      },
+      {
+        "sourceUrl": "https://mmafighting.com/ufc/526834/morning-report-henry-cejudo-argues-diego-lopes-now-front-runner-for-lightweight-ufc-title-fight",
+        "sha256": "02cc1a24a803d149eea883adf080d195810281aa65d9987c3f16ad7ae736965d"
+      }
+    ]
+  },
+  {
+    "newsKey": "dana-white-rejette-ce-que-represente-josh-hokit",
+    "imageAlt": "Photographie publiée par La Sueur avec son article source.",
+    "imageCaption": "Photographie publiée par La Sueur avec son article. Crédit : La Sueur.",
+    "imageCredit": "La Sueur",
+    "imageSource": {
+      "url": "https://lasueur.com/wp-content/uploads/2026/11/ex-star-ufc-balance-salaires-muhammad-mokaev.webp",
+      "ogImageUrl": "https://lasueur.com/wp-content/uploads/2026/11/ex-star-ufc-balance-salaires-muhammad-mokaev.webp",
+      "pageUrl": "https://lasueur.com/dana-white-deteste-cette-superstar-de-lufc-18-12-2026",
+      "publisher": "La Sueur",
+      "credit": "La Sueur",
+      "creditBasis": "source-publisher-only",
+      "sourceImageAlt": null,
+      "rightsStatus": "unverified",
+      "fetchedAt": "2026-12-18T20:53:47.800Z",
+      "originalWidth": 1200,
+      "originalHeight": 675
+    },
+    "imageWidth": 1200,
+    "imageHeight": 675,
+    "illustration": false,
+    "slug": "dana-white-rejette-ce-que-represente-josh-hokit-mais-apprecie-sa-facon-de-combattre",
+    "title": "Dana White rejette ce que représente Josh Hokit, mais apprécie sa façon de combattre",
+    "excerpt": "Dana White dit rejeter ce que représente Josh Hokit, tout en appréciant sa façon de combattre, selon une interview rapportée par La Sueur.",
+    "category": "actualites",
+    "kicker": "UFC · Déclaration",
+    "date": "2026-12-18",
+    "publishedAt": "2026-12-18T20:50:40.931Z",
+    "verifiedAt": "2026-12-18T20:50:40.931Z",
+    "sourcePublishedAt": "2026-12-18T10:14:04.000Z",
+    "status": "published",
+    "author": "Rédaction PRISE MMA",
+    "readTime": "2 min",
+    "originalReporting": false,
+    "content": [
+      "<p class=\"lead\">Dana White a déclaré ne pas supporter ce que représente Josh Hokit, tout en disant apprécier sa façon de combattre. La Sueur rapporte cette déclaration, formulée en interview, dans un article consacré à la réaction du dirigeant de l’UFC envers le combattant.</p>",
+      "<h2>Hokit présent à l’événement de la Maison-Blanche</h2>",
+      "<p>White était présent aux côtés de Donald Trump lors de l’événement spécial organisé à la Maison-Blanche. La carte réunissait plusieurs figures de l’organisation, notamment Ilia Topuria, Alex Pereira et Ciryl Gane ; Josh Hokit figurait lui aussi parmi les participants.</p>",
+      "<h2>Un combattant qui divise</h2>",
+      "<p>Selon La Sueur, Hokit avait remporté son combat contre Derrick Lewis par TKO au deuxième round. Après l’événement à la Maison-Blanche, il avait également attiré l’attention en insultant Michelle Obama, épouse de l’ancien président américain Barack Obama.</p>",
+      "<h2>Une chance de décrocher le titre</h2>",
+      "<p>Le média décrit Hokit comme adepte du trash-talk et relève que ses prises de parole divisent. Il indique aussi que le combattant a récemment obtenu une chance de décrocher le titre de sa division, sans donner de détails supplémentaires sur cette possibilité.</p>"
+    ],
+    "sources": [
+      {
+        "name": "La Sueur",
+        "title": "Dana White déteste cette superstar de l’UFC",
+        "url": "https://lasueur.com/dana-white-deteste-cette-superstar-de-lufc-18-12-2026",
+        "publishedAt": "2026-12-18T10:14:04.000Z",
+        "retrievedAt": "2026-12-18T20:50:40.931Z",
+        "bodyHash": "3b9a5dc5f90ac30c8746a2b369217667783d601227dd38223d83b992af58fc07"
+      }
+    ],
+    "editorialReview": {
+      "method": "source-grounded-draft-and-independent-review",
+      "verifiedAt": "2026-12-18T20:50:40.931Z"
+    },
+    "image": "/assets/editorial/dana-white-rejette-ce-que-represente-josh-hokit-mais-apprecie-sa-facon-de-combattre.webp",
+    "publicationBatchId": "2026-12-18T18:00:00.000Z",
+    "evidenceHashes": [
+      {
+        "sourceUrl": "https://lasueur.com/dana-white-deteste-cette-superstar-de-lufc-18-12-2026",
+        "sha256": "cfe041cda84dd53f0b21f77b20a9ad799b1ff413ff1e351e292a55fc82f48d5c"
+      },
+      {
+        "sourceUrl": "https://lasueur.com/dana-white-deteste-cette-superstar-de-lufc-18-12-2026",
+        "sha256": "77b74645ed26e0adca8c8bbdeeb4077c174e446959143cd113caebfafcedceaa"
+      },
+      {
+        "sourceUrl": "https://lasueur.com/dana-white-deteste-cette-superstar-de-lufc-18-12-2026",
+        "sha256": "88498e5513c8db7a3f0817f48c32c03c5ba1123f50eefb5f4b86858e8122e54a"
+      }
+    ]
+  },
+  {
+    "newsKey": "khamzat-chimaev-pret-affronter-coequipiers",
+    "imageAlt": "Photographie publiée par La Sueur avec son article source.",
+    "imageCaption": "Photographie publiée par La Sueur avec son article. Crédit : La Sueur.",
+    "imageCredit": "La Sueur",
+    "imageSource": {
+      "url": "https://lasueur.com/wp-content/uploads/2026/12/Khamzat-Chimaev.webp",
+      "ogImageUrl": "https://lasueur.com/wp-content/uploads/2026/12/Khamzat-Chimaev.webp",
+      "pageUrl": "https://lasueur.com/chimaev-fait-une-surprenante-declaration-sur-ses-coequipiers-18-12-2026",
+      "publisher": "La Sueur",
+      "credit": "La Sueur",
+      "creditBasis": "source-publisher-only",
+      "sourceImageAlt": null,
+      "rightsStatus": "unverified",
+      "fetchedAt": "2026-12-18T20:54:57.394Z",
+      "originalWidth": 1200,
+      "originalHeight": 675
+    },
+    "imageWidth": 1200,
+    "imageHeight": 675,
+    "illustration": false,
+    "slug": "khamzat-chimaev-se-dit-pret-a-affronter-ses-coequipiers",
+    "title": "Khamzat Chimaev se dit prêt à affronter ses coéquipiers",
+    "excerpt": "Khamzat Chimaev affirme qu’il accepterait d’affronter n’importe quel adversaire, y compris un partenaire d’entraînement, si la rémunération lui convient.",
+    "category": "actualites",
+    "kicker": "UFC · Déclaration",
+    "date": "2026-12-18",
+    "publishedAt": "2026-12-18T20:50:40.931Z",
+    "verifiedAt": "2026-12-18T20:50:40.931Z",
+    "sourcePublishedAt": "2026-12-18T09:18:06.000Z",
+    "status": "published",
+    "author": "Rédaction PRISE MMA",
+    "readTime": "2 min",
+    "originalReporting": false,
+    "content": [
+      "<p class=\"lead\">Khamzat Chimaev ne ferme pas la porte à un affrontement contre ses partenaires d’entraînement. Selon La Sueur, qui rapporte ses propos tenus en interview, le combattant affirme qu’il accepterait d’affronter n’importe qui, à condition que la rémunération lui convienne.</p>",
+      "<h2>Après la défaite face à Sean Strickland</h2>",
+      "<p>Cette déclaration intervient après son revers contre Sean Strickland, qui a remporté leur affrontement et la ceinture middleweight de l’UFC. Les deux hommes avaient auparavant été coéquipiers. Chimaev ne désigne toutefois aucun partenaire en particulier et ne fait état d’aucun duel précis.</p>",
+      "<h2>Une condition financière</h2>",
+      "<p>Dans les propos relayés par La Sueur, Chimaev dit ne pas se soucier de l’identité de son adversaire si l’offre financière est à la hauteur. Il s’agit d’une ouverture, et non de l’annonce d’un combat confirmé : aucun adversaire ni accord n’est mentionné.</p>",
+      "<h2>La ceinture reste son objectif</h2>",
+      "<p>Le combattant a également fait savoir qu’il voulait récupérer la ceinture et souhaitait affronter le vainqueur du combat entre Strickland et Nassourdine Imavov. Sa déclaration indique donc qu’il n’exclut pas un affrontement contre un coéquipier dans cette perspective, sans préciser de confrontation.</p>"
+    ],
+    "sources": [
+      {
+        "name": "La Sueur",
+        "title": "Chimaev fait une surprenante déclaration sur ses coéquipiers",
+        "url": "https://lasueur.com/chimaev-fait-une-surprenante-declaration-sur-ses-coequipiers-18-12-2026",
+        "publishedAt": "2026-12-18T09:18:06.000Z",
+        "retrievedAt": "2026-12-18T20:50:40.931Z",
+        "bodyHash": "a6ef0140235c36be97b795b6df81d090c4d38c68ca19a2f78b4392f42e7cbccd"
+      }
+    ],
+    "editorialReview": {
+      "method": "source-grounded-draft-and-independent-review",
+      "verifiedAt": "2026-12-18T20:50:40.931Z"
+    },
+    "image": "/assets/editorial/khamzat-chimaev-se-dit-pret-a-affronter-ses-coequipiers.webp",
+    "publicationBatchId": "2026-12-18T18:00:00.000Z",
+    "evidenceHashes": [
+      {
+        "sourceUrl": "https://lasueur.com/chimaev-fait-une-surprenante-declaration-sur-ses-coequipiers-18-12-2026",
+        "sha256": "9fac63169b8dd4ff183653cd0028b9c61851e2e5cdcfbc9536f6f1f3d7462c88"
+      },
+      {
+        "sourceUrl": "https://lasueur.com/chimaev-fait-une-surprenante-declaration-sur-ses-coequipiers-18-12-2026",
+        "sha256": "7e33532e3003036d17bee03b78b905b6aa98c8e41df4d9d172fcc1cadd7a1550"
+      }
+    ]
+  },
+  {
     "newsKey": "matt-brown-estime-style-ciryl-gane-defavorable-alex-pereira",
     "imageAlt": "Photographie publiée par ActuMMA avec son article source.",
     "imageCaption": "Photographie publiée par ActuMMA avec son article. Crédit : ActuMMA.",
