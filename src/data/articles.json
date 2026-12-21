@@ -1,5 +1,445 @@
 [
   {
+    "newsKey": "paulo-costa-caio-borralho-echange-propos-sucupira",
+    "imageAlt": "Paulo Costa",
+    "imageCaption": "Photographie publiée par MMA Fighting avec son article. Crédit : MMA Fighting.",
+    "imageCredit": "MMA Fighting",
+    "imageSource": {
+      "url": "https://platform.mmafighting.com/wp-content/uploads/sites/109/2026/04/gettyimages-2270930907.jpg?quality=90&strip=all&crop=0%2C3.1160906417783%2C100%2C78.52561675258&w=1200",
+      "ogImageUrl": "https://platform.mmafighting.com/wp-content/uploads/sites/109/2026/04/gettyimages-2270930907.jpg?quality=90&strip=all&crop=0%2C3.1160906417783%2C100%2C78.52561675258&w=1200",
+      "pageUrl": "https://mmafighting.com/ufc/527421/you-can-go-fck-yourself-paulo-costa-caio-borralho-engage-in-war-of-words-over-coachs-comments",
+      "publisher": "MMA Fighting",
+      "credit": "MMA Fighting",
+      "creditBasis": "source-publisher-only",
+      "sourceImageAlt": "Paulo Costa",
+      "rightsStatus": "unverified",
+      "fetchedAt": "2026-12-21T19:17:09.507Z",
+      "originalWidth": 1200,
+      "originalHeight": 624
+    },
+    "imageWidth": 1200,
+    "imageHeight": 675,
+    "illustration": false,
+    "slug": "paulo-costa-et-caio-borralho-s-affrontent-verbalement-apres-des-propos-de-pablo-sucupira",
+    "title": "Paulo Costa et Caio Borralho s’affrontent verbalement après des propos de Pablo Sucupira",
+    "excerpt": "Paulo Costa et Caio Borralho se sont répondu après des propos de Pablo Sucupira, entraîneur de Borralho, sur le faible nombre de combats de Costa.",
+    "category": "actualites",
+    "kicker": "UFC · Échange de déclarations",
+    "date": "2026-12-21",
+    "publishedAt": "2026-12-21T19:16:56.578Z",
+    "verifiedAt": "2026-12-21T19:16:56.578Z",
+    "sourcePublishedAt": "2026-12-21T18:00:00.000Z",
+    "status": "published",
+    "author": "Rédaction PRISE MMA",
+    "readTime": "2 min",
+    "originalReporting": false,
+    "content": [
+      "<p class=\"lead\">Paulo Costa et Caio Borralho se sont répondu sur les réseaux sociaux après des propos de Pablo Sucupira, entraîneur de Borralho. MMA Fighting rapporte que Sucupira, interrogé par Connect Cast au sujet du prochain combat de Borralho contre Gregory Rodrigues, a estimé que l’UFC n’appréciait pas particulièrement Costa, qu’il jugeait peu actif.</p>",
+      "<h2>La réponse de Costa</h2>",
+      "<p>Costa a réagi sur Twitter en s’en prenant à Sucupira et à Borralho. Il a affirmé avoir reçu quatre propositions de combat cette année, en avoir accepté une et décliné trois. Il a également contesté l’idée que l’UFC puisse laisser un combattant sans combat.</p>",
+      "<h2>Borralho conteste la version de Costa</h2>",
+      "<p>Dans une vidéo publiée sur Instagram, Borralho a raillé les propos de Costa sur son pouvoir de divertissement et l’a accusé d’avoir refusé un combat contre lui en 2024. MMA Fighting rapporte cette réponse, relayée avec attribution à Ag. Fight.</p>",
+      "<h2>Costa nie avoir refusé le combat</h2>",
+      "<p>Interrogé par PVT, Costa a nié que l’UFC lui ait proposé d’affronter Borralho, affirmant que son nom n’avait jamais été évoqué. Sucupira a ensuite indiqué sur Instagram qu’il ne pensait pas déclencher un tel échange et qu’il ne parlerait plus de Costa en interview. Ce dernier a encore attaqué l’entraîneur sur Twitter.</p>"
+    ],
+    "sources": [
+      {
+        "name": "MMA Fighting",
+        "title": "‘You can go f*ck yourself’: Paulo Costa, Caio Borralho engage in war of words over coach’s comments",
+        "url": "https://mmafighting.com/ufc/527421/you-can-go-fck-yourself-paulo-costa-caio-borralho-engage-in-war-of-words-over-coachs-comments",
+        "publishedAt": "2026-12-21T18:00:00.000Z",
+        "retrievedAt": "2026-12-21T19:16:56.578Z",
+        "bodyHash": "386e4b13b6c54a57093d320dffa1bef645f5b4e3099e5f0d431b67bc1c8eaacf"
+      }
+    ],
+    "editorialReview": {
+      "method": "source-grounded-draft-and-independent-review",
+      "verifiedAt": "2026-12-21T19:16:56.578Z"
+    },
+    "image": "/assets/editorial/paulo-costa-et-caio-borralho-s-affrontent-verbalement-apres-des-propos-de-pablo-sucupira.webp",
+    "publicationBatchId": "2026-12-21T18:00:00.000Z",
+    "evidenceHashes": [
+      {
+        "sourceUrl": "https://mmafighting.com/ufc/527421/you-can-go-fck-yourself-paulo-costa-caio-borralho-engage-in-war-of-words-over-coachs-comments",
+        "sha256": "b78a8cb93c5fc9f4955b6afcb0177141d442fcd9ea0f08d4fe48cdffe3d2e252"
+      },
+      {
+        "sourceUrl": "https://mmafighting.com/ufc/527421/you-can-go-fck-yourself-paulo-costa-caio-borralho-engage-in-war-of-words-over-coachs-comments",
+        "sha256": "63f0640ced3f7fc00860f2dee091c67596a181548e91fc589293c82a22145937"
+      },
+      {
+        "sourceUrl": "https://mmafighting.com/ufc/527421/you-can-go-fck-yourself-paulo-costa-caio-borralho-engage-in-war-of-words-over-coachs-comments",
+        "sha256": "a1b623447a0f98a5f6f70812a0af34fe9295f7a4d97555a3e019faeb9573ab1b"
+      }
+    ]
+  },
+  {
+    "newsKey": "ufc-proposition-titre-bmf-ouvert-tous-poids",
+    "imageAlt": "UFC 335 : Oliveira contre Lopes",
+    "imageCaption": "Photographie publiée par MMA Fighting avec son article. Crédit : MMA Fighting.",
+    "imageCredit": "MMA Fighting",
+    "imageSource": {
+      "url": "https://platform.mmafighting.com/wp-content/uploads/sites/109/2026/12/gettyimages-2309605500.jpg?quality=90&strip=all&crop=0%2C10.732984293194%2C100%2C78.534031413613&w=1200",
+      "ogImageUrl": "https://platform.mmafighting.com/wp-content/uploads/sites/109/2026/12/gettyimages-2309605500.jpg?quality=90&strip=all&crop=0%2C10.732984293194%2C100%2C78.534031413613&w=1200",
+      "pageUrl": "https://mmafighting.com/ufc/527366/mailbag-a-new-proposal-for-what-the-bmf-belt-should-be",
+      "publisher": "MMA Fighting",
+      "credit": "MMA Fighting",
+      "creditBasis": "source-publisher-only",
+      "sourceImageAlt": "UFC 335: Oliveira v Lopes",
+      "rightsStatus": "unverified",
+      "fetchedAt": "2026-12-21T19:17:46.133Z",
+      "originalWidth": 1200,
+      "originalHeight": 624
+    },
+    "imageWidth": 1200,
+    "imageHeight": 675,
+    "illustration": false,
+    "slug": "l-ufc-invitee-a-faire-du-titre-bmf-une-ceinture-ouverte-a-tous-les-poids",
+    "title": "L’UFC invitée à faire du titre BMF une ceinture ouverte à tous les poids",
+    "excerpt": "Un auteur de MMA Fighting propose une ceinture BMF sans catégorie de poids et souhaite réserver les titres de division aux meilleurs prétendants.",
+    "category": "actualites",
+    "kicker": "UFC · Proposition",
+    "date": "2026-12-21",
+    "publishedAt": "2026-12-21T19:16:56.578Z",
+    "verifiedAt": "2026-12-21T19:16:56.578Z",
+    "sourcePublishedAt": "2026-12-21T14:00:00.000Z",
+    "status": "published",
+    "author": "Rédaction PRISE MMA",
+    "readTime": "2 min",
+    "originalReporting": false,
+    "content": [
+      "<p class=\"lead\">Dans un mailbag publié par MMA Fighting, son auteur propose de redéfinir le titre BMF de l’UFC comme une ceinture ouverte à tous les poids, associée à l’esprit (« vibes ») plutôt qu’à une division.</p>",
+      "<h2>Une ceinture sans limite de poids</h2>",
+      "<p>Selon lui, les combattants savent quel adversaire ils acceptent en signant leur contrat ; il ne voit donc pas de raison d’imposer une limite de poids à ces combats. Il estime qu’un refus motivé par le poids de l’adversaire ne correspondrait pas à l’esprit de cette ceinture.</p>",
+      "<h2>Des titres de division réservés aux prétendants méritants</h2>",
+      "<p>L’auteur défend aussi une séparation avec les ceintures des catégories : celles-ci devraient revenir aux prétendants les mieux placés, dans une logique de mérite.</p>",
+      "<h2>Diego Lopes cité en exemple</h2>",
+      "<p>Le titre BMF pourrait alors servir à donner une autre chance à un combattant que l’UFC souhaite voir disputer une ceinture. L’auteur cite Diego Lopes comme exemple, après sa victoire face à Charles Oliveira pour le titre BMF. Il présente cette organisation comme une proposition, et non comme une décision de l’UFC.</p>"
+    ],
+    "sources": [
+      {
+        "name": "MMA Fighting",
+        "title": "Mailbag: A new proposal for what the BMF belt should be",
+        "url": "https://mmafighting.com/ufc/527366/mailbag-a-new-proposal-for-what-the-bmf-belt-should-be",
+        "publishedAt": "2026-12-21T14:00:00.000Z",
+        "retrievedAt": "2026-12-21T19:16:56.578Z",
+        "bodyHash": "7cdaf57ea422a4de157180f0448675a1f108017a3c5b4462343a85f7284cb1a2"
+      }
+    ],
+    "editorialReview": {
+      "method": "source-grounded-draft-and-independent-review",
+      "verifiedAt": "2026-12-21T19:16:56.578Z"
+    },
+    "image": "/assets/editorial/l-ufc-invitee-a-faire-du-titre-bmf-une-ceinture-ouverte-a-tous-les-poids.webp",
+    "publicationBatchId": "2026-12-21T18:00:00.000Z",
+    "evidenceHashes": [
+      {
+        "sourceUrl": "https://mmafighting.com/ufc/527366/mailbag-a-new-proposal-for-what-the-bmf-belt-should-be",
+        "sha256": "3a5f0204eeb3fb636de6101403d27ecd763f4cec26f605054fb789c5d9c85364"
+      },
+      {
+        "sourceUrl": "https://mmafighting.com/ufc/527366/mailbag-a-new-proposal-for-what-the-bmf-belt-should-be",
+        "sha256": "e787424aa817239edfeda655f7d36f480ac4e953b0926b60a2b75c9da54b198e"
+      },
+      {
+        "sourceUrl": "https://mmafighting.com/ufc/527366/mailbag-a-new-proposal-for-what-the-bmf-belt-should-be",
+        "sha256": "16ab68013d5f0bc1228a1ddeb56753e9db4ce3a344502d51477db3099b9c4048"
+      }
+    ]
+  },
+  {
+    "newsKey": "cedric-doumbe-jordan-zebo-oualy-tandia",
+    "imageAlt": "Photographie publiée par La Sueur avec son article source.",
+    "imageCaption": "Photographie publiée par La Sueur avec son article. Crédit : La Sueur.",
+    "imageCredit": "La Sueur",
+    "imageSource": {
+      "url": "https://lasueur.com/wp-content/uploads/2025/10/cedric-doumbe-oualy-tandia.jpg",
+      "ogImageUrl": "https://lasueur.com/wp-content/uploads/2025/10/cedric-doumbe-oualy-tandia.jpg",
+      "pageUrl": "https://lasueur.com/cedric-doumbe-reagit-a-la-defaite-de-oualy-tandia-au-pfl-lyon-il-passe-meme-pas-jordan-zebo-21-12-2026",
+      "publisher": "La Sueur",
+      "credit": "La Sueur",
+      "creditBasis": "source-publisher-only",
+      "sourceImageAlt": null,
+      "rightsStatus": "unverified",
+      "fetchedAt": "2026-12-21T19:18:44.566Z",
+      "originalWidth": 1200,
+      "originalHeight": 675
+    },
+    "imageWidth": 1200,
+    "imageHeight": 675,
+    "illustration": false,
+    "slug": "cedric-doumbe-estime-qu-oualy-tandia-ne-battrait-pas-jordan-zebo",
+    "title": "Cédric Doumbé estime qu’Oualy Tandia ne battrait pas Jordan Zebo",
+    "excerpt": "Après la défaite d’Oualy Tandia contre Alex Lohoré au PFL Lyon, Cédric Doumbé affirme que le Français ne battrait pas Jordan Zebo.",
+    "category": "actualites",
+    "kicker": "PFL · Réaction",
+    "date": "2026-12-21",
+    "publishedAt": "2026-12-21T19:16:56.578Z",
+    "verifiedAt": "2026-12-21T19:16:56.578Z",
+    "sourcePublishedAt": "2026-12-21T10:57:00.000Z",
+    "status": "published",
+    "author": "Rédaction PRISE MMA",
+    "readTime": "2 min",
+    "originalReporting": false,
+    "content": [
+      "<p class=\"lead\">Oualy Tandia a perdu son invincibilité face à Alex Lohoré, le 19 décembre, au PFL Lyon. Pour sa deuxième sortie dans l’organisation, le Français s’est incliné par décision partagée après trois rounds disputés.</p>",
+      "<h2>Une décision partagée après trois rounds</h2>",
+      "<p>Lohoré a notamment amené Tandia au sol lors des deux premières reprises. Deux juges ont donné la victoire à Lohoré, sur le score de 29-28, tandis que le troisième a rendu le même score en faveur de Tandia.</p>",
+      "<h2>La réaction de Doumbé sur Snapchat</h2>",
+      "<p>Selon La Sueur, Cédric Doumbé a réagi sur Snapchat aux questions d’abonnés sur la prestation de Tandia. Il a estimé que celui-ci ne passerait pas Jordan Zebo et a contesté l’idée de le placer dans la même discussion que plusieurs combattants qu’il a cités.</p>",
+      "<h2>Un précédent face à Jordan Zebo</h2>",
+      "<p>Doumbé avait battu Zebo par K.-O. en neuf secondes lors de ses débuts au PFL Paris, en septembre 2023. Il n’a en revanche jamais affronté Lohoré en combat officiel, malgré sa volonté passée d’obtenir un duel et les échanges publics entre les deux hommes.</p>"
+    ],
+    "sources": [
+      {
+        "name": "La Sueur",
+        "title": "Cédric Doumbé réagit à la défaite de Oualy Tandia au PFL Lyon : « il passe même pas Jordan Zebo »",
+        "url": "https://lasueur.com/cedric-doumbe-reagit-a-la-defaite-de-oualy-tandia-au-pfl-lyon-il-passe-meme-pas-jordan-zebo-21-12-2026",
+        "publishedAt": "2026-12-21T10:57:00.000Z",
+        "retrievedAt": "2026-12-21T19:16:56.578Z",
+        "bodyHash": "be18dd65ca997491d1859f2afbca384057ae8dea4cf0447cfd29c4c90e209860"
+      }
+    ],
+    "editorialReview": {
+      "method": "source-grounded-draft-and-independent-review",
+      "verifiedAt": "2026-12-21T19:16:56.578Z"
+    },
+    "image": "/assets/editorial/cedric-doumbe-estime-qu-oualy-tandia-ne-battrait-pas-jordan-zebo.webp",
+    "publicationBatchId": "2026-12-21T18:00:00.000Z",
+    "evidenceHashes": [
+      {
+        "sourceUrl": "https://lasueur.com/cedric-doumbe-reagit-a-la-defaite-de-oualy-tandia-au-pfl-lyon-il-passe-meme-pas-jordan-zebo-21-12-2026",
+        "sha256": "2985edec23c24a67311849fd964cc4e882a65e6708748c2c56328c09545268d0"
+      },
+      {
+        "sourceUrl": "https://lasueur.com/cedric-doumbe-reagit-a-la-defaite-de-oualy-tandia-au-pfl-lyon-il-passe-meme-pas-jordan-zebo-21-12-2026",
+        "sha256": "0a74cc2b4a473849b74637424f86ddac68347c17bf02e46772313c89857dcb8c"
+      },
+      {
+        "sourceUrl": "https://lasueur.com/cedric-doumbe-reagit-a-la-defaite-de-oualy-tandia-au-pfl-lyon-il-passe-meme-pas-jordan-zebo-21-12-2026",
+        "sha256": "e56d67d92c4bb1d72cf40554f389154d5954c6b153b92840df0c4ffd1c60e749"
+      },
+      {
+        "sourceUrl": "https://lasueur.com/cedric-doumbe-reagit-a-la-defaite-de-oualy-tandia-au-pfl-lyon-il-passe-meme-pas-jordan-zebo-21-12-2026",
+        "sha256": "0b3218cbf991f8c89c0d7515e468ef2e75f945e8506009f018ae193a474bd724"
+      }
+    ]
+  },
+  {
+    "newsKey": "georges-st-pierre-suggere-mcgregor-a-gaethje",
+    "imageAlt": "Photographie publiée par ActuMMA avec son article source.",
+    "imageCaption": "Photographie publiée par ActuMMA avec son article. Crédit : ActuMMA.",
+    "imageCredit": "ActuMMA",
+    "imageSource": {
+      "url": "https://www.actumma.com/wp-content/uploads/2026/12/justin-gaethje-prochain-adversaire-georges-st-pierre-ufc.jpg",
+      "ogImageUrl": "https://www.actumma.com/wp-content/uploads/2026/12/justin-gaethje-prochain-adversaire-georges-st-pierre-ufc.jpg",
+      "pageUrl": "https://actumma.com/georges-st-pierre-conseille-a-justin-gaethje-daffronter-un-adversaire-inattendu-a-lufc/196048",
+      "publisher": "ActuMMA",
+      "credit": "ActuMMA",
+      "creditBasis": "source-publisher-only",
+      "sourceImageAlt": null,
+      "rightsStatus": "unverified",
+      "fetchedAt": "2026-12-21T19:19:00.488Z",
+      "originalWidth": 1200,
+      "originalHeight": 675
+    },
+    "imageWidth": 1200,
+    "imageHeight": 675,
+    "illustration": false,
+    "slug": "georges-st-pierre-suggere-conor-mcgregor-comme-adversaire-a-justin-gaethje",
+    "title": "Georges St-Pierre suggère Conor McGregor comme adversaire à Justin Gaethje",
+    "excerpt": "Georges St-Pierre suggère Conor McGregor à Justin Gaethje si celui-ci poursuit sa carrière. Aucun combat n’a été annoncé.",
+    "category": "actualites",
+    "kicker": "UFC · Conseil",
+    "date": "2026-12-21",
+    "publishedAt": "2026-12-21T19:16:56.578Z",
+    "verifiedAt": "2026-12-21T19:16:56.578Z",
+    "sourcePublishedAt": "2026-12-21T07:37:46.000Z",
+    "status": "published",
+    "author": "Rédaction PRISE MMA",
+    "readTime": "2 min",
+    "originalReporting": false,
+    "content": [
+      "<p class=\"lead\">Georges St-Pierre a suggéré à Justin Gaethje un adversaire à envisager s’il choisit de poursuivre sa carrière : Conor McGregor. Il s’agit d’un souhait personnel de l’ancien champion, pas de l’annonce d’un combat. Gaethje n’a pas encore rendu publique sa décision.</p>",
+      "<h2>St-Pierre préfère une retraite au sommet</h2>",
+      "<p>Dans un entretien accordé à Helen Yee, Georges St-Pierre a expliqué qu’il aimerait voir Gaethje combattre de nouveau, tout en préférant qu’il prenne sa retraite au sommet. Il a aussi insisté sur l’importance que le combattant reste en bonne santé et ait toujours l’envie de reprendre. ActuMMA rapporte ces propos.</p>",
+      "<h2>Deux catégories de poids évoquées</h2>",
+      "<p>Dans ce même entretien, St-Pierre a précisé que, s’il était à la place de Gaethje et souhaitait remonter dans l’octogone, il choisirait McGregor comme adversaire. Il a évoqué deux catégories possibles, à 70 kg ou à 77 kg, sans présenter l’affiche comme convenue.</p>",
+      "<h2>La décision de Gaethje reste inconnue du public</h2>",
+      "<p>Le flou demeure autour de l’avenir de Gaethje, qui envisage notamment la retraite. Dana White a indiqué que le combattant avait communiqué sa décision à l’UFC, mais qu’il préférait le laisser l’annoncer lui-même. La suggestion de St-Pierre ne confirme donc ni un retour ni un duel avec McGregor.</p>"
+    ],
+    "sources": [
+      {
+        "name": "ActuMMA",
+        "title": "Georges St-Pierre conseille à Justin Gaethje d’affronter un adversaire inattendu à l’UFC",
+        "url": "https://actumma.com/georges-st-pierre-conseille-a-justin-gaethje-daffronter-un-adversaire-inattendu-a-lufc/196048",
+        "publishedAt": "2026-12-21T07:37:46.000Z",
+        "retrievedAt": "2026-12-21T19:16:56.578Z",
+        "bodyHash": "d0af079c2239cf44ab70ce678e37c04a2feaef7a751efee51c6e40a4101bc51e"
+      }
+    ],
+    "editorialReview": {
+      "method": "source-grounded-draft-and-independent-review",
+      "verifiedAt": "2026-12-21T19:16:56.578Z"
+    },
+    "image": "/assets/editorial/georges-st-pierre-suggere-conor-mcgregor-comme-adversaire-a-justin-gaethje.webp",
+    "publicationBatchId": "2026-12-21T18:00:00.000Z",
+    "evidenceHashes": [
+      {
+        "sourceUrl": "https://actumma.com/georges-st-pierre-conseille-a-justin-gaethje-daffronter-un-adversaire-inattendu-a-lufc/196048",
+        "sha256": "8bb25eb0e81d8d0b6f8d6d6d098637d7f61063e4810914febad1903c2bc0a4b7"
+      },
+      {
+        "sourceUrl": "https://actumma.com/georges-st-pierre-conseille-a-justin-gaethje-daffronter-un-adversaire-inattendu-a-lufc/196048",
+        "sha256": "c9bcd9a179ad507c9eb3b8f41fa1b03681f8f7d813e049803ebd0ad2760d2309"
+      },
+      {
+        "sourceUrl": "https://actumma.com/georges-st-pierre-conseille-a-justin-gaethje-daffronter-un-adversaire-inattendu-a-lufc/196048",
+        "sha256": "9100ce6a026dc3cfb32c4f39794579edc6102fe0e6928dade46ce921f504fddc"
+      }
+    ]
+  },
+  {
+    "newsKey": "merab-dvalishvili-vise-song-yadong",
+    "imageAlt": "Photographie publiée par La Sueur avec son article source.",
+    "imageCaption": "Photographie publiée par La Sueur avec son article. Crédit : La Sueur.",
+    "imageCredit": "La Sueur",
+    "imageSource": {
+      "url": "https://lasueur.com/wp-content/uploads/2026/12/merab-dvalishvili-prochain-adversaire-ufc.webp",
+      "ogImageUrl": "https://lasueur.com/wp-content/uploads/2026/12/merab-dvalishvili-prochain-adversaire-ufc.webp",
+      "pageUrl": "https://lasueur.com/merab-dvalishvili-confirme-prochain-adversaire-ufc-21-12-2026",
+      "publisher": "La Sueur",
+      "credit": "La Sueur",
+      "creditBasis": "source-publisher-only",
+      "sourceImageAlt": null,
+      "rightsStatus": "unverified",
+      "fetchedAt": "2026-12-21T19:19:33.491Z",
+      "originalWidth": 1200,
+      "originalHeight": 675
+    },
+    "imageWidth": 1200,
+    "imageHeight": 675,
+    "illustration": false,
+    "slug": "merab-dvalishvili-vise-song-yadong-pour-son-retour-a-l-ufc",
+    "title": "Merab Dvalishvili vise Song Yadong pour son retour à l’UFC",
+    "excerpt": "Merab Dvalishvili désigne Song Yadong comme l’adversaire qu’il souhaite pour son retour à l’UFC, envisagé en 2027.",
+    "category": "actualites",
+    "kicker": "UFC · Adversaire souhaité",
+    "date": "2026-12-21",
+    "publishedAt": "2026-12-21T19:16:56.578Z",
+    "verifiedAt": "2026-12-21T19:16:56.578Z",
+    "sourcePublishedAt": "2026-12-21T06:15:00.000Z",
+    "status": "published",
+    "author": "Rédaction PRISE MMA",
+    "readTime": "2 min",
+    "originalReporting": false,
+    "content": [
+      "<p class=\"lead\">Merab Dvalishvili a ciblé Song Yadong pour son prochain combat. L’ancien champion des poids coqs souhaite affronter le Chinois lors de son retour dans l’octogone, qu’il envisage en 2027. Il s’agit pour l’heure d’une affiche voulue par les combattants, et non d’un combat annoncé comme officiel.</p>",
+      "<h2>Un adversaire choisi pour rebondir</h2>",
+      "<p>Dvalishvili sort d’une trilogie contre Petr Yan, qu’il a perdue à deux reprises. Alors que Sean O’Malley semble en position de briguer la prochaine chance au titre contre Yan en 2027, le Géorgien s’attend à devoir repasser par une étape de challenger avant d’espérer une quatrième confrontation.</p>",
+      "<h2>Une déclaration au micro de Home Of Fight</h2>",
+      "<p>Dans une déclaration rapportée par La Sueur après son intervention au micro de Home Of Fight, Dvalishvili a expliqué vouloir affronter Song Yadong, qu’il juge être le bon adversaire pour lui actuellement. Il a également mis en avant la puissance de frappe du Chinois et son propre menton, et dit vouloir éprouver cette opposition.</p>",
+      "<h2>Song Yadong aurait donné son accord</h2>",
+      "<p>La Sueur précise que Song Yadong a déjà accepté publiquement cette affiche. Le combattant chinois est présenté comme le numéro trois de la catégorie. Les deux hommes ayant exprimé leur envie de s’affronter, Dvalishvili estime que ce duel entre un striker et un lutteur serait un combat que le public voudrait voir.</p>"
+    ],
+    "sources": [
+      {
+        "name": "La Sueur",
+        "title": "Merab Dvalishvili confirme son prochain adversaire à l’UFC",
+        "url": "https://lasueur.com/merab-dvalishvili-confirme-prochain-adversaire-ufc-21-12-2026",
+        "publishedAt": "2026-12-21T06:15:00.000Z",
+        "retrievedAt": "2026-12-21T19:16:56.578Z",
+        "bodyHash": "5451ec5a165e12416157f853e9f87c832d9355996c18eaefce3a39c5cf79b7ef"
+      }
+    ],
+    "editorialReview": {
+      "method": "source-grounded-draft-and-independent-review",
+      "verifiedAt": "2026-12-21T19:16:56.578Z"
+    },
+    "image": "/assets/editorial/merab-dvalishvili-vise-song-yadong-pour-son-retour-a-l-ufc.webp",
+    "publicationBatchId": "2026-12-21T18:00:00.000Z",
+    "evidenceHashes": [
+      {
+        "sourceUrl": "https://lasueur.com/merab-dvalishvili-confirme-prochain-adversaire-ufc-21-12-2026",
+        "sha256": "4c8951968103139b16e553ae5221b2da2a3ab8bf909d871e6832287fa95d7441"
+      },
+      {
+        "sourceUrl": "https://lasueur.com/merab-dvalishvili-confirme-prochain-adversaire-ufc-21-12-2026",
+        "sha256": "6b9229a9dd9e8c73db5391e3746675aa114d2453da9f3b5197a22951e9dd604d"
+      }
+    ]
+  },
+  {
+    "newsKey": "taylor-lapilus-premier-champion-bantamweight-pfl",
+    "imageAlt": "Photographie publiée par ActuMMA avec son article source.",
+    "imageCaption": "Photographie publiée par ActuMMA avec son article. Crédit : ActuMMA.",
+    "imageCredit": "ActuMMA",
+    "imageSource": {
+      "url": "https://www.actumma.com/wp-content/uploads/2026/12/pfl-lyon-lapilus-mckee-resultats.jpg",
+      "ogImageUrl": "https://www.actumma.com/wp-content/uploads/2026/12/pfl-lyon-lapilus-mckee-resultats.jpg",
+      "pageUrl": "https://actumma.com/pfl-lyon-lapilus-vs-mckee-atangana-vs-battle-tous-les-resultats/195959",
+      "publisher": "ActuMMA",
+      "credit": "ActuMMA",
+      "creditBasis": "source-publisher-only",
+      "sourceImageAlt": null,
+      "rightsStatus": "unverified",
+      "fetchedAt": "2026-12-21T19:19:50.122Z",
+      "originalWidth": 1200,
+      "originalHeight": 675
+    },
+    "imageWidth": 1200,
+    "imageHeight": 675,
+    "illustration": false,
+    "slug": "taylor-lapilus-devient-le-premier-champion-bantamweight-du-pfl",
+    "title": "Taylor Lapilus devient le premier champion bantamweight du PFL",
+    "excerpt": "Taylor Lapilus a battu Mitch McKee par TKO en 16 secondes à Lyon et devient le premier champion bantamweight de l’histoire du PFL.",
+    "category": "actualites",
+    "kicker": "PFL · Résultats",
+    "date": "2026-12-21",
+    "publishedAt": "2026-12-21T19:16:56.578Z",
+    "verifiedAt": "2026-12-21T19:16:56.578Z",
+    "sourcePublishedAt": "2026-12-21T05:01:00.000Z",
+    "status": "published",
+    "author": "Rédaction PRISE MMA",
+    "readTime": "2 min",
+    "originalReporting": false,
+    "content": [
+      "<p class=\"lead\">Le PFL a tenu son événement lyonnais à la LDLC Arena le samedi 19 décembre, avec quatorze combats au programme. Dans son compte rendu, ActuMMA rapporte que Taylor Lapilus a battu Mitch McKee par TKO dès le premier round, en 16 secondes. Cette victoire fait de Lapilus le premier champion bantamweight de l’histoire de l’organisation.</p>",
+      "<h2>Les résultats de la carte principale</h2>",
+      "<p>Lors du combat co-principal, Bryan Battle a soumis Boris Mbarga Atangana par étranglement arrière à 4 min 19 s du premier round. Abdoul Abdouraguimov a également gagné par soumission, face à Andreeas Binder, avec un étranglement bras-tête au premier round. Alex Lohoré a pris la décision partagée contre Oualy Tandia, tandis que Fabian Edwards a soumis Ilian Bouafia au premier round.</p>",
+      "<h2>Les principaux résultats des préliminaires</h2>",
+      "<p>Bafodé Gassama a mis Coby Bradford KO en huit secondes. Baris Adiguzel a battu Jack Cartwright par TKO au deuxième round, et Bryce Meredith a obtenu une décision unanime contre Dean Garnett. Zakaria Hamou a soumis Amin Bouazza, tandis que Mathilde Aschenbrenner a gagné par soumission. Brandon Brachet, Mauricio Partida, Gocha Shainidze et Stiven Shehu ont eux aussi remporté leur combat avant la limite.</p>",
+      "<h2>Le PFL passera sous la bannière MVP</h2>",
+      "<p>Le compte rendu d’ActuMMA indique enfin que l’organisation évoluera sous la bannière de Most Valuable Promotions (MVP) à compter du 1er janvier 2027. La soirée lyonnaise intervient ainsi avant ce changement de bannière annoncé dans l’article.</p>"
+    ],
+    "sources": [
+      {
+        "name": "ActuMMA",
+        "title": "PFL Lyon – Lapilus vs McKee + Atangana vs Battle : Tous les résultats",
+        "url": "https://actumma.com/pfl-lyon-lapilus-vs-mckee-atangana-vs-battle-tous-les-resultats/195959",
+        "publishedAt": "2026-12-21T05:01:00.000Z",
+        "retrievedAt": "2026-12-21T19:16:56.578Z",
+        "bodyHash": "6afd2f9b13b167d50c11075e4733dab0cb117a5578a04fba59471f498b11c2f3"
+      }
+    ],
+    "editorialReview": {
+      "method": "source-grounded-draft-and-independent-review",
+      "verifiedAt": "2026-12-21T19:16:56.578Z"
+    },
+    "image": "/assets/editorial/taylor-lapilus-devient-le-premier-champion-bantamweight-du-pfl.webp",
+    "publicationBatchId": "2026-12-21T18:00:00.000Z",
+    "evidenceHashes": [
+      {
+        "sourceUrl": "https://actumma.com/pfl-lyon-lapilus-vs-mckee-atangana-vs-battle-tous-les-resultats/195959",
+        "sha256": "31eca81add19bb03057a2220eefba324bcc8c243376161141e075c3d10ddb2af"
+      },
+      {
+        "sourceUrl": "https://actumma.com/pfl-lyon-lapilus-vs-mckee-atangana-vs-battle-tous-les-resultats/195959",
+        "sha256": "855639b8d7248750a0c4cb77688e8e44ea9b3e9f1dcaef9e8f5894175b6961fb"
+      }
+    ]
+  },
+  {
     "newsKey": "tommy-mcmillen-sachets-substance-presumee-cocaine",
     "imageAlt": "Tommy McMillen",
     "imageCaption": "Photographie publiée par MMA Fighting avec son article. Crédit : MMA Fighting.",
