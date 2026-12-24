@@ -1,5 +1,449 @@
 [
   {
+    "newsKey": "joe-rogan-explique-son-absence-de-reaction-a-josh-hokit",
+    "imageAlt": "Josh Hokit et Joe Rogan",
+    "imageCaption": "Photographie publiée par MMA Fighting avec son article. Crédit : MMA Fighting.",
+    "imageCredit": "MMA Fighting",
+    "imageSource": {
+      "url": "https://platform.mmafighting.com/wp-content/uploads/sites/109/2026/04/gettyimages-2258017161.jpg?quality=90&strip=all&crop=0%2C1.7663605941682%2C100%2C78.538814532646&w=1200",
+      "ogImageUrl": "https://platform.mmafighting.com/wp-content/uploads/sites/109/2026/04/gettyimages-2258017161.jpg?quality=90&strip=all&crop=0%2C1.7663605941682%2C100%2C78.538814532646&w=1200",
+      "pageUrl": "https://mmafighting.com/ufc/527832/joe-rogan-responds-to-criticism-for-not-calling-out-josh-hokit-after-michelle-obama-comments-what-the-fck-am-i-going-to-say",
+      "publisher": "MMA Fighting",
+      "credit": "MMA Fighting",
+      "creditBasis": "source-publisher-only",
+      "sourceImageAlt": "Josh Hokit and Joe Rogan",
+      "rightsStatus": "unverified",
+      "fetchedAt": "2026-12-24T19:41:57.903Z",
+      "originalWidth": 1200,
+      "originalHeight": 623
+    },
+    "imageWidth": 1200,
+    "imageHeight": 675,
+    "illustration": false,
+    "slug": "joe-rogan-explique-son-absence-de-reaction-apres-les-propos-de-josh-hokit",
+    "title": "Joe Rogan explique son absence de réaction après les propos de Josh Hokit",
+    "excerpt": "Sur son podcast, Joe Rogan a expliqué pourquoi il n’avait pas repris Josh Hokit après ses propos sur Michelle Obama et a défendu son rôle d’intervieweur.",
+    "category": "actualites",
+    "kicker": "UFC · Réaction",
+    "date": "2026-12-24",
+    "publishedAt": "2026-12-24T19:40:51.478Z",
+    "verifiedAt": "2026-12-24T19:40:51.478Z",
+    "sourcePublishedAt": "2026-12-24T14:00:00.000Z",
+    "status": "published",
+    "author": "Rédaction PRISE MMA",
+    "readTime": "2 min",
+    "originalReporting": false,
+    "content": [
+      "<p class=\"lead\">Joe Rogan a répondu aux critiques sur son absence de réaction après les propos de Josh Hokit. Dans des déclarations tenues sur son podcast et rapportées par MMA Fighting, le commentateur a expliqué qu’il ne voyait pas quoi dire au combattant juste après sa victoire contre Derrick Lewis.</p>",
+      "<h2>Les propos de Hokit après son combat</h2>",
+      "<p>En juin, après avoir battu Derrick Lewis à l’UFC White House, Hokit avait tenu au micro des propos insultants visant Michelle Obama. La séquence avait suscité de vives réactions. Dana White avait ensuite appelé personnellement Barack Obama pour lui présenter des excuses. Rogan, lui, avait été critiqué pour ne pas avoir contesté Hokit pendant l’interview d’après-combat.</p>",
+      "<h2>Rogan décrit son rôle d’intervieweur</h2>",
+      "<p>Sur son podcast, Rogan a expliqué que son travail consiste alors à faire parler le combattant de sa performance et à mettre celle-ci en valeur. Il dit chercher à l’interroger sur ce qui s’est passé dans le combat, notamment sur les moments difficiles qu’il a traversés, plutôt qu’à contester ses propos.</p>",
+      "<h2>Le marketing évoqué par Rogan</h2>",
+      "<p>Rogan a aussi dit regretter que Hokit ait dû tenir de tels propos pour attirer l’attention. Il estime toutefois que ce choix peut être judicieux d’un point de vue marketing. Cette remarque s’ajoute à son explication sur les raisons pour lesquelles il n’a pas confronté le combattant après le combat.</p>"
+    ],
+    "sources": [
+      {
+        "name": "MMA Fighting",
+        "title": "Joe Rogan responds to criticism for not calling out Josh Hokit after Michelle Obama comments: ‘What the f*ck am I going to say?’",
+        "url": "https://mmafighting.com/ufc/527832/joe-rogan-responds-to-criticism-for-not-calling-out-josh-hokit-after-michelle-obama-comments-what-the-fck-am-i-going-to-say",
+        "publishedAt": "2026-12-24T14:00:00.000Z",
+        "retrievedAt": "2026-12-24T19:40:51.478Z",
+        "bodyHash": "c1eab180958924432ef1a4136cfb4c3ce373fc56e38c53a835280c3298cd4881"
+      }
+    ],
+    "editorialReview": {
+      "method": "source-grounded-draft-and-independent-review",
+      "verifiedAt": "2026-12-24T19:40:51.478Z"
+    },
+    "image": "/assets/editorial/joe-rogan-explique-son-absence-de-reaction-apres-les-propos-de-josh-hokit.webp",
+    "publicationBatchId": "2026-12-24T18:00:00.000Z",
+    "evidenceHashes": [
+      {
+        "sourceUrl": "https://mmafighting.com/ufc/527832/joe-rogan-responds-to-criticism-for-not-calling-out-josh-hokit-after-michelle-obama-comments-what-the-fck-am-i-going-to-say",
+        "sha256": "47fc8067e5313754b531c1a1bb4f06d5c9ac51407b4911b18d8d7a4391fb519b"
+      },
+      {
+        "sourceUrl": "https://mmafighting.com/ufc/527832/joe-rogan-responds-to-criticism-for-not-calling-out-josh-hokit-after-michelle-obama-comments-what-the-fck-am-i-going-to-say",
+        "sha256": "d26dc6b2b1ee0d9ce2a47cc1f7294a134be0776279f0842c4ec65bb757403d3a"
+      },
+      {
+        "sourceUrl": "https://mmafighting.com/ufc/527832/joe-rogan-responds-to-criticism-for-not-calling-out-josh-hokit-after-michelle-obama-comments-what-the-fck-am-i-going-to-say",
+        "sha256": "991d96b92f3d5bf58e40429293768d4b5e515a9790f6384779624e6f2b3a98fc"
+      }
+    ]
+  },
+  {
+    "newsKey": "dustin-poirier-lesions-cerebrales-irreversibles",
+    "imageAlt": "Photographie publiée par ActuMMA avec son article source.",
+    "imageCaption": "Photographie publiée par ActuMMA avec son article. Crédit : ActuMMA.",
+    "imageCredit": "ActuMMA",
+    "imageSource": {
+      "url": "https://www.actumma.com/wp-content/uploads/2026/12/dustin-poirier-ufc.jpg",
+      "ogImageUrl": "https://www.actumma.com/wp-content/uploads/2026/12/dustin-poirier-ufc.jpg",
+      "pageUrl": "https://actumma.com/dustin-poirier-revele-les-lourdes-sequelles-de-sa-carriere-a-lufc/196116",
+      "publisher": "ActuMMA",
+      "credit": "ActuMMA",
+      "creditBasis": "source-publisher-only",
+      "sourceImageAlt": null,
+      "rightsStatus": "unverified",
+      "fetchedAt": "2026-12-24T19:42:32.825Z",
+      "originalWidth": 1200,
+      "originalHeight": 675
+    },
+    "imageWidth": 1200,
+    "imageHeight": 675,
+    "illustration": false,
+    "slug": "dustin-poirier-dit-souffrir-de-lesions-cerebrales-irreversibles",
+    "title": "Dustin Poirier dit souffrir de lésions cérébrales irréversibles",
+    "excerpt": "Dustin Poirier affirme que des examens ont révélé des lésions cérébrales irréversibles. Il ignore quand elles sont apparues et à quelle vitesse elles ont évolué.",
+    "category": "actualites",
+    "kicker": "UFC · Témoignage",
+    "date": "2026-12-24",
+    "publishedAt": "2026-12-24T19:40:51.478Z",
+    "verifiedAt": "2026-12-24T19:40:51.478Z",
+    "sourcePublishedAt": "2026-12-24T08:46:08.000Z",
+    "status": "published",
+    "author": "Rédaction PRISE MMA",
+    "readTime": "2 min",
+    "originalReporting": false,
+    "content": [
+      "<p class=\"lead\">Dans un entretien avec Ken Rideout, Dustin Poirier est revenu sur les conséquences de sa carrière sur sa santé. Selon ActuMMA, l’ancien champion intérimaire de l’UFC affirme que des examens médicaux ont révélé des lésions cérébrales irréversibles.</p>",
+      "<h2>Des changements d’humeur après un combat</h2>",
+      "<p>Poirier situe les premiers changements d’humeur dans les semaines qui ont suivi son combat contre Eddie Alvarez, en mai 2017. Il raconte avoir connu des alternances inexpliquées entre joie et tristesse. Son épouse lui avait alors fait remarquer que quelque chose n’allait pas.</p>",
+      "<h2>Une origine et une évolution incertaines</h2>",
+      "<p>L’ancien combattant décrit des difficultés de communication entre les deux côtés de son cerveau et une cloison qui se séparerait à cause des traumatismes. Selon son récit, le médecin ne peut établir à quelle vitesse les lésions sont apparues. Il ne sait pas non plus si elles sont dues à tous ses combats ou seulement aux trois derniers.</p>",
+      "<h2>Un traitement désormais arrêté</h2>",
+      "<p>Poirier a également indiqué avoir consulté des psychologues et suivi un traitement médicamenteux, qu’il a depuis arrêté. Il a évoqué la difficulté de retrouver dans son quotidien les émotions que lui procurait la compétition.</p>"
+    ],
+    "sources": [
+      {
+        "name": "ActuMMA",
+        "title": "Dustin Poirier révèle les lourdes séquelles de sa carrière à l’UFC",
+        "url": "https://actumma.com/dustin-poirier-revele-les-lourdes-sequelles-de-sa-carriere-a-lufc/196116",
+        "publishedAt": "2026-12-24T08:46:08.000Z",
+        "retrievedAt": "2026-12-24T19:40:51.478Z",
+        "bodyHash": "3599740b2704678a5d402f30b52319be5e3fe90a240c2973245bc94ea6ef1b79"
+      }
+    ],
+    "editorialReview": {
+      "method": "source-grounded-draft-and-independent-review",
+      "verifiedAt": "2026-12-24T19:40:51.478Z"
+    },
+    "image": "/assets/editorial/dustin-poirier-dit-souffrir-de-lesions-cerebrales-irreversibles.webp",
+    "publicationBatchId": "2026-12-24T18:00:00.000Z",
+    "evidenceHashes": [
+      {
+        "sourceUrl": "https://actumma.com/dustin-poirier-revele-les-lourdes-sequelles-de-sa-carriere-a-lufc/196116",
+        "sha256": "90826be3f666180d6680d7fde5ea846be672b616dbc456a2658d249590831221"
+      },
+      {
+        "sourceUrl": "https://actumma.com/dustin-poirier-revele-les-lourdes-sequelles-de-sa-carriere-a-lufc/196116",
+        "sha256": "829640dbe8033497cb17845ddd0d0d9efaa9367a7ecfe7a8d82c509d0cac2722"
+      },
+      {
+        "sourceUrl": "https://actumma.com/dustin-poirier-revele-les-lourdes-sequelles-de-sa-carriere-a-lufc/196116",
+        "sha256": "8b99b20630c4e7430f80ad029f83d5b87ebf9ac7399c68c7935927f71a03f72f"
+      }
+    ]
+  },
+  {
+    "newsKey": "sean-strickland-manque-motivation-defense-ufc-337",
+    "imageAlt": "Chimaev contre Strickland à l’UFC 328.",
+    "imageCaption": "Photographie publiée par MMA Fighting avec son article. Crédit : MMA Fighting.",
+    "imageCredit": "MMA Fighting",
+    "imageSource": {
+      "url": "https://platform.mmafighting.com/wp-content/uploads/sites/109/2026/12/gettyimages-2275399762.jpg?quality=90&strip=all&crop=0%2C10.727784052735%2C100%2C78.544431894531&w=1200",
+      "ogImageUrl": "https://platform.mmafighting.com/wp-content/uploads/sites/109/2026/12/gettyimages-2275399762.jpg?quality=90&strip=all&crop=0%2C10.727784052735%2C100%2C78.544431894531&w=1200",
+      "pageUrl": "https://mmafighting.com/ufc/527824/sean-strickland-says-he-cant-muster-the-fs-to-give-ahead-of-ufc-337-title-defense",
+      "publisher": "MMA Fighting",
+      "credit": "MMA Fighting",
+      "creditBasis": "source-publisher-only",
+      "sourceImageAlt": "UFC 328: Chimaev v Strickland",
+      "rightsStatus": "unverified",
+      "fetchedAt": "2026-12-24T19:43:26.626Z",
+      "originalWidth": 1200,
+      "originalHeight": 623
+    },
+    "imageWidth": 1200,
+    "imageHeight": 675,
+    "illustration": false,
+    "slug": "sean-strickland-dit-manquer-de-motivation-avant-sa-defense-du-titre-a-l-ufc-337",
+    "title": "Sean Strickland dit manquer de motivation avant sa défense du titre à l’UFC 337",
+    "excerpt": "Sean Strickland dit manquer d’envie avant sa défense du titre des moyens contre Nassourdine Imavov, après avoir présenté ses excuses à ses fans.",
+    "category": "actualites",
+    "kicker": "UFC · Déclaration",
+    "date": "2026-12-24",
+    "publishedAt": "2026-12-24T19:40:51.478Z",
+    "verifiedAt": "2026-12-24T19:40:51.478Z",
+    "sourcePublishedAt": "2026-12-23T21:00:00.000Z",
+    "status": "published",
+    "author": "Rédaction PRISE MMA",
+    "readTime": "2 min",
+    "originalReporting": false,
+    "content": [
+      "<p class=\"lead\">Sean Strickland a reconnu qu’il peinait à trouver la motivation avant sa prochaine défense du titre des poids moyens. Le champion a publié une vidéo d’excuses destinée à ses fans, dans laquelle il explique ne pas avoir beaucoup parlé du combat à venir et ne pas réussir à s’y investir pleinement.</p>",
+      "<h2>Des excuses adressées aux fans</h2>",
+      "<p>Selon MMA Fighting, Strickland dit se sentir coupable envers ses supporters et avoir l’impression de les décevoir. Il précise toutefois ne pas éprouver cette culpabilité envers l’UFC. Le combattant affirme qu’il va poursuivre sa préparation et présente à nouveau ses excuses à ses fans.</p>",
+      "<h2>Une revanche contre Nassourdine Imavov</h2>",
+      "<p>Strickland doit défendre sa ceinture contre Nassourdine Imavov en février, lors de l’UFC 337. La rencontre est une revanche. Le champion avait fini par accepter ce combat après un différend contractuel avec l’organisation au sujet de sa rémunération.</p>",
+      "<h2>Un différend avec l’organisation</h2>",
+      "<p>Le média rapporte que le désaccord avait compromis la possibilité de programmer le combat plus tôt. La situation a finalement été suffisamment réglée pour que Strickland accepte l’affrontement. L’UFC 337 est prévu le 20 février au Kia Center, à Orlando.</p>"
+    ],
+    "sources": [
+      {
+        "name": "MMA Fighting",
+        "title": "Sean Strickland says he ‘can’t muster the f***s to give’ ahead of UFC 337 title defense",
+        "url": "https://mmafighting.com/ufc/527824/sean-strickland-says-he-cant-muster-the-fs-to-give-ahead-of-ufc-337-title-defense",
+        "publishedAt": "2026-12-23T21:00:00.000Z",
+        "retrievedAt": "2026-12-24T19:40:51.478Z",
+        "bodyHash": "7aee00dda1b5299807ede04cf1620412fd65b75c41a3b1514d8ee8a1c8e0bd13"
+      }
+    ],
+    "editorialReview": {
+      "method": "source-grounded-draft-and-independent-review",
+      "verifiedAt": "2026-12-24T19:40:51.478Z"
+    },
+    "image": "/assets/editorial/sean-strickland-dit-manquer-de-motivation-avant-sa-defense-du-titre-a-l-ufc-337.webp",
+    "publicationBatchId": "2026-12-24T18:00:00.000Z",
+    "evidenceHashes": [
+      {
+        "sourceUrl": "https://mmafighting.com/ufc/527824/sean-strickland-says-he-cant-muster-the-fs-to-give-ahead-of-ufc-337-title-defense",
+        "sha256": "e70f78079d7fd213fb35635a4eab676371eed40fd7e2aa0b2946aa9d53b075c7"
+      },
+      {
+        "sourceUrl": "https://mmafighting.com/ufc/527824/sean-strickland-says-he-cant-muster-the-fs-to-give-ahead-of-ufc-337-title-defense",
+        "sha256": "6546062cede843433295f0621ab1f333601ec51c805197e539cc894f1f079d66"
+      },
+      {
+        "sourceUrl": "https://mmafighting.com/ufc/527824/sean-strickland-says-he-cant-muster-the-fs-to-give-ahead-of-ufc-337-title-defense",
+        "sha256": "1754d15b2865fdb2227da710fb41887d3c5f6c3259c97227d6f6bcef489cb673"
+      }
+    ]
+  },
+  {
+    "newsKey": "ahmad-hassanzada-reconnu-coupable-affaire-agressions-mineurs",
+    "imageAlt": "Ahmad Hassanzada",
+    "imageCaption": "Photographie publiée par MMA Fighting avec son article. Crédit : MMA Fighting.",
+    "imageCredit": "MMA Fighting",
+    "imageSource": {
+      "url": "https://platform.mmafighting.com/wp-content/uploads/sites/109/2026/12/gettyimages-2172717610.jpg?quality=90&strip=all&crop=0%2C2.3152746414804%2C100%2C78.534031413613&w=1200",
+      "ogImageUrl": "https://platform.mmafighting.com/wp-content/uploads/sites/109/2026/12/gettyimages-2172717610.jpg?quality=90&strip=all&crop=0%2C2.3152746414804%2C100%2C78.534031413613&w=1200",
+      "pageUrl": "https://mmafighting.com/ufc/527781/ex-ufc-signee-ahmad-hassanzada-convicted-on-child-sexual-assault-charges-in-california",
+      "publisher": "MMA Fighting",
+      "credit": "MMA Fighting",
+      "creditBasis": "source-publisher-only",
+      "sourceImageAlt": "Ahmad Hassanzada",
+      "rightsStatus": "unverified",
+      "fetchedAt": "2026-12-24T19:43:42.197Z",
+      "originalWidth": 1200,
+      "originalHeight": 623
+    },
+    "imageWidth": 1200,
+    "imageHeight": 675,
+    "illustration": false,
+    "slug": "ahmad-hassanzada-reconnu-coupable-avec-son-colocataire-dans-une-affaire-d-agressions-sexuelles-sur-m",
+    "title": "Ahmad Hassanzada reconnu coupable avec son colocataire dans une affaire d’agressions sexuelles sur mineurs",
+    "excerpt": "Ahmad Hassanzada et son colocataire Khairullah Kakar ont été reconnus coupables dans une affaire portant sur dix chefs. Hassanzada risque jusqu’à 21 ans de prison.",
+    "category": "actualites",
+    "kicker": "UFC · Affaire judiciaire",
+    "date": "2026-12-24",
+    "publishedAt": "2026-12-24T19:40:51.478Z",
+    "verifiedAt": "2026-12-24T19:40:51.478Z",
+    "sourcePublishedAt": "2026-12-23T20:00:00.000Z",
+    "status": "published",
+    "author": "Rédaction PRISE MMA",
+    "readTime": "2 min",
+    "originalReporting": false,
+    "content": [
+      "<p class=\"lead\">Ahmad Hassanzada, ancien vainqueur du Dana White Contender Series et ex-recrue de l’UFC, a été reconnu coupable avec son colocataire, Khairullah Kakar. Selon MMA Fighting, un jury a déclaré les deux hommes coupables dans une affaire portant sur dix chefs liés à des agressions sexuelles sur mineurs et à la possession de pornographie infantile.</p>",
+      "<h2>Les faits rapportés par les procureurs</h2>",
+      "<p>Dans une déclaration publiée après le verdict et rapportée par MMA Fighting, les procureurs indiquent que les deux hommes ont rencontré deux victimes via les réseaux sociaux entre novembre 2023 et février 2024. Celles-ci avaient 13 et 14 ans. Selon ces éléments, elles avaient accepté de rencontrer les accusés avant d’être agressées sexuellement.</p>",
+      "<h2>Les peines attendues</h2>",
+      "<p>Hassanzada encourt jusqu’à 21 ans de prison. Kakar pourrait, de son côté, être condamné à 36 ans. MMA Fighting rapporte que le prononcé des peines est prévu le 22 janvier.</p>",
+      "<h2>Un contrat UFC interrompu</h2>",
+      "<p>Hassanzada avait signé un contrat avec l’UFC en 2024 après son passage au Contender Series. La promotion l’a libéré après son arrestation initiale, avant qu’il ne fasse ses débuts dans l’organisation.</p>"
+    ],
+    "sources": [
+      {
+        "name": "MMA Fighting",
+        "title": "Ex-UFC signee Ahmad Hassanzada convicted on child sexual assault charges in California",
+        "url": "https://mmafighting.com/ufc/527781/ex-ufc-signee-ahmad-hassanzada-convicted-on-child-sexual-assault-charges-in-california",
+        "publishedAt": "2026-12-23T20:00:00.000Z",
+        "retrievedAt": "2026-12-24T19:40:51.478Z",
+        "bodyHash": "50503ac1905e324c8f1df3846a97431d0110aa713778d97759e4aefa5f3099cc"
+      }
+    ],
+    "editorialReview": {
+      "method": "source-grounded-draft-and-independent-review",
+      "verifiedAt": "2026-12-24T19:40:51.478Z"
+    },
+    "image": "/assets/editorial/ahmad-hassanzada-reconnu-coupable-avec-son-colocataire-dans-une-affaire-d-agressions-sexuelles-sur-m.webp",
+    "publicationBatchId": "2026-12-24T18:00:00.000Z",
+    "evidenceHashes": [
+      {
+        "sourceUrl": "https://mmafighting.com/ufc/527781/ex-ufc-signee-ahmad-hassanzada-convicted-on-child-sexual-assault-charges-in-california",
+        "sha256": "49b7ab64c778da21874970b6f9bea204c482c08558bb54683b24133b27b030a5"
+      },
+      {
+        "sourceUrl": "https://mmafighting.com/ufc/527781/ex-ufc-signee-ahmad-hassanzada-convicted-on-child-sexual-assault-charges-in-california",
+        "sha256": "43d12a98da1811a329cbc765c0d8c9edabefebb06bbd4b09dc2b1aef95d0ccb2"
+      },
+      {
+        "sourceUrl": "https://mmafighting.com/ufc/527781/ex-ufc-signee-ahmad-hassanzada-convicted-on-child-sexual-assault-charges-in-california",
+        "sha256": "2c1d218e29e1554e60945724c78d6960c2399915cacfcaeb517748207ebf2b6d"
+      }
+    ]
+  },
+  {
+    "newsKey": "paddy-pimblett-abandon-regime-apres-retraite",
+    "imageAlt": "Photographie publiée par RMC Sport avec son article source.",
+    "imageCaption": "Photographie publiée par RMC Sport avec son article. Crédit : RMC Sport.",
+    "imageCredit": "RMC Sport",
+    "imageSource": {
+      "url": "https://io-fsly-bfmtv.cdn.nextradiotv.com/P41Eu1AwYcrI6_mWO-4vo80AiyI=/0x106:2048x1258/images/Paddy-Pimblett-lors-de-la-pesee-avant-son-combat-face-a-Benoit-Saint-Denis-en-juillet-2026-2406304.jpg",
+      "ogImageUrl": "https://io-fsly-bfmtv.cdn.nextradiotv.com/P41Eu1AwYcrI6_mWO-4vo80AiyI=/0x106:2048x1258/images/Paddy-Pimblett-lors-de-la-pesee-avant-son-combat-face-a-Benoit-Saint-Denis-en-juillet-2026-2406304.jpg",
+      "pageUrl": "https://rmcsport.bfmtv.com/sports-de-combat/mma/ufc/je-vais-devenir-enorme-et-je-vais-avoir-un-diabete-de-fou-paddy-pimblett-promet-qu-il-sera-obese-apres-sa-carriere-dans-le-mma_AV-202612230144.html",
+      "publisher": "RMC Sport",
+      "credit": "RMC Sport",
+      "creditBasis": "source-publisher-only",
+      "sourceImageAlt": null,
+      "rightsStatus": "unverified",
+      "fetchedAt": "2026-12-24T19:44:17.338Z",
+      "originalWidth": 2048,
+      "originalHeight": 1152
+    },
+    "imageWidth": 1200,
+    "imageHeight": 675,
+    "illustration": false,
+    "slug": "paddy-pimblett-annonce-qu-il-ne-suivra-plus-de-regime-apres-sa-retraite",
+    "title": "Paddy Pimblett annonce qu’il ne suivra plus de régime après sa retraite",
+    "excerpt": "Paddy Pimblett dit qu’il abandonnera les régimes après sa carrière et s’attend à prendre beaucoup de poids, selon RMC Sport.",
+    "category": "actualites",
+    "kicker": "UFC · Déclaration",
+    "date": "2026-12-24",
+    "publishedAt": "2026-12-24T19:40:51.478Z",
+    "verifiedAt": "2026-12-24T19:40:51.478Z",
+    "sourcePublishedAt": "2026-12-23T07:12:03.000Z",
+    "status": "published",
+    "author": "Rédaction PRISE MMA",
+    "readTime": "2 min",
+    "originalReporting": false,
+    "content": [
+      "<p class=\"lead\">Invité dans The Romesh Ranganathan Show, Paddy Pimblett a parlé de sa retraite sportive. Selon RMC Sport, l’Anglais affirme qu’une fois sa carrière terminée, il ne suivra plus de régime et s’attend à prendre beaucoup de poids. Il dit aussi s’attendre à avoir du diabète.</p>",
+      "<h2>Sa préparation avant la pesée</h2>",
+      "<p>Le combattant de l’UFC a également répondu aux questions sur la pesée. Pimblett explique ne pas redouter de manquer la limite de sa catégorie, fixée à 70,3 kg : il estime avoir suivi sa préparation correctement et pouvoir atteindre le poids requis.</p>",
+      "<h2>Un régime éprouvant</h2>",
+      "<p>Il décrit les semaines de régime avant un combat comme difficiles, avec une routine stricte et aucun repas d’exception. Cette discipline alimentaire, précise-t-il, ne lui manquera pas après sa carrière.</p>",
+      "<h2>Un objectif sportif toujours présent</h2>",
+      "<p>Cette perspective ne signifie pas qu’il prévoit de se retirer prochainement. Pimblett affirme que son objectif reste de devenir le premier champion de l’UFC originaire de Liverpool. En janvier, il s’était incliné face à Justin Gaethje, avant de battre Benoît Saint Denis par soumission quelques mois plus tard, au bout de 52 secondes.</p>"
+    ],
+    "sources": [
+      {
+        "name": "RMC Sport",
+        "title": "\"Je vais devenir énorme et je vais avoir un diabète de fou\": Paddy Pimblett promet qu’il sera obèse après...",
+        "url": "https://rmcsport.bfmtv.com/sports-de-combat/mma/ufc/je-vais-devenir-enorme-et-je-vais-avoir-un-diabete-de-fou-paddy-pimblett-promet-qu-il-sera-obese-apres-sa-carriere-dans-le-mma_AV-202612230144.html",
+        "publishedAt": "2026-12-23T07:12:03.000Z",
+        "retrievedAt": "2026-12-24T19:40:51.478Z",
+        "bodyHash": "b3a54cd13e5fa76687f9c4b256ccf1cfc7fc0debda6ab3044e3d036758b3e12b"
+      }
+    ],
+    "editorialReview": {
+      "method": "source-grounded-draft-and-independent-review",
+      "verifiedAt": "2026-12-24T19:40:51.478Z"
+    },
+    "image": "/assets/editorial/paddy-pimblett-annonce-qu-il-ne-suivra-plus-de-regime-apres-sa-retraite.webp",
+    "publicationBatchId": "2026-12-24T18:00:00.000Z",
+    "evidenceHashes": [
+      {
+        "sourceUrl": "https://rmcsport.bfmtv.com/sports-de-combat/mma/ufc/je-vais-devenir-enorme-et-je-vais-avoir-un-diabete-de-fou-paddy-pimblett-promet-qu-il-sera-obese-apres-sa-carriere-dans-le-mma_AV-202612230144.html",
+        "sha256": "0b5239627b7f5669accf48a3404940bb40556e2999d26ec59de41a81f68174ae"
+      },
+      {
+        "sourceUrl": "https://rmcsport.bfmtv.com/sports-de-combat/mma/ufc/je-vais-devenir-enorme-et-je-vais-avoir-un-diabete-de-fou-paddy-pimblett-promet-qu-il-sera-obese-apres-sa-carriere-dans-le-mma_AV-202612230144.html",
+        "sha256": "d7a83d45cf4c3f8e246e513b41dd847a35669820d9db0ff1f4bbe47fa0b7980b"
+      },
+      {
+        "sourceUrl": "https://rmcsport.bfmtv.com/sports-de-combat/mma/ufc/je-vais-devenir-enorme-et-je-vais-avoir-un-diabete-de-fou-paddy-pimblett-promet-qu-il-sera-obese-apres-sa-carriere-dans-le-mma_AV-202612230144.html",
+        "sha256": "a95f64a274bc3a8150e7be5c4b5016bbecce4735ae4fbb70805d73d1a37be190"
+      }
+    ]
+  },
+  {
+    "newsKey": "dana-white-retour-jon-jones-ufc-porte-ouverte",
+    "imageAlt": "Photographie publiée par ActuMMA avec son article source.",
+    "imageCaption": "Photographie publiée par ActuMMA avec son article. Crédit : ActuMMA.",
+    "imageCredit": "ActuMMA",
+    "imageSource": {
+      "url": "https://www.actumma.com/wp-content/uploads/2026/12/retour-jon-jones-ufc.jpg",
+      "ogImageUrl": "https://www.actumma.com/wp-content/uploads/2026/12/retour-jon-jones-ufc.jpg",
+      "pageUrl": "https://actumma.com/dana-white-fait-une-mise-au-point-sur-un-eventuel-retour-de-jon-jones-a-lufc/196104",
+      "publisher": "ActuMMA",
+      "credit": "ActuMMA",
+      "creditBasis": "source-publisher-only",
+      "sourceImageAlt": null,
+      "rightsStatus": "unverified",
+      "fetchedAt": "2026-12-24T19:44:54.524Z",
+      "originalWidth": 1200,
+      "originalHeight": 675
+    },
+    "imageWidth": 1200,
+    "imageHeight": 675,
+    "illustration": false,
+    "slug": "dana-white-laisse-ouverte-la-possibilite-d-un-retour-de-jon-jones-a-l-ufc",
+    "title": "Dana White laisse ouverte la possibilité d’un retour de Jon Jones à l’UFC",
+    "excerpt": "Dana White assure que Jon Jones peut revenir à l’UFC et se dit prêt à retravailler avec lui si l’ancien champion souhaite reprendre sa carrière.",
+    "category": "actualites",
+    "kicker": "UFC · Déclaration",
+    "date": "2026-12-24",
+    "publishedAt": "2026-12-24T19:40:51.478Z",
+    "verifiedAt": "2026-12-24T19:40:51.478Z",
+    "sourcePublishedAt": "2026-12-23T07:11:00.000Z",
+    "status": "published",
+    "author": "Rédaction PRISE MMA",
+    "readTime": "2 min",
+    "originalReporting": false,
+    "content": [
+      "<p class=\"lead\">Dana White n’a pas fermé la porte à un retour de Jon Jones à l’UFC. Lors d’un entretien accordé à UFC on Paramount+, le patron de l’organisation a déclaré qu’il accepterait de travailler de nouveau avec l’ancien champion si celui-ci souhaitait sérieusement reprendre sa carrière, rapporte ActuMMA.</p>",
+      "<h2>Une possibilité conditionnée à la décision de Jones</h2>",
+      "<p>Jon Jones n’a plus combattu depuis sa victoire contre Stipe Miocic à l’UFC 309, en novembre 2024. Il avait annoncé sa retraite en juin 2025, puis réintégré le programme antidopage de l’UFC dans l’espoir de participer à l’événement prévu à la Maison-Blanche. Dana White avait écarté cette possibilité, alimentant les tensions entre les deux hommes.</p>",
+      "<h2>Un retour encore incertain</h2>",
+      "<p>Dans son entretien, Dana White a aussi salué les qualités de Jones sur le plan professionnel et l’a présenté comme le plus grand de tous les temps. Sa disponibilité reste toutefois soumise à une condition : que l’ancien double champion veuille réellement revenir à la compétition.</p>",
+      "<h2>Les problèmes physiques de Jon Jones</h2>",
+      "<p>Rien ne permet encore de savoir si Jones souhaite reprendre sa carrière. L’Américain a récemment évoqué son arthrite et expliqué que ses problèmes physiques pourraient le pousser à rester définitivement à la retraite.</p>"
+    ],
+    "sources": [
+      {
+        "name": "ActuMMA",
+        "title": "Dana White fait une mise au point sur un éventuel retour de Jon Jones à l’UFC",
+        "url": "https://actumma.com/dana-white-fait-une-mise-au-point-sur-un-eventuel-retour-de-jon-jones-a-lufc/196104",
+        "publishedAt": "2026-12-23T07:11:00.000Z",
+        "retrievedAt": "2026-12-24T19:40:51.478Z",
+        "bodyHash": "196271094c8afee827df425b327b9491a18f25ef8d0b7f332f2d2f4124b3afe4"
+      }
+    ],
+    "editorialReview": {
+      "method": "source-grounded-draft-and-independent-review",
+      "verifiedAt": "2026-12-24T19:40:51.478Z"
+    },
+    "image": "/assets/editorial/dana-white-laisse-ouverte-la-possibilite-d-un-retour-de-jon-jones-a-l-ufc.webp",
+    "publicationBatchId": "2026-12-24T18:00:00.000Z",
+    "evidenceHashes": [
+      {
+        "sourceUrl": "https://actumma.com/dana-white-fait-une-mise-au-point-sur-un-eventuel-retour-de-jon-jones-a-lufc/196104",
+        "sha256": "242d0f01a8060a880e4b59cab6bd60f923f23446d11925590c26d8cf83fbd5df"
+      },
+      {
+        "sourceUrl": "https://actumma.com/dana-white-fait-une-mise-au-point-sur-un-eventuel-retour-de-jon-jones-a-lufc/196104",
+        "sha256": "933e606e9311adcb211ba177c92c9c4400bed9397712a173757578e402f029ac"
+      },
+      {
+        "sourceUrl": "https://actumma.com/dana-white-fait-une-mise-au-point-sur-un-eventuel-retour-de-jon-jones-a-lufc/196104",
+        "sha256": "11c5e0d22b8eba98c542e8e5e68023dd38b15b87760db5bcda2e5749316fe761"
+      }
+    ]
+  },
+  {
     "newsKey": "paulo-costa-caio-borralho-echange-propos-sucupira",
     "imageAlt": "Paulo Costa",
     "imageCaption": "Photographie publiée par MMA Fighting avec son article. Crédit : MMA Fighting.",
