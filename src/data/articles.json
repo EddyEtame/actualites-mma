@@ -1,5 +1,449 @@
 [
   {
+    "newsKey": "manon-fiorot-explications-suspension-dopage",
+    "imageAlt": "Photographie publiée par RMC Sport avec son article source.",
+    "imageCaption": "Photographie publiée par RMC Sport avec son article. Crédit : RMC Sport.",
+    "imageCredit": "RMC Sport",
+    "imageSource": {
+      "url": "https://io-fsly-bfmtv.cdn.nextradiotv.com/zqSw-SmiMvT1eA1Z5UD3Gh2_pmY=/0x24:2048x1176/images/Alexa-Grasso-prend-le-dessus-sur-Manon-Fiorot-lors-de-la-Noche-UFC-le-12-septembre-2026-a-Glendale-Arizona-2347129.jpg",
+      "ogImageUrl": "https://io-fsly-bfmtv.cdn.nextradiotv.com/zqSw-SmiMvT1eA1Z5UD3Gh2_pmY=/0x24:2048x1176/images/Alexa-Grasso-prend-le-dessus-sur-Manon-Fiorot-lors-de-la-Noche-UFC-le-12-septembre-2026-a-Glendale-Arizona-2347129.jpg",
+      "pageUrl": "https://rmcsport.bfmtv.com/sports-de-combat/mma/ufc/ufc-manon-fiorot-sort-du-silence-sur-sa-suspension-pour-dopage_AV-202612270240.html",
+      "publisher": "RMC Sport",
+      "credit": "RMC Sport",
+      "creditBasis": "source-publisher-only",
+      "sourceImageAlt": null,
+      "rightsStatus": "unverified",
+      "fetchedAt": "2026-12-27T20:00:24.291Z",
+      "originalWidth": 2048,
+      "originalHeight": 1152
+    },
+    "imageWidth": 1200,
+    "imageHeight": 675,
+    "illustration": false,
+    "slug": "manon-fiorot-revient-sur-sa-suspension-pour-dopage",
+    "title": "Manon Fiorot revient sur sa suspension pour dopage",
+    "excerpt": "Manon Fiorot explique que sa suspension de trois mois découle d’une contamination involontaire et détaille sa coopération à l’enquête.",
+    "category": "actualites",
+    "kicker": "UFC · Déclaration",
+    "date": "2026-12-27",
+    "publishedAt": "2026-12-27T20:00:13.563Z",
+    "verifiedAt": "2026-12-27T20:00:13.563Z",
+    "sourcePublishedAt": "2026-12-27T19:06:44.000Z",
+    "status": "published",
+    "author": "Rédaction PRISE MMA",
+    "readTime": "2 min",
+    "originalReporting": false,
+    "content": [
+      "<p class=\"lead\">Manon Fiorot a détaillé les circonstances de sa suspension de trois mois pour dopage. Dans un entretien à Nice-Matin, relayé par RMC Sport, la combattante estime que la durée de la sanction témoigne de sa bonne foi. Elle avait été contrôlée positive à l’ostarine, une substance interdite, à de faibles concentrations.</p>",
+      "<h2>Une contamination attribuée aux compléments</h2>",
+      "<p>La Française explique que son conseiller en nutrition a reconnu une erreur. Elle indique avoir conservé les compléments alimentaires qu’elle avait pris afin de coopérer à l’enquête. Selon elle, un laboratoire a identifié deux produits contaminés. L’enquête a retenu une absorption involontaire de la substance, ce qui a conduit à une suspension de trois mois.</p>",
+      "<h2>Des procédures judiciaires en cours</h2>",
+      "<p>Fiorot précise qu’elle ne peut pas donner davantage d’informations, car des procédures judiciaires sont en cours. D’après les précisions de Nice-Matin rapportées par RMC Sport, elles visent le laboratoire européen fabricant des compléments et le nutritionniste. Vincent Dutilly avait auparavant reconnu sa responsabilité dans cette erreur et évoqué une contamination involontaire.</p>",
+      "<h2>Un retour prévu contre Wang Cong</h2>",
+      "<p>La Niçoise doit affronter Wang Cong lors de l’UFC Cleveland, le 13 février. Elle s’est dite contente d’avoir obtenu un combat rapidement et souhaite profiter de cette rencontre pour se relancer. Fiorot présente son adversaire comme une combattante du top 10 qu’elle n’a encore jamais affrontée.</p>"
+    ],
+    "sources": [
+      {
+        "name": "RMC Sport",
+        "title": "UFC: Manon Fiorot sort du silence sur sa suspension pour dopage",
+        "url": "https://rmcsport.bfmtv.com/sports-de-combat/mma/ufc/ufc-manon-fiorot-sort-du-silence-sur-sa-suspension-pour-dopage_AV-202612270240.html",
+        "publishedAt": "2026-12-27T19:06:44.000Z",
+        "retrievedAt": "2026-12-27T20:00:13.563Z",
+        "bodyHash": "5fa0391f14e195428623098913e842f04c27fe202d90cf86295a1029e271b63c"
+      }
+    ],
+    "editorialReview": {
+      "method": "source-grounded-draft-and-independent-review",
+      "verifiedAt": "2026-12-27T20:00:13.563Z"
+    },
+    "image": "/assets/editorial/manon-fiorot-revient-sur-sa-suspension-pour-dopage.webp",
+    "publicationBatchId": "2026-12-27T18:00:00.000Z",
+    "evidenceHashes": [
+      {
+        "sourceUrl": "https://rmcsport.bfmtv.com/sports-de-combat/mma/ufc/ufc-manon-fiorot-sort-du-silence-sur-sa-suspension-pour-dopage_AV-202612270240.html",
+        "sha256": "5c3216c2724d6bbf96d0253fa2e37b9bd796ea4267c2df0cd010de85facbe2ed"
+      },
+      {
+        "sourceUrl": "https://rmcsport.bfmtv.com/sports-de-combat/mma/ufc/ufc-manon-fiorot-sort-du-silence-sur-sa-suspension-pour-dopage_AV-202612270240.html",
+        "sha256": "6aca29c92e54de5b6284df234cdcfa73ae8916cb45c777d305b91d3cc10390e8"
+      },
+      {
+        "sourceUrl": "https://rmcsport.bfmtv.com/sports-de-combat/mma/ufc/ufc-manon-fiorot-sort-du-silence-sur-sa-suspension-pour-dopage_AV-202612270240.html",
+        "sha256": "e320d7871e64a0439c87dfb9dccf1f6c301dacdd2722a990e28c988ddb77ba46"
+      }
+    ]
+  },
+  {
+    "newsKey": "daniel-cormier-soutient-retour-ilia-topuria",
+    "imageAlt": "Photographie publiée par ActuMMA avec son article source.",
+    "imageCaption": "Photographie publiée par ActuMMA avec son article. Crédit : ActuMMA.",
+    "imageCredit": "ActuMMA",
+    "imageSource": {
+      "url": "https://www.actumma.com/wp-content/uploads/2026/12/retour-ilia-topuria-ufc-1.jpg",
+      "ogImageUrl": "https://www.actumma.com/wp-content/uploads/2026/12/retour-ilia-topuria-ufc-1.jpg",
+      "pageUrl": "https://actumma.com/daniel-cormier-se-prononce-sur-le-retour-dilia-topuria-apres-sa-premiere-defaite-a-lufc/196196",
+      "publisher": "ActuMMA",
+      "credit": "ActuMMA",
+      "creditBasis": "source-publisher-only",
+      "sourceImageAlt": null,
+      "rightsStatus": "unverified",
+      "fetchedAt": "2026-12-27T20:00:40.263Z",
+      "originalWidth": 1200,
+      "originalHeight": 675
+    },
+    "imageWidth": 1200,
+    "imageHeight": 675,
+    "illustration": false,
+    "slug": "daniel-cormier-croit-toujours-au-retour-d-ilia-topuria",
+    "title": "Daniel Cormier croit toujours au retour d’Ilia Topuria",
+    "excerpt": "Daniel Cormier estime qu’Ilia Topuria reste dangereux après sa défaite face à Justin Gaethje et refuse de le considérer comme fini.",
+    "category": "actualites",
+    "kicker": "UFC · Déclaration",
+    "date": "2026-12-27",
+    "publishedAt": "2026-12-27T20:00:13.563Z",
+    "verifiedAt": "2026-12-27T20:00:13.563Z",
+    "sourcePublishedAt": "2026-12-27T14:59:12.000Z",
+    "status": "published",
+    "author": "Rédaction PRISE MMA",
+    "readTime": "2 min",
+    "originalReporting": false,
+    "content": [
+      "<p class=\"lead\">Daniel Cormier a pris la défense d’Ilia Topuria après sa première défaite à l’UFC. Sur sa chaîne YouTube, il a expliqué qu’un revers ne suffisait pas à considérer l’Espagnol comme fini et a prédit qu’il serait très dangereux à son retour. ActuMMA rapporte cette prise de position alors que Topuria devrait retrouver l’octogone en 2027.</p>",
+      "<h2>Une première défaite et une ceinture perdue</h2>",
+      "<p>Le revers contre Justin Gaethje a mis fin à l’invincibilité de Topuria et lui a fait perdre sa ceinture des poids légers. Avant ce combat, il restait sur trois victoires consécutives par K.-O. face à Alexander Volkanovski, Max Holloway et Charles Oliveira.</p>",
+      "<h2>Cormier le voit dangereux à son retour</h2>",
+      "<p>Cormier a aussi rappelé que Topuria avait dit la semaine précédente ne pas croire ce qui lui arrivait dans l’octogone. Il a estimé qu’une mauvaise soirée pouvait toucher n’importe qui, tout en soulignant que plusieurs adversaires pourraient provoquer un nouveau revers si Topuria ne combattait pas de la bonne manière. Il ne pense toutefois pas que le Géorgien adoptera cette approche.</p>",
+      "<h2>Des adversaires potentiels en poids légers</h2>",
+      "<p>ActuMMA cite Paddy Pimblett, Arman Tsarukyan et Diego Lopes parmi les prétendants au titre des poids légers. Topuria pourrait donc avoir plusieurs adversaires potentiels sur cette route. Reste à savoir s’il retrouvera le sommet de la catégorie.</p>"
+    ],
+    "sources": [
+      {
+        "name": "ActuMMA",
+        "title": "Daniel Cormier se prononce sur le retour d’Ilia Topuria après sa première défaite à l’UFC",
+        "url": "https://actumma.com/daniel-cormier-se-prononce-sur-le-retour-dilia-topuria-apres-sa-premiere-defaite-a-lufc/196196",
+        "publishedAt": "2026-12-27T14:59:12.000Z",
+        "retrievedAt": "2026-12-27T20:00:13.563Z",
+        "bodyHash": "e95e3e2bcf94568852c3550ea4c784e8ee77d855c86c3f8c670e6922264d0e6d"
+      }
+    ],
+    "editorialReview": {
+      "method": "source-grounded-draft-and-independent-review",
+      "verifiedAt": "2026-12-27T20:00:13.563Z"
+    },
+    "image": "/assets/editorial/daniel-cormier-croit-toujours-au-retour-d-ilia-topuria.webp",
+    "publicationBatchId": "2026-12-27T18:00:00.000Z",
+    "evidenceHashes": [
+      {
+        "sourceUrl": "https://actumma.com/daniel-cormier-se-prononce-sur-le-retour-dilia-topuria-apres-sa-premiere-defaite-a-lufc/196196",
+        "sha256": "08655831da0c4b168fb3f77fe59e194126425568dfeb478565c7af2d0c12c5e1"
+      },
+      {
+        "sourceUrl": "https://actumma.com/daniel-cormier-se-prononce-sur-le-retour-dilia-topuria-apres-sa-premiere-defaite-a-lufc/196196",
+        "sha256": "605e8d8712790f9626cf478071dae0efde154144ee65d7dfa5a401a7a9193866"
+      },
+      {
+        "sourceUrl": "https://actumma.com/daniel-cormier-se-prononce-sur-le-retour-dilia-topuria-apres-sa-premiere-defaite-a-lufc/196196",
+        "sha256": "245b6b473bf119a10671087d7408f252a465d645b6d71ea62e9054e77526baf1"
+      }
+    ]
+  },
+  {
+    "newsKey": "josh-hokit-revelation-annee-2026-mma-fighting",
+    "imageAlt": "Josh Hokit",
+    "imageCaption": "Photographie publiée par MMA Fighting avec son article. Crédit : MMA Fighting.",
+    "imageCredit": "MMA Fighting",
+    "imageSource": {
+      "url": "https://platform.mmafighting.com/wp-content/uploads/sites/109/2026/11/gettyimages-2305176597.jpg?quality=90&strip=all&crop=0%2C2.655123701622%2C100%2C78.534031413613&w=1200",
+      "ogImageUrl": "https://platform.mmafighting.com/wp-content/uploads/sites/109/2026/11/gettyimages-2305176597.jpg?quality=90&strip=all&crop=0%2C2.655123701622%2C100%2C78.534031413613&w=1200",
+      "pageUrl": "https://mmafighting.com/ufc/527942/mma-fightings-2026-breakthrough-of-the-year-josh-hokit",
+      "publisher": "MMA Fighting",
+      "credit": "MMA Fighting",
+      "creditBasis": "source-publisher-only",
+      "sourceImageAlt": "Josh Hokit",
+      "rightsStatus": "unverified",
+      "fetchedAt": "2026-12-27T20:01:25.978Z",
+      "originalWidth": 1200,
+      "originalHeight": 624
+    },
+    "imageWidth": 1200,
+    "imageHeight": 675,
+    "illustration": false,
+    "slug": "josh-hokit-designe-revelation-de-l-annee-2026-par-mma-fighting",
+    "title": "Josh Hokit désigné révélation de l’année 2026 par MMA Fighting",
+    "excerpt": "MMA Fighting place Josh Hokit en tête de son classement des révélations de 2026, malgré sa défaite lors de son combat pour le titre contre Ciryl Gane.",
+    "category": "actualites",
+    "kicker": "MMA Fighting · Distinction",
+    "date": "2026-12-27",
+    "publishedAt": "2026-12-27T20:00:13.563Z",
+    "verifiedAt": "2026-12-27T20:00:13.563Z",
+    "sourcePublishedAt": "2026-12-27T14:00:00.000Z",
+    "status": "published",
+    "author": "Rédaction PRISE MMA",
+    "readTime": "2 min",
+    "originalReporting": false,
+    "content": [
+      "<p class=\"lead\">MMA Fighting a placé Josh Hokit en tête de son classement des révélations de l’année 2026. Le média souligne son passage rapide du statut de prospect peu connu à celui de figure remarquée, malgré une défaite cette année.</p>",
+      "<h2>Une ascension marquée par des victoires</h2>",
+      "<p>Selon le bilan publié par MMA Fighting, Hokit a d’abord dominé Denzel Freeman, avant de battre Curtis Blaydes dans un combat présenté comme l’un des meilleurs de l’année. Il a ensuite remporté un affrontement contre Derrick Lewis sur la pelouse de la Maison-Blanche.</p>",
+      "<h2>Une défaite qui n’efface pas son impact</h2>",
+      "<p>Cette progression lui a valu une chance au titre contre Ciryl Gane. Le Français a remporté le combat, mais Hokit a continué d’avancer pendant les cinq rounds. MMA Fighting estime que cette prestation lui a aussi permis de rallier de nombreux supporters.</p>",
+      "<h2>Hokit en tête du classement</h2>",
+      "<p>Le média précise que l’Américain est le seul combattant de sa sélection à avoir perdu cette année. Il le place néanmoins devant Navajo Stirling, Damian Pinas, Tommy McMillen et Abdul Rakhman Yakhaev.</p>"
+    ],
+    "sources": [
+      {
+        "name": "MMA Fighting",
+        "title": "MMA Fighting’s 2026 Breakthrough of the Year: Josh Hokit",
+        "url": "https://mmafighting.com/ufc/527942/mma-fightings-2026-breakthrough-of-the-year-josh-hokit",
+        "publishedAt": "2026-12-27T14:00:00.000Z",
+        "retrievedAt": "2026-12-27T20:00:13.563Z",
+        "bodyHash": "114cd17cee5eb04027cbd0f8b60feddf770cc64c41b2125f3c104eb70cabb725"
+      }
+    ],
+    "editorialReview": {
+      "method": "source-grounded-draft-and-independent-review",
+      "verifiedAt": "2026-12-27T20:00:13.563Z"
+    },
+    "image": "/assets/editorial/josh-hokit-designe-revelation-de-l-annee-2026-par-mma-fighting.webp",
+    "publicationBatchId": "2026-12-27T18:00:00.000Z",
+    "evidenceHashes": [
+      {
+        "sourceUrl": "https://mmafighting.com/ufc/527942/mma-fightings-2026-breakthrough-of-the-year-josh-hokit",
+        "sha256": "313dd6810eaa1d96295f3a6f3af4a1224c03b2bb9b546e93a01ed87ec5e762d4"
+      },
+      {
+        "sourceUrl": "https://mmafighting.com/ufc/527942/mma-fightings-2026-breakthrough-of-the-year-josh-hokit",
+        "sha256": "1db00391f9dd5282182dfce7971e0ba6c4b6eb4a67e5df4939307e13ccc69003"
+      }
+    ]
+  },
+  {
+    "newsKey": "dana-white-estimation-valorisation-ufc-50-milliards",
+    "imageAlt": "Photographie publiée par La Sueur avec son article source.",
+    "imageCaption": "Photographie publiée par La Sueur avec son article. Crédit : La Sueur.",
+    "imageCredit": "La Sueur",
+    "imageSource": {
+      "url": "https://lasueur.com/wp-content/uploads/2026/12/dana-white-ian-garry-critiques.webp",
+      "ogImageUrl": "https://lasueur.com/wp-content/uploads/2026/12/dana-white-ian-garry-critiques.webp",
+      "pageUrl": "https://lasueur.com/dana-white-lache-un-chiffre-astronomique-sur-la-valorisation-de-lufc-27-12-2026",
+      "publisher": "La Sueur",
+      "credit": "La Sueur",
+      "creditBasis": "source-publisher-only",
+      "sourceImageAlt": null,
+      "rightsStatus": "unverified",
+      "fetchedAt": "2026-12-27T20:01:56.683Z",
+      "originalWidth": 1200,
+      "originalHeight": 675
+    },
+    "imageWidth": 1200,
+    "imageHeight": 675,
+    "illustration": false,
+    "slug": "dana-white-estime-l-ufc-a-50-milliards-de-dollars",
+    "title": "Dana White estime l’UFC à 50 milliards de dollars",
+    "excerpt": "Dana White estime que l’UFC vaut 50 milliards de dollars, en s’appuyant sur la valorisation des Los Angeles Lakers dans leur accord de rachat.",
+    "category": "actualites",
+    "kicker": "UFC · Estimation de valeur",
+    "date": "2026-12-27",
+    "publishedAt": "2026-12-27T20:00:13.563Z",
+    "verifiedAt": "2026-12-27T20:00:13.563Z",
+    "sourcePublishedAt": "2026-12-27T09:42:00.000Z",
+    "status": "published",
+    "author": "Rédaction PRISE MMA",
+    "readTime": "2 min",
+    "originalReporting": false,
+    "content": [
+      "<p class=\"lead\">La Sueur rapporte que Dana White estime aujourd’hui la valeur de l’UFC à 50 milliards de dollars. Invité du podcast The Diary of a CEO de Steven Bartlett, le dirigeant a présenté ce chiffre comme sa propre estimation. Il s’appuie sur la valeur attribuée aux Los Angeles Lakers dans leur accord de rachat, conclu cet été.</p>",
+      "<h2>Une comparaison avec les Lakers</h2>",
+      "<p>L’accord valorise la franchise californienne à 12,5 milliards de dollars. Dana White compare ce montant au prix auquel l’UFC avait été achetée en 2001, soit deux millions de dollars, et en déduit que l’organisation vaudrait quatre fois plus que les Lakers. Cette estimation n’est pas présentée comme une valorisation officielle.</p>",
+      "<h2>Les précédentes évaluations de l’UFC</h2>",
+      "<p>En 2016, les frères Fertitta ont cédé l’organisation au groupe WME-IMG pour un peu plus de quatre milliards de dollars. Dana White a conservé son poste de président après cette opération. En 2023, l’UFC et la WWE ont été réunies au sein de TKO Group Holdings, et Endeavor estimait alors la valeur de l’UFC à 12,1 milliards de dollars.</p>",
+      "<h2>Un chiffre avancé à titre personnel</h2>",
+      "<p>Depuis, l’UFC a conclu un accord de diffusion avec Paramount, d’un montant de 7,7 milliards de dollars sur sept ans pour ses droits américains. Les 50 milliards avancés par Dana White restent toutefois une estimation personnelle, fondée sur sa comparaison avec la franchise de NBA.</p>"
+    ],
+    "sources": [
+      {
+        "name": "La Sueur",
+        "title": "Dana White lâche un chiffre astronomique sur la valorisation de l’UFC",
+        "url": "https://lasueur.com/dana-white-lache-un-chiffre-astronomique-sur-la-valorisation-de-lufc-27-12-2026",
+        "publishedAt": "2026-12-27T09:42:00.000Z",
+        "retrievedAt": "2026-12-27T20:00:13.563Z",
+        "bodyHash": "56bce9f178477c500e15d050fd73e258edce1fdbf3f4d6321995f73c5ef98afa"
+      }
+    ],
+    "editorialReview": {
+      "method": "source-grounded-draft-and-independent-review",
+      "verifiedAt": "2026-12-27T20:00:13.563Z"
+    },
+    "image": "/assets/editorial/dana-white-estime-l-ufc-a-50-milliards-de-dollars.webp",
+    "publicationBatchId": "2026-12-27T18:00:00.000Z",
+    "evidenceHashes": [
+      {
+        "sourceUrl": "https://lasueur.com/dana-white-lache-un-chiffre-astronomique-sur-la-valorisation-de-lufc-27-12-2026",
+        "sha256": "e3bc5b1e53e3299dab7b354d8fd1138188e5feb94528261a389fdb5c3f2ac9c1"
+      },
+      {
+        "sourceUrl": "https://lasueur.com/dana-white-lache-un-chiffre-astronomique-sur-la-valorisation-de-lufc-27-12-2026",
+        "sha256": "0176236086b232c8dc02b80a0cb8f07731b1d54ff9a5d0e841cb34524bea4a64"
+      },
+      {
+        "sourceUrl": "https://lasueur.com/dana-white-lache-un-chiffre-astronomique-sur-la-valorisation-de-lufc-27-12-2026",
+        "sha256": "00d17bc2b26cb27104738b3ceab8a29a7b9170c40c00fa97626125cc7f036c81"
+      },
+      {
+        "sourceUrl": "https://lasueur.com/dana-white-lache-un-chiffre-astronomique-sur-la-valorisation-de-lufc-27-12-2026",
+        "sha256": "6e25c76483bcfc4ff25c0d702a656ee566da8be30c6165d27f8fa5c067354fae"
+      }
+    ]
+  },
+  {
+    "newsKey": "carlos-prates-predit-ko-michael-morales",
+    "imageAlt": "Photographie publiée par ActuMMA avec son article source.",
+    "imageCaption": "Photographie publiée par ActuMMA avec son article. Crédit : ActuMMA.",
+    "imageCredit": "ActuMMA",
+    "imageSource": {
+      "url": "https://www.actumma.com/wp-content/uploads/2026/12/carlos-prates-michael-morales-ufc.jpg",
+      "ogImageUrl": "https://www.actumma.com/wp-content/uploads/2026/12/carlos-prates-michael-morales-ufc.jpg",
+      "pageUrl": "https://actumma.com/carlos-prates-fait-une-prediction-surprenante-sur-lavenir-de-michael-morales-a-lufc/196193",
+      "publisher": "ActuMMA",
+      "credit": "ActuMMA",
+      "creditBasis": "source-publisher-only",
+      "sourceImageAlt": null,
+      "rightsStatus": "unverified",
+      "fetchedAt": "2026-12-27T20:02:21.007Z",
+      "originalWidth": 1200,
+      "originalHeight": 675
+    },
+    "imageWidth": 1200,
+    "imageHeight": 675,
+    "illustration": false,
+    "slug": "carlos-prates-predit-un-k-o-contre-michael-morales",
+    "title": "Carlos Prates prédit un K.-O. contre Michael Morales",
+    "excerpt": "Carlos Prates voit Michael Morales devenir champion à l’avenir, mais pas lors de leur affrontement pour la ceinture intérimaire.",
+    "category": "actualites",
+    "kicker": "UFC · Déclaration",
+    "date": "2026-12-27",
+    "publishedAt": "2026-12-27T20:00:13.563Z",
+    "verifiedAt": "2026-12-27T20:00:13.563Z",
+    "sourcePublishedAt": "2026-12-27T09:29:09.000Z",
+    "status": "published",
+    "author": "Rédaction PRISE MMA",
+    "readTime": "2 min",
+    "originalReporting": false,
+    "content": [
+      "<p class=\"lead\">Carlos Prates et Michael Morales doivent s’affronter pour la ceinture intérimaire des poids mi-moyens lors de l’UFC 336. À l’approche de ce rendez-vous, le Brésilien a évoqué son adversaire et livré sa prédiction : il estime que l’Équatorien deviendra champion un jour, mais pas à l’issue de leur combat.</p>",
+      "<h2>Prates voit un futur champion en Morales</h2>",
+      "<p>Dans un entretien accordé à UFC on Paramount+, dont ActuMMA rapporte les propos, Prates reconnaît les qualités de Morales. Il le décrit comme un adversaire jeune et coriace, qui dispose encore d’une marge de progression. Le Brésilien dit avoir hâte de l’affronter et prédit que son rival ne remportera pas la ceinture intérimaire lors de leur confrontation.</p>",
+      "<h2>La frustration de ne pas affronter Makhachev</h2>",
+      "<p>Prates est également revenu sur sa déception de ne pas combattre Islam Makhachev. Il explique qu’il s’attendait à être opposé au champion et qu’il a été contrarié lorsque l’UFC lui a proposé Morales à la place. Il précise toutefois se sentir désormais bien et confiant à l’approche de son prochain combat.</p>",
+      "<h2>Un K.-O. annoncé</h2>",
+      "<p>Le Brésilien affirme qu’il s’entraîne dur et vise une victoire par K.-O. contre Morales, ainsi que la ceinture intérimaire. Il espère ensuite obtenir un combat d’unification face à Makhachev. Cette perspective reste conditionnée à l’issue de son affrontement contre l’Équatorien.</p>"
+    ],
+    "sources": [
+      {
+        "name": "ActuMMA",
+        "title": "Carlos Prates fait une prédiction surprenante sur l’avenir de Michael Morales à l’UFC",
+        "url": "https://actumma.com/carlos-prates-fait-une-prediction-surprenante-sur-lavenir-de-michael-morales-a-lufc/196193",
+        "publishedAt": "2026-12-27T09:29:09.000Z",
+        "retrievedAt": "2026-12-27T20:00:13.563Z",
+        "bodyHash": "9808ae22c9bf4921396c101cced9110e4079e7a487d1fc822c00f9d933b17a73"
+      }
+    ],
+    "editorialReview": {
+      "method": "source-grounded-draft-and-independent-review",
+      "verifiedAt": "2026-12-27T20:00:13.563Z"
+    },
+    "image": "/assets/editorial/carlos-prates-predit-un-k-o-contre-michael-morales.webp",
+    "publicationBatchId": "2026-12-27T18:00:00.000Z",
+    "evidenceHashes": [
+      {
+        "sourceUrl": "https://actumma.com/carlos-prates-fait-une-prediction-surprenante-sur-lavenir-de-michael-morales-a-lufc/196193",
+        "sha256": "5978ea0742aac373997d0742998f2f57a4cb6aad29cd13608a91cd87acf30650"
+      },
+      {
+        "sourceUrl": "https://actumma.com/carlos-prates-fait-une-prediction-surprenante-sur-lavenir-de-michael-morales-a-lufc/196193",
+        "sha256": "4bfb2d928862b3f0b291fa6d6f0c796101537047d3bf6ebcd401b4df8e3784c0"
+      },
+      {
+        "sourceUrl": "https://actumma.com/carlos-prates-fait-une-prediction-surprenante-sur-lavenir-de-michael-morales-a-lufc/196193",
+        "sha256": "b68d6be0f4172284d3ca979d54e0a07015e625aef9adec3050582dc6667cfc5d"
+      }
+    ]
+  },
+  {
+    "newsKey": "michael-page-remuneration-apres-depart-ufc",
+    "imageAlt": "Photographie publiée par La Sueur avec son article source.",
+    "imageCaption": "Photographie publiée par La Sueur avec son article. Crédit : La Sueur.",
+    "imageCredit": "La Sueur",
+    "imageSource": {
+      "url": "https://lasueur.com/wp-content/uploads/2025/02/Michael-Venom-Page.jpg",
+      "ogImageUrl": "https://lasueur.com/wp-content/uploads/2025/02/Michael-Venom-Page.jpg",
+      "pageUrl": "https://lasueur.com/3-mois-apres-avoir-quitte-lufc-michael-venom-page-devoile-les-dessous-de-son-contrat-xxl-27-12-2026",
+      "publisher": "La Sueur",
+      "credit": "La Sueur",
+      "creditBasis": "source-publisher-only",
+      "sourceImageAlt": null,
+      "rightsStatus": "unverified",
+      "fetchedAt": "2026-12-27T20:02:36.947Z",
+      "originalWidth": 1200,
+      "originalHeight": 675
+    },
+    "imageWidth": 1200,
+    "imageHeight": 675,
+    "illustration": false,
+    "slug": "michael-page-affirme-etre-mieux-paye-depuis-son-depart-de-l-ufc",
+    "title": "Michael Page affirme être mieux payé depuis son départ de l’UFC",
+    "excerpt": "Michael Page affirme avoir amélioré sa situation financière après son départ de l’UFC. Il assure désormais être mieux rémunéré qu’au sein de l’organisation.",
+    "category": "actualites",
+    "kicker": "MMA · Déclaration",
+    "date": "2026-12-27",
+    "publishedAt": "2026-12-27T20:00:13.563Z",
+    "verifiedAt": "2026-12-27T20:00:13.563Z",
+    "sourcePublishedAt": "2026-12-27T09:20:00.000Z",
+    "status": "published",
+    "author": "Rédaction PRISE MMA",
+    "readTime": "2 min",
+    "originalReporting": false,
+    "content": [
+      "<p class=\"lead\">Trois mois après avoir quitté l’UFC, Michael Page affirme que sa situation financière a progressé. Dans un entretien accordé à MMA Pros Pick, le Britannique explique être payé davantage que dans l’organisation américaine. La Sueur rapporte cette déclaration.</p>",
+      "<h2>Page ne regrette pas son départ</h2>",
+      "<p>L’Anglais décrit son nouveau contrat comme très important, sans en révéler le montant. Il souligne aussi que ses activités ne se limitent pas au MMA et indique faire du cinéma. Il dit ne pas regretter ses choix de carrière.</p>",
+      "<h2>Une rémunération évoquée chez Misfits</h2>",
+      "<p>Après son départ de l’UFC, Page a rejoint Misfits Boxing. Selon des déclarations précédentes rapportées par La Sueur, il avait indiqué qu’une rémunération à sept chiffres lui était garantie pour chacune de ses apparitions. Il n’a toutefois pas précisé la somme touchée pour son duel de grappling contre Khamzat Chimaev.</p>",
+      "<h2>Trois combats annoncés comme plus lucratifs</h2>",
+      "<p>Page avait également affirmé que ses trois combats chez Misfits lui rapporteraient davantage que l’ensemble de son passage à l’UFC. L’organisation n’a pas encore officialisé la date ni l’adversaire de ses débuts. Sur le tapis, son affrontement contre Chimaev s’est conclu par une victoire de ce dernier, sur le score de 5-0.</p>"
+    ],
+    "sources": [
+      {
+        "name": "La Sueur",
+        "title": "3 mois après avoir quitté l’UFC, Michael Venom Page dévoile les dessous de son contrat XXL",
+        "url": "https://lasueur.com/3-mois-apres-avoir-quitte-lufc-michael-venom-page-devoile-les-dessous-de-son-contrat-xxl-27-12-2026",
+        "publishedAt": "2026-12-27T09:20:00.000Z",
+        "retrievedAt": "2026-12-27T20:00:13.563Z",
+        "bodyHash": "83fdbe9722f4a0cc1135964b20cc9a6ed442d4671b4dff2e6baff9691ff78bda"
+      }
+    ],
+    "editorialReview": {
+      "method": "source-grounded-draft-and-independent-review",
+      "verifiedAt": "2026-12-27T20:00:13.563Z"
+    },
+    "image": "/assets/editorial/michael-page-affirme-etre-mieux-paye-depuis-son-depart-de-l-ufc.webp",
+    "publicationBatchId": "2026-12-27T18:00:00.000Z",
+    "evidenceHashes": [
+      {
+        "sourceUrl": "https://lasueur.com/3-mois-apres-avoir-quitte-lufc-michael-venom-page-devoile-les-dessous-de-son-contrat-xxl-27-12-2026",
+        "sha256": "220867dcef6b440e7fd85520fd76d3c07c72ad5d26b44e4ca88f0a365fcf1abf"
+      },
+      {
+        "sourceUrl": "https://lasueur.com/3-mois-apres-avoir-quitte-lufc-michael-venom-page-devoile-les-dessous-de-son-contrat-xxl-27-12-2026",
+        "sha256": "15fa57b100b549023ea92605fcf8f9d7812b2ad48ccbb6a8f948c982ab9b52ff"
+      },
+      {
+        "sourceUrl": "https://lasueur.com/3-mois-apres-avoir-quitte-lufc-michael-venom-page-devoile-les-dessous-de-son-contrat-xxl-27-12-2026",
+        "sha256": "e9330fdaf242a70d98655210fc7abf269f48cf7d29530d96d821fafc0bfdc68e"
+      }
+    ]
+  },
+  {
     "newsKey": "joe-rogan-explique-son-absence-de-reaction-a-josh-hokit",
     "imageAlt": "Josh Hokit et Joe Rogan",
     "imageCaption": "Photographie publiée par MMA Fighting avec son article. Crédit : MMA Fighting.",
