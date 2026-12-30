@@ -1,5 +1,453 @@
 [
   {
+    "newsKey": "jiri-prochazka-video-marche-braises",
+    "imageAlt": "Jiri Prochazka",
+    "imageCaption": "Photographie publiée par MMA Fighting avec son article. Crédit : MMA Fighting.",
+    "imageCredit": "MMA Fighting",
+    "imageSource": {
+      "url": "https://platform.mmafighting.com/wp-content/uploads/sites/109/2026/12/Screenshot-2026-12-30-at-9.07.52-AM.png?quality=90&strip=all&crop=0%2C0%2C100%2C60.062101946919&w=1200",
+      "ogImageUrl": "https://platform.mmafighting.com/wp-content/uploads/sites/109/2026/12/Screenshot-2026-12-30-at-9.07.52-AM.png?quality=90&strip=all&crop=0%2C0%2C100%2C60.062101946919&w=1200",
+      "pageUrl": "https://mmafighting.com/ufc/528724/video-jiri-prochazka-walks-across-hot-embers-in-firewalking-ritual",
+      "publisher": "MMA Fighting",
+      "credit": "MMA Fighting",
+      "creditBasis": "source-publisher-only",
+      "sourceImageAlt": "Jiri Prochazka",
+      "rightsStatus": "unverified",
+      "fetchedAt": "2026-12-30T21:33:30.105Z",
+      "originalWidth": 1199,
+      "originalHeight": 627
+    },
+    "imageWidth": 1200,
+    "imageHeight": 675,
+    "illustration": false,
+    "slug": "jiri-prochazka-publie-une-video-de-marche-sur-des-braises",
+    "title": "Jiri Prochazka publie une vidéo de marche sur des braises",
+    "excerpt": "Jiri Prochazka a publié une vidéo où il traverse des braises lors d’un rituel de marche sur le feu, présenté comme une célébration.",
+    "category": "actualites",
+    "kicker": "MMA · Vidéo publiée",
+    "date": "2026-12-30",
+    "publishedAt": "2026-12-30T21:32:28.831Z",
+    "verifiedAt": "2026-12-30T21:32:28.831Z",
+    "sourcePublishedAt": "2026-12-30T17:00:00.000Z",
+    "status": "published",
+    "author": "Rédaction PRISE MMA",
+    "readTime": "2 min",
+    "originalReporting": false,
+    "content": [
+      "<p class=\"lead\">Jiri Prochazka a publié sur les réseaux sociaux une vidéo le montrant traverser des braises lors d’un rituel de marche sur le feu. L’ancien champion des mi-lourds de l’UFC poursuit ainsi ses méthodes de préparation atypiques, rapporte MMA Fighting.</p>",
+      "<h2>La légende de la vidéo</h2>",
+      "<p>Selon MMA Fighting, dans la légende qui accompagne la vidéo sur Instagram, Prochazka présente cette marche sur le feu comme le début d’une petite célébration à sa manière. Il évoque aussi la suite de la soirée, qu’il associe à un entraînement et à un repas traditionnel de village tchèque.</p>",
+      "<h2>Des méthodes déjà inhabituelles</h2>",
+      "<p>Le média rappelle que le combattant avait déjà attiré l’attention avec des pratiques peu communes, notamment en frappant un arbre et en nageant sous un lac gelé.</p>",
+      "<h2>Un contexte sportif difficile</h2>",
+      "<p>Cette publication intervient après une saison 2026 difficile pour Prochazka. Il a échoué à redevenir champion face à Carlos Ulberg à l’UFC 327, puis s’est incliné contre Navajo Stirling en novembre. MMA Fighting précise qu’il a ainsi subi deux défaites consécutives, une première dans sa carrière.</p>"
+    ],
+    "sources": [
+      {
+        "name": "MMA Fighting",
+        "title": "Video: Jiri Prochazka walks across hot embers in firewalking ritual",
+        "url": "https://mmafighting.com/ufc/528724/video-jiri-prochazka-walks-across-hot-embers-in-firewalking-ritual",
+        "publishedAt": "2026-12-30T17:00:00.000Z",
+        "retrievedAt": "2026-12-30T21:32:28.831Z",
+        "bodyHash": "3dacff6bbe879178f80347ea6ebc4f8858ae50d001e981e4f54f5ee394789c8e"
+      }
+    ],
+    "editorialReview": {
+      "method": "source-grounded-draft-and-independent-review",
+      "verifiedAt": "2026-12-30T21:32:28.831Z"
+    },
+    "image": "/assets/editorial/jiri-prochazka-publie-une-video-de-marche-sur-des-braises.webp",
+    "publicationBatchId": "2026-12-30T18:00:00.000Z",
+    "evidenceHashes": [
+      {
+        "sourceUrl": "https://mmafighting.com/ufc/528724/video-jiri-prochazka-walks-across-hot-embers-in-firewalking-ritual",
+        "sha256": "9fc7f33d93fb53299b503afbb60180f02426ece1804d57b942308ae7950ad82c"
+      },
+      {
+        "sourceUrl": "https://mmafighting.com/ufc/528724/video-jiri-prochazka-walks-across-hot-embers-in-firewalking-ritual",
+        "sha256": "21adf3b90ca22c859d9caecd866baa5b439dc59aeedb2c640efc4a0dd77f23bb"
+      }
+    ]
+  },
+  {
+    "newsKey": "paddy-pimblett-retour-mars-combat-non-signe",
+    "imageAlt": "Paddy Pimblett",
+    "imageCaption": "Photographie publiée par MMA Fighting avec son article. Crédit : MMA Fighting.",
+    "imageCredit": "MMA Fighting",
+    "imageSource": {
+      "url": "https://platform.mmafighting.com/wp-content/uploads/sites/109/2026/12/gettyimages-2312108551.jpg?quality=90&strip=all&crop=0%2C0%2C100%2C72.112740441276&w=1200",
+      "ogImageUrl": "https://platform.mmafighting.com/wp-content/uploads/sites/109/2026/12/gettyimages-2312108551.jpg?quality=90&strip=all&crop=0%2C0%2C100%2C72.112740441276&w=1200",
+      "pageUrl": "https://mmafighting.com/ufc/528635/paddy-pimblett-reveals-expected-2027-return-date",
+      "publisher": "MMA Fighting",
+      "credit": "MMA Fighting",
+      "creditBasis": "source-publisher-only",
+      "sourceImageAlt": "Paddy Pimblett",
+      "rightsStatus": "unverified",
+      "fetchedAt": "2026-12-30T21:33:48.135Z",
+      "originalWidth": 1200,
+      "originalHeight": 627
+    },
+    "imageWidth": 1200,
+    "imageHeight": 675,
+    "illustration": false,
+    "slug": "paddy-pimblett-vise-un-retour-en-mars-sans-contrat-signe",
+    "title": "Paddy Pimblett vise un retour en mars, sans contrat signé",
+    "excerpt": "Paddy Pimblett dit être attendu en mars, mais précise qu’aucun contrat n’est signé. Il espère obtenir l’adversaire qu’il souhaite.",
+    "category": "actualites",
+    "kicker": "UFC · Retour envisagé",
+    "date": "2026-12-30",
+    "publishedAt": "2026-12-30T21:32:28.831Z",
+    "verifiedAt": "2026-12-30T21:32:28.831Z",
+    "sourcePublishedAt": "2026-12-30T16:00:00.000Z",
+    "status": "published",
+    "author": "Rédaction PRISE MMA",
+    "readTime": "2 min",
+    "originalReporting": false,
+    "content": [
+      "<p class=\"lead\">Paddy Pimblett espère remonter dans l’octogone dès le mois de mars. Le Britannique affirme toutefois que rien n’est encore signé ni finalisé, et qu’il ne peut donc pas confirmer quel adversaire il affrontera.</p>",
+      "<h2>Un combat encore incertain</h2>",
+      "<p>Dans des propos rapportés par MMA Fighting, Pimblett explique qu’on lui a annoncé un combat en mars. Il espère obtenir l’affiche qu’il souhaite, mais reconnaît que la situation peut évoluer. Il indique notamment qu’Ilia Topuria pourrait ne pas combattre avant juin ou juillet et que l’avenir du champion, Justin Gaethje, reste incertain.</p>",
+      "<h2>Plusieurs adversaires espérés</h2>",
+      "<p>Au World Sports Summit, à Dubaï, Pimblett a évoqué un possible match revanche contre Gaethje, ou des combats face à Topuria et Arman Tsarukyan. Il souhaite affronter l’un de ces noms, sans présenter aucun de ces duels comme conclu.</p>",
+      "<h2>Un retour après sa victoire</h2>",
+      "<p>Pimblett avait perdu contre Gaethje en janvier dans un combat pour le titre intérimaire des poids légers, puis s’était imposé en juillet contre Benoit Saint Denis en 52 secondes à l’UFC 329. Il espère désormais qu’un adversaire de premier plan sera disponible pour un combat au printemps.</p>"
+    ],
+    "sources": [
+      {
+        "name": "MMA Fighting",
+        "title": "Paddy Pimblett reveals expected 2027 return date",
+        "url": "https://mmafighting.com/ufc/528635/paddy-pimblett-reveals-expected-2027-return-date",
+        "publishedAt": "2026-12-30T16:00:00.000Z",
+        "retrievedAt": "2026-12-30T21:32:28.831Z",
+        "bodyHash": "2dd0bd44e83a983f3cda2eeca8842083d213c26789a986e27db859d945e0340f"
+      }
+    ],
+    "editorialReview": {
+      "method": "source-grounded-draft-and-independent-review",
+      "verifiedAt": "2026-12-30T21:32:28.831Z"
+    },
+    "image": "/assets/editorial/paddy-pimblett-vise-un-retour-en-mars-sans-contrat-signe.webp",
+    "publicationBatchId": "2026-12-30T18:00:00.000Z",
+    "evidenceHashes": [
+      {
+        "sourceUrl": "https://mmafighting.com/ufc/528635/paddy-pimblett-reveals-expected-2027-return-date",
+        "sha256": "f44b72d8e5c35dd023b98e94c91bc20a7b62d8e3323199dd9ca66bebb8ea71a8"
+      },
+      {
+        "sourceUrl": "https://mmafighting.com/ufc/528635/paddy-pimblett-reveals-expected-2027-return-date",
+        "sha256": "0e0e6f8f56821cdcb24165baee7e5acd8c53b645769163c24b79ae9965fac9d9"
+      },
+      {
+        "sourceUrl": "https://mmafighting.com/ufc/528635/paddy-pimblett-reveals-expected-2027-return-date",
+        "sha256": "e5870157aa93e2ff75cc0252fc56b25c5fa0616394bd61d4bd1cf6d0b5c850c4"
+      }
+    ]
+  },
+  {
+    "newsKey": "diego-lopes-options-prochain-combat",
+    "imageAlt": "UFC 335 : Oliveira contre Lopes",
+    "imageCaption": "Photographie publiée par MMA Fighting avec son article. Crédit : MMA Fighting.",
+    "imageCredit": "MMA Fighting",
+    "imageSource": {
+      "url": "https://platform.mmafighting.com/wp-content/uploads/sites/109/2026/12/gettyimages-2309605841.jpg?quality=90&strip=all&crop=0%2C5.9329092920218%2C100%2C78.534031413613&w=1200",
+      "ogImageUrl": "https://platform.mmafighting.com/wp-content/uploads/sites/109/2026/12/gettyimages-2309605841.jpg?quality=90&strip=all&crop=0%2C5.9329092920218%2C100%2C78.534031413613&w=1200",
+      "pageUrl": "https://mmafighting.com/ufc/528464/bmf-champ-diego-lopes-lays-out-ideal-scenarios-for-next-fight-after-quick-knockout-of-charles-oliveira",
+      "publisher": "MMA Fighting",
+      "credit": "MMA Fighting",
+      "creditBasis": "source-publisher-only",
+      "sourceImageAlt": "UFC 335: Oliveira v Lopes",
+      "rightsStatus": "unverified",
+      "fetchedAt": "2026-12-30T21:34:01.455Z",
+      "originalWidth": 1200,
+      "originalHeight": 624
+    },
+    "imageWidth": 1200,
+    "imageHeight": 675,
+    "illustration": false,
+    "slug": "diego-lopes-veut-revenir-au-printemps-et-cite-justin-gaethje-parmi-ses-options",
+    "title": "Diego Lopes veut revenir au printemps et cite Justin Gaethje parmi ses options",
+    "excerpt": "Diego Lopes dit vouloir combattre dès que possible, idéalement en mars ou avril, et cite Justin Gaethje et Max Holloway parmi ses options.",
+    "category": "actualites",
+    "kicker": "UFC · Déclaration",
+    "date": "2026-12-30",
+    "publishedAt": "2026-12-30T21:32:28.831Z",
+    "verifiedAt": "2026-12-30T21:32:28.831Z",
+    "sourcePublishedAt": "2026-12-30T14:00:00.000Z",
+    "status": "published",
+    "author": "Rédaction PRISE MMA",
+    "readTime": "2 min",
+    "originalReporting": false,
+    "content": [
+      "<p class=\"lead\">Après avoir battu Charles Oliveira en 58 secondes à l’UFC 335 et remporté la ceinture BMF, Diego Lopes ne veut pas rester longtemps à l’écart. Le Brésilien a confié à MMA Fighting qu’il souhaitait combattre « dès que possible ».</p>",
+      "<h2>Un retour envisagé au printemps</h2>",
+      "<p>Les responsables de l’UFC Dana White et Hunter Campbell lui ont conseillé de prendre son temps, mais Lopes a indiqué à MMA Fighting que mars ou avril serait, selon lui, une période idéale pour revenir. Il précise que le calendrier dépendra aussi de l’adversaire et de l’offre proposée.</p>",
+      "<h2>Gaethje et Holloway parmi ses préférences</h2>",
+      "<p>Lopes dit ne pas avoir encore discuté de son prochain adversaire avec son manager ou ses entraîneurs. Il cite Justin Gaethje et Max Holloway comme des options qui l’intéressent pour un combat à la manière BMF. Il estime également qu’un affrontement contre un membre du top 5 des poids légers serait une bonne possibilité.</p>",
+      "<h2>Un combat pour deux ceintures envisagé</h2>",
+      "<p>Le Brésilien explique qu’il accepterait toute proposition de l’UFC. Si l’organisation lui offrait un combat contre Gaethje, il envisagerait que les titres BMF et des poids légers soient en jeu. Aucun affrontement n’est toutefois annoncé : Lopes évoque des scénarios possibles et non un combat confirmé.</p>"
+    ],
+    "sources": [
+      {
+        "name": "MMA Fighting",
+        "title": "BMF champ Diego Lopes lays out ideal scenarios for next fight after quick knockout over Charles Oliveira",
+        "url": "https://mmafighting.com/ufc/528464/bmf-champ-diego-lopes-lays-out-ideal-scenarios-for-next-fight-after-quick-knockout-of-charles-oliveira",
+        "publishedAt": "2026-12-30T14:00:00.000Z",
+        "retrievedAt": "2026-12-30T21:32:28.831Z",
+        "bodyHash": "05981c91d15bbb2e1af054115e614e8eb182d501d6e25985d34371393369aaad"
+      }
+    ],
+    "editorialReview": {
+      "method": "source-grounded-draft-and-independent-review",
+      "verifiedAt": "2026-12-30T21:32:28.831Z"
+    },
+    "image": "/assets/editorial/diego-lopes-veut-revenir-au-printemps-et-cite-justin-gaethje-parmi-ses-options.webp",
+    "publicationBatchId": "2026-12-30T18:00:00.000Z",
+    "evidenceHashes": [
+      {
+        "sourceUrl": "https://mmafighting.com/ufc/528464/bmf-champ-diego-lopes-lays-out-ideal-scenarios-for-next-fight-after-quick-knockout-of-charles-oliveira",
+        "sha256": "bdba272b0e66630a670e0ce55f45105d267a0f7103c90f546c44af3e69e8095a"
+      },
+      {
+        "sourceUrl": "https://mmafighting.com/ufc/528464/bmf-champ-diego-lopes-lays-out-ideal-scenarios-for-next-fight-after-quick-knockout-of-charles-oliveira",
+        "sha256": "c642ea48f5ccb50a17bb38e8647a47df449a260b3d03f4c801e9142ce1345868"
+      },
+      {
+        "sourceUrl": "https://mmafighting.com/ufc/528464/bmf-champ-diego-lopes-lays-out-ideal-scenarios-for-next-fight-after-quick-knockout-of-charles-oliveira",
+        "sha256": "875495852902b445fa69c015344e531bf3c4b43a8785e871f05dd627dc1f0742"
+      },
+      {
+        "sourceUrl": "https://mmafighting.com/ufc/528464/bmf-champ-diego-lopes-lays-out-ideal-scenarios-for-next-fight-after-quick-knockout-of-charles-oliveira",
+        "sha256": "16645b308484a67cfbc3fb61d988691df12e40a9fbd9889e00a5acb3e68f7570"
+      }
+    ]
+  },
+  {
+    "newsKey": "joe-rogan-regrets-depart-francis-ngannou-ufc",
+    "imageAlt": "Photographie publiée par ActuMMA avec son article source.",
+    "imageCaption": "Photographie publiée par ActuMMA avec son article. Crédit : ActuMMA.",
+    "imageCredit": "ActuMMA",
+    "imageSource": {
+      "url": "https://www.actumma.com/wp-content/uploads/2026/12/francis-ngannou-ufc.jpg",
+      "ogImageUrl": "https://www.actumma.com/wp-content/uploads/2026/12/francis-ngannou-ufc.jpg",
+      "pageUrl": "https://actumma.com/joe-rogan-revient-sur-lun-de-ses-plus-grands-regrets-concernant-francis-ngannou-a-lufc/196240",
+      "publisher": "ActuMMA",
+      "credit": "ActuMMA",
+      "creditBasis": "source-publisher-only",
+      "sourceImageAlt": null,
+      "rightsStatus": "unverified",
+      "fetchedAt": "2026-12-30T21:34:15.325Z",
+      "originalWidth": 1200,
+      "originalHeight": 675
+    },
+    "imageWidth": 1200,
+    "imageHeight": 675,
+    "illustration": false,
+    "slug": "joe-rogan-revient-sur-son-regret-du-depart-de-francis-ngannou-de-l-ufc",
+    "title": "Joe Rogan revient sur son regret du départ de Francis Ngannou de l’UFC",
+    "excerpt": "Joe Rogan revient sur l’échec des négociations entre Francis Ngannou et l’UFC, qu’il considère comme une grande déception.",
+    "category": "actualites",
+    "kicker": "UFC · Déclaration",
+    "date": "2026-12-30",
+    "publishedAt": "2026-12-30T21:32:28.831Z",
+    "verifiedAt": "2026-12-30T21:32:28.831Z",
+    "sourcePublishedAt": "2026-12-30T12:44:36.000Z",
+    "status": "published",
+    "author": "Rédaction PRISE MMA",
+    "readTime": "2 min",
+    "originalReporting": false,
+    "content": [
+      "<p class=\"lead\">Dans un récent épisode de son podcast The Joe Rogan Experience, Joe Rogan est revenu sur l’échec des négociations entre Francis Ngannou et l’UFC, rapporte ActuMMA. Le commentateur considère que l’absence d’accord et le départ du Camerounais constituent une grande déception.</p>",
+      "<h2>Les raisons du départ de Ngannou</h2>",
+      "<p>Francis Ngannou a quitté l’UFC en janvier 2023, après de longues discussions avec la direction. Il souhaitait notamment davantage de liberté contractuelle, la possibilité de boxer et de meilleures garanties pour les combattants. Faute d’accord, il a rejoint le PFL sans avoir perdu sa ceinture dans l’octogone. Son départ a aussi privé les fans de plusieurs affiches attendues, dont un combat contre Jon Jones.</p>",
+      "<h2>Rogan évoque ses combats de boxe</h2>",
+      "<p>Joe Rogan a également parlé des performances de Ngannou en boxe anglaise. Selon ActuMMA, il estime que le Camerounais aurait mérité de l’emporter contre Tyson Fury et juge sa prestation particulièrement convaincante. Il a aussi évoqué le K.-O. subi face à Anthony Joshua, un épisode qu’il a qualifié de difficile.</p>",
+      "<h2>La puissance de Ngannou</h2>",
+      "<p>Le commentateur a enfin souligné la puissance de Ngannou et la crainte qu’elle suscite chez ses adversaires. Le Camerounais a depuis quitté le PFL, et son avenir reste incertain. Nakisa Bidarian, cofondateur de MVP, a récemment fait part de son ambition d’organiser un combat entre Ngannou et Jon Jones à Dubaï.</p>"
+    ],
+    "sources": [
+      {
+        "name": "ActuMMA",
+        "title": "Joe Rogan revient sur l’un de ses plus grands regrets concernant Francis Ngannou à l’UFC",
+        "url": "https://actumma.com/joe-rogan-revient-sur-lun-de-ses-plus-grands-regrets-concernant-francis-ngannou-a-lufc/196240",
+        "publishedAt": "2026-12-30T12:44:36.000Z",
+        "retrievedAt": "2026-12-30T21:32:28.831Z",
+        "bodyHash": "b15fb14675c453556288d9bad6edd3f4d3a445fcb4b5bacedc1fa038e0549767"
+      }
+    ],
+    "editorialReview": {
+      "method": "source-grounded-draft-and-independent-review",
+      "verifiedAt": "2026-12-30T21:32:28.831Z"
+    },
+    "image": "/assets/editorial/joe-rogan-revient-sur-son-regret-du-depart-de-francis-ngannou-de-l-ufc.webp",
+    "publicationBatchId": "2026-12-30T18:00:00.000Z",
+    "evidenceHashes": [
+      {
+        "sourceUrl": "https://actumma.com/joe-rogan-revient-sur-lun-de-ses-plus-grands-regrets-concernant-francis-ngannou-a-lufc/196240",
+        "sha256": "defd90754bcc964ce0c7945b9372e328215020311fff41a10be9ac3f4c148edd"
+      },
+      {
+        "sourceUrl": "https://actumma.com/joe-rogan-revient-sur-lun-de-ses-plus-grands-regrets-concernant-francis-ngannou-a-lufc/196240",
+        "sha256": "c1836b8267c4df644754afb099f7eca91f2a3337601a76fdc35fc8029f5c8cee"
+      },
+      {
+        "sourceUrl": "https://actumma.com/joe-rogan-revient-sur-lun-de-ses-plus-grands-regrets-concernant-francis-ngannou-a-lufc/196240",
+        "sha256": "50ee44d36a72fb7edfc9e51be345089f4b2eb7a8057381d176633dce2cb3db9b"
+      }
+    ]
+  },
+  {
+    "newsKey": "six-francais-classes-ufc-fin-2026",
+    "imageAlt": "Photographie publiée par La Sueur avec son article source.",
+    "imageCaption": "Photographie publiée par La Sueur avec son article. Crédit : La Sueur.",
+    "imageCredit": "La Sueur",
+    "imageSource": {
+      "url": "https://lasueur.com/wp-content/uploads/2026/12/six-francais-classes-ufc.webp",
+      "ogImageUrl": "https://lasueur.com/wp-content/uploads/2026/12/six-francais-classes-ufc.webp",
+      "pageUrl": "https://lasueur.com/2026-sacheve-avec-six-francais-classes-a-lufc",
+      "publisher": "La Sueur",
+      "credit": "La Sueur",
+      "creditBasis": "source-publisher-only",
+      "sourceImageAlt": null,
+      "rightsStatus": "unverified",
+      "fetchedAt": "2026-12-30T21:35:28.479Z",
+      "originalWidth": 1200,
+      "originalHeight": 675
+    },
+    "imageWidth": 1200,
+    "imageHeight": 675,
+    "illustration": false,
+    "slug": "ufc-six-francais-figurent-dans-les-classements-a-la-fin-de-2026",
+    "title": "UFC : six Français figurent dans les classements à la fin de 2026",
+    "excerpt": "Six Français terminent 2026 dans les classements de l’UFC, avec Ciryl Gane champion incontesté et cinq autres combattants classés.",
+    "category": "actualites",
+    "kicker": "UFC · Classements",
+    "date": "2026-12-30",
+    "publishedAt": "2026-12-30T21:32:28.831Z",
+    "verifiedAt": "2026-12-30T21:32:28.831Z",
+    "sourcePublishedAt": "2026-12-29T22:05:00.000Z",
+    "status": "published",
+    "author": "Rédaction PRISE MMA",
+    "readTime": "2 min",
+    "originalReporting": false,
+    "content": [
+      "<p class=\"lead\">La Sueur indique que six Français terminent 2026 dans les classements officiels de l’UFC. Ciryl Gane y figure comme champion incontesté des poids lourds, tandis que cinq autres combattants occupent des places dans leurs divisions respectives.</p>",
+      "<h2>Le titre des poids lourds</h2>",
+      "<p>Gane a reconquis la ceinture intérimaire en juin, puis a été promu champion incontesté en septembre après le renoncement de Tom Aspinall pour blessure. Selon le bilan publié par La Sueur, il a ensuite défendu son titre face à Josh Hokit le 14 novembre au Madison Square Garden.</p>",
+      "<h2>Les places dans les catégories</h2>",
+      "<p>Chez les poids moyens, Nassourdine Imavov est troisième. Manon Fiorot occupe également la troisième place, chez les poids mouches. Benoit Saint-Denis se classe septième chez les poids légers. Le bilan de La Sueur inclut aussi Salahdine Parnasse, dixième de cette catégorie après ses débuts à l’UFC Paris, et Nora Cornolle, douzième chez les poids coqs.</p>",
+      "<h2>Les performances de Parnasse et Cornolle</h2>",
+      "<p>Parnasse a signé ses débuts par un TKO de Dan Hooker au premier round, rapporte le média. Cornolle a terminé l’année sur une victoire par décision unanime contre Klaudia Syguła à Paris. Ces six positions composent le tableau français recensé par La Sueur à la clôture de l’année.</p>"
+    ],
+    "sources": [
+      {
+        "name": "La Sueur",
+        "title": "2026 s’achève avec six Français classés à l’UFC",
+        "url": "https://lasueur.com/2026-sacheve-avec-six-francais-classes-a-lufc",
+        "publishedAt": "2026-12-29T22:05:00.000Z",
+        "retrievedAt": "2026-12-30T21:32:28.831Z",
+        "bodyHash": "c866ba49a09bb992c949e870c04848890ee47af4192f1ad911d61f75a26503e9"
+      }
+    ],
+    "editorialReview": {
+      "method": "source-grounded-draft-and-independent-review",
+      "verifiedAt": "2026-12-30T21:32:28.831Z"
+    },
+    "image": "/assets/editorial/ufc-six-francais-figurent-dans-les-classements-a-la-fin-de-2026.webp",
+    "publicationBatchId": "2026-12-30T18:00:00.000Z",
+    "evidenceHashes": [
+      {
+        "sourceUrl": "https://lasueur.com/2026-sacheve-avec-six-francais-classes-a-lufc",
+        "sha256": "16eb1f679fe865635185c806457cf10555a2df8f805dea9eb201b29d5ef1ed2e"
+      },
+      {
+        "sourceUrl": "https://lasueur.com/2026-sacheve-avec-six-francais-classes-a-lufc",
+        "sha256": "9431af330f9ac753f83a242306d94c288cb041ad0464c00d9502f2e71719af17"
+      },
+      {
+        "sourceUrl": "https://lasueur.com/2026-sacheve-avec-six-francais-classes-a-lufc",
+        "sha256": "98f76aa21202ae7cd68c3df9dec84f5c8259252cd7476bfed39f48ed8c96afa8"
+      }
+    ]
+  },
+  {
+    "newsKey": "ufc-cinq-recrues-evoquees-2027",
+    "imageAlt": "Photographie publiée par ActuMMA avec son article source.",
+    "imageCaption": "Photographie publiée par ActuMMA avec son article. Crédit : ActuMMA.",
+    "imageCredit": "ActuMMA",
+    "imageSource": {
+      "url": "https://www.actumma.com/wp-content/uploads/2026/12/combattants-que-ufc-devrait-recruter-2027-francis-ngannou.jpg",
+      "ogImageUrl": "https://www.actumma.com/wp-content/uploads/2026/12/combattants-que-ufc-devrait-recruter-2027-francis-ngannou.jpg",
+      "pageUrl": "https://actumma.com/francis-ngannou-et-quatre-autres-combattants-que-lufc-devrait-recruter-en-2027/196226",
+      "publisher": "ActuMMA",
+      "credit": "ActuMMA",
+      "creditBasis": "source-publisher-only",
+      "sourceImageAlt": null,
+      "rightsStatus": "unverified",
+      "fetchedAt": "2026-12-30T21:35:57.291Z",
+      "originalWidth": 1200,
+      "originalHeight": 675
+    },
+    "imageWidth": 1200,
+    "imageHeight": 675,
+    "illustration": false,
+    "slug": "ufc-cinq-combattants-evoques-comme-recrues-possibles-en-2027",
+    "title": "UFC : cinq combattants évoqués comme recrues possibles en 2027",
+    "excerpt": "ActuMMA examine cinq profils susceptibles de rejoindre l’UFC en 2027, mais ne rapporte aucune signature et souligne plusieurs incertitudes.",
+    "category": "actualites",
+    "kicker": "UFC · Recrues évoquées",
+    "date": "2026-12-30",
+    "publishedAt": "2026-12-30T21:32:28.831Z",
+    "verifiedAt": "2026-12-30T21:32:28.831Z",
+    "sourcePublishedAt": "2026-12-29T19:56:20.000Z",
+    "status": "published",
+    "author": "Rédaction PRISE MMA",
+    "readTime": "2 min",
+    "originalReporting": false,
+    "content": [
+      "<p class=\"lead\">ActuMMA passe en revue cinq combattants que l’UFC pourrait recruter en 2027 : Usman Nurmagomedov, Jason Jackson, Cédric Doumbé, Nate Diaz et Francis Ngannou. Le média ne rapporte aucune signature : il classe ces pistes selon leur probabilité et relève plusieurs obstacles ou incertitudes.</p>",
+      "<h2>Nurmagomedov et Jackson, deux pistes distinctes</h2>",
+      "<p>Usman Nurmagomedov, ancien champion du Bellator et du PFL, figure parmi les recrues les plus intéressantes selon ActuMMA. Son contrat est arrivé à son terme après sa victoire contre Archie Colgan, et Dana White a manifesté de l’intérêt. Le média juge cette piste de probabilité élevée. Jason Jackson souhaite rejoindre l’UFC, mais aucune offre n’a été confirmée ; ActuMMA estime ses chances moyennes.</p>",
+      "<h2>Doumbé et Diaz, des situations encore incertaines</h2>",
+      "<p>Pour Cédric Doumbé, ActuMMA souligne que la situation contractuelle avec MVP reste à clarifier. Le média indique que Nate Diaz est libéré de ses engagements avec MVP après un contrat portant sur un seul combat et que des discussions ont eu lieu avec l’UFC. Une troisième confrontation avec Conor McGregor est évoquée comme l’intérêt potentiel d’un retour, pas comme un combat annoncé.</p>",
+      "<h2>Ngannou, une possibilité jugée hautement improbable</h2>",
+      "<p>ActuMMA juge la piste Francis Ngannou hautement improbable, notamment en raison de ses relations avec Dana White. Le média rapporte que Nakisa Bidarian ambitionne d’organiser à Dubaï un combat entre Ngannou et Jon Jones le 24 décembre 2027, tout en précisant que rien n’est acté. Jon Jones reste sous contrat avec l’UFC.</p>"
+    ],
+    "sources": [
+      {
+        "name": "ActuMMA",
+        "title": "Francis Ngannou et quatre autres combattants que l’UFC devrait recruter en 2027",
+        "url": "https://actumma.com/francis-ngannou-et-quatre-autres-combattants-que-lufc-devrait-recruter-en-2027/196226",
+        "publishedAt": "2026-12-29T19:56:20.000Z",
+        "retrievedAt": "2026-12-30T21:32:28.831Z",
+        "bodyHash": "1b7f658cb16ce470466dcb9052ae8ce9bc3af1d5f12232270e907c7f5b81879f"
+      }
+    ],
+    "editorialReview": {
+      "method": "source-grounded-draft-and-independent-review",
+      "verifiedAt": "2026-12-30T21:32:28.831Z"
+    },
+    "image": "/assets/editorial/ufc-cinq-combattants-evoques-comme-recrues-possibles-en-2027.webp",
+    "publicationBatchId": "2026-12-30T18:00:00.000Z",
+    "evidenceHashes": [
+      {
+        "sourceUrl": "https://actumma.com/francis-ngannou-et-quatre-autres-combattants-que-lufc-devrait-recruter-en-2027/196226",
+        "sha256": "3154063150f5060ae2276c938cd101c4e1537c5decec2a2ab43215d2e0b7fd80"
+      },
+      {
+        "sourceUrl": "https://actumma.com/francis-ngannou-et-quatre-autres-combattants-que-lufc-devrait-recruter-en-2027/196226",
+        "sha256": "5dcdba057ea6ade90946b233b196e1d2a0d14e7d23e932987bfee65467c6d08d"
+      },
+      {
+        "sourceUrl": "https://actumma.com/francis-ngannou-et-quatre-autres-combattants-que-lufc-devrait-recruter-en-2027/196226",
+        "sha256": "9615f00dfcffaf7de0c251736efa2180a6a99b7d747137ada1f52c95a378a70d"
+      },
+      {
+        "sourceUrl": "https://actumma.com/francis-ngannou-et-quatre-autres-combattants-que-lufc-devrait-recruter-en-2027/196226",
+        "sha256": "e0344f485a6f7c4f68ed4b22c5b48c834ec690c633e64a49e53e1091835114a7"
+      }
+    ]
+  },
+  {
     "newsKey": "manon-fiorot-explications-suspension-dopage",
     "imageAlt": "Photographie publiée par RMC Sport avec son article source.",
     "imageCaption": "Photographie publiée par RMC Sport avec son article. Crédit : RMC Sport.",
